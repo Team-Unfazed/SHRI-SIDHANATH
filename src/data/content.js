@@ -620,6 +620,10 @@ export const locationPages = [
         a: 'Yes. The registration (MahaRERA A52000004595) is held by the agency, not by a single locality, so it applies to every transaction the desk handles, in any Navi Mumbai node.',
       },
       {
+        q: 'How do I choose the best real estate consultant in Navi Mumbai?',
+        a: 'Check four things before you share a requirement. The consultant should be registered as an agent with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC and clear title before showing a resale flat. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and works that way across Kharghar, Kamothe, Ulwe and the Panvel node.',
+      },
+      {
         q: 'What is the contact number for a property broker in Navi Mumbai?',
         a: 'Call or WhatsApp Shri Sidhanath on +91 80655 32578 for buying, selling, resale or rental property in Navi Mumbai: Kharghar, Kamothe, Ulwe and the Panvel node, or Vashi, Nerul and Belapur on request. The office is at Plot 18, Sector 7, New Panvel West, open 9:00 to 22:00 daily.',
       },

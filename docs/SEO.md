@@ -166,6 +166,20 @@ same way it was fixed on 2026-10-06.
   the phone number like the other area pages. Raigad's Search Console queries
   are all anonymised (too few searches each), so this is hygiene, not a
   query-led change.
+- **Navi Mumbai "best consultant" FAQ + projects title (2026-11-29):**
+  the 28 Nov merge put all nine waiting commits live (sitemap now 9 URLs;
+  New Panvel, Kamothe and Kalamboli crawled and indexed 29 Nov; changed
+  URLs sent to Bing via IndexNow). Search Console (3 months) showed the
+  homepage, not the Navi Mumbai page, answering "best real estate
+  consultant in navi mumbai" (9 impressions, position 19.9) and other
+  Navi Mumbai phrasings at 30-57, while the Navi Mumbai page ranks 5-7 for
+  the queries it does catch. The Navi Mumbai page gained one FAQ, "How do
+  I choose the best real estate consultant in Navi Mumbai?", answered as a
+  buyer's checklist (MahaRERA agent registration, recent Google reviews,
+  brokerage agreed up front, OC / NOC / title checks) plus the desk's own
+  facts already on the site. The projects page's static title was 80
+  characters; it is now "New Projects & Flats in Panvel & Navi Mumbai |
+  Shri Sidhanath" (61). No new facts were added.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
