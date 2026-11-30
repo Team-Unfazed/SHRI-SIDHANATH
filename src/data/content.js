@@ -390,6 +390,16 @@ export const locationPages = [
         a: 'New projects the desk markets in Panvel include Godrej City Panvel, Hiranandani Fortune City and L&T Realty Crestoria Estate at Bhokarpada, Kanakia Valley (MahaRERA PR1271012600320), Today Global Anandam Phase II at Rohinjan (P52000048037), Deep Destiny-2 at Karanjade (PM1270002502941) and Meraki at Shedung (P52000054448), mostly 1, 2 and 3 BHK. Check the MahaRERA registration number of any project on the MahaRERA website before booking, and call +91 80655 32578 for what is open today.',
       },
       {
+        // Added 2026-11-30. Search Console (Aug–Nov 2026): "best builders in
+        // panvel" (12 impressions, position 24.2), "top builders in panvel" (8,
+        // 38.1, 1 click), "panvel builders & developers list" (4, 18.5),
+        // "builders in panvel" / "builder in panvel" (3 each, 53–54) all landed
+        // on the homepage, page 2–6. Developer names come from
+        // src/data/projects.js and projectRegister.js; no ranking is claimed.
+        q: 'Which builders have new projects in Panvel?',
+        a: 'Builders and developers behind the new projects the desk markets in Panvel include Godrej Properties (Godrej City Panvel), Hiranandani Communities (Hiranandani Fortune City, Bhokarpada), Larsen & Toubro Realty (L&T Realty Crestoria Estate, Bhokarpada), Kanakia (Kanakia Valley, Bhokarpada), Today Global Homes (Anandam Phase II, Rohinjan), Sambhav Arena (Deep Destiny-2, Karanjade), Ekdant Emperia (Meraki, Shedung) and Emporia World (Emporia Hillcrest), and in New Panvel, Delta Group (Delta Prestige), K T Infra (Sai Vrindavan) and Homely Land Developers and Builders (Park 11). Shri Sidhanath does not rank one builder above another: before booking, compare each project\'s MahaRERA registration, proposed completion date and the builder\'s finished buildings, and call +91 80655 32578 for site visits and what is open today.',
+      },
+      {
         q: 'Which parts of Panvel does Shri Sidhanath cover?',
         a: 'New Panvel (where the office is), Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe — buying, selling, resale, rental and property management in each.',
       },

@@ -180,6 +180,22 @@ same way it was fixed on 2026-10-06.
   facts already on the site. The projects page's static title was 80
   characters; it is now "New Projects & Flats in Panvel & Navi Mumbai |
   Shri Sidhanath" (61). No new facts were added.
+- **Panvel "builders" FAQ + head-tag fixes (2026-11-30):** Search Console
+  (Aug–Nov) showed builder searches landing on the homepage at page 2–6:
+  "best builders in panvel" (12 impressions, position 24.2), "top builders in
+  panvel" (8, 38.1, 1 click), "panvel builders & developers list" (4, 18.5),
+  "builders in panvel" / "builder in panvel" (3 each, 53–54). The Panvel page
+  now answers "Which builders have new projects in Panvel?", naming the
+  developers behind the projects already in `src/data` (Godrej Properties,
+  Hiranandani Communities, L&T Realty, Kanakia, Today Global Homes, Sambhav
+  Arena, Ekdant Emperia, Emporia World; Delta Group, K T Infra, Homely Land in
+  New Panvel). It ranks no builder above another. Two leftovers fixed: the
+  Panvel page's static meta description still said "in New Panvel" (the
+  24 Nov change only reached `metaDescription` in `content.js`, which feeds
+  the schema, not the `<head>`), so it now says "in Panvel" as intended; and
+  the Raigad page's `og:title` / `og:description` (WhatsApp/Facebook share
+  preview) still carried the pre-28-Nov wording. Search volume not checked
+  (OpenSEO 3 credits).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
