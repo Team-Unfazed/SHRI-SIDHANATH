@@ -351,7 +351,7 @@ export const locationPages = [
       {
         name: 'Taloja',
         note:
-          'Industrial estate alongside residential growth — godowns and industrial units as well as flats, with Taloja\'s MIDC belt a factor in demand.',
+          'Industrial estate alongside residential growth — godowns, industrial units and industrial plots as well as flats, with Taloja\'s MIDC belt a factor in demand.',
       },
       {
         name: 'Ulwe',
@@ -416,8 +416,26 @@ export const locationPages = [
         a: 'Yes. Shri Sidhanath takes rental requirements from tenants and landlords across New Panvel, Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe — flats, row houses, shops and offices — with the brokerage agreed up front before any work starts. In Maharashtra a residential rental is normally signed as a leave and licence agreement, which has to be registered, and landlords are expected to share tenant details with the local police for verification; plan for both before the move-in date. Call or WhatsApp +91 80655 32578 with your budget, area and move-in date.',
       },
       {
-        q: 'Does Shri Sidhanath handle commercial property in Panvel, like shops or godowns?',
-        a: 'Yes. Shops, retail frontage, office floors, godowns and industrial units in Panvel and Taloja, alongside the residential practice.',
+        // Rewritten 2026-12-01. Search Console (1 Sep–30 Nov 2026): "industrial
+        // plot for sale in panvel" (10 impressions, position 8.5) and
+        // "commercial property in panvel" (6, position 6.0) landed on the
+        // homepage, not this page, and the old answer was one line that never
+        // said "plot". Industrial plots, industrial units, godowns, office and
+        // retail are property types the business lists in `categories` above
+        // and in site.js; nothing new is claimed. The zoning / MIDC leasehold
+        // line is buyer guidance, not a service promise.
+        q: 'Does Shri Sidhanath handle commercial property in Panvel — shops, offices, godowns or industrial plots?',
+        a: 'Yes. Alongside the residential practice, the desk handles commercial property in Panvel to buy or to rent: shops and retail frontage, office floors, godowns, industrial units and industrial plots, with the industrial work concentrated towards Taloja and its MIDC belt. Before committing to an industrial plot, confirm its zoning and whether it is MIDC leasehold or freehold land, since that decides what can be built and how the plot can be transferred. Call or WhatsApp +91 80655 32578 with the size, use and budget you have in mind.',
+      },
+      {
+        // Added 2026-12-01. Search Console (1 Sep–30 Nov 2026) showed the
+        // question "where can i find reliable info on upcoming commercial
+        // projects near panvel?" (6 impressions, position 4.2) answered by the
+        // homepage. Project names, localities, developers and MahaRERA numbers
+        // are copied from src/data/projects.js (Greenscape entries); Nerul
+        // Central is left out because it has no MahaRERA number yet.
+        q: 'Where can I find reliable information on upcoming commercial projects near Panvel?',
+        a: 'Start with the MahaRERA website: every registered project has a public page showing its registration number, promoter, approvals and proposed completion date, so check it before paying a booking amount. Commercial projects the desk markets in Navi Mumbai include Cyber Square (Nerul, MahaRERA P51700035100), Cyber Code (Nerul, P51700022442) and Cyber Works (Ghansoli, P51700022663), office spaces by Greenscape on MIDC leasehold land; their details are on the projects page. For shops, offices and godowns in Panvel itself, call or WhatsApp +91 80655 32578 for what is available today.',
       },
       {
         q: 'How do I book a site visit in Panvel?',

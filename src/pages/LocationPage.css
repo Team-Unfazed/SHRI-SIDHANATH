@@ -208,6 +208,16 @@
 
 /* ---- closing CTA ---------------------------------------------------------- */
 
+/* The band is marked `.on-dark`, so its lede, ghost phone pill and area links
+   are styled white, but `.on-dark` only recolours children; it sets no
+   background. Without this rule the band sat on the page's whitesmoke and the
+   phone number and "Also serving" links were white-on-white (found 2026-12-01).
+   Same treatment as the projects page's closing band (`.pp__cta`). */
+.locp__cta {
+  background: var(--black);
+  color: var(--white);
+}
+
 .locp__cta-inner {
   display: grid;
   gap: 20px;

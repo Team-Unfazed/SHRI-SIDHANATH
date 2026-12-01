@@ -196,6 +196,25 @@ same way it was fixed on 2026-10-06.
   the Raigad page's `og:title` / `og:description` (WhatsApp/Facebook share
   preview) still carried the pre-28-Nov wording. Search volume not checked
   (OpenSEO 3 credits).
+- **Area-page call band + Panvel commercial answers (2026-12-01):** the
+  closing "Looking for something in …?" band on all seven area pages is
+  marked `.on-dark` (white lede, white ghost phone button, white area links)
+  but `.on-dark` sets no background, so since 6 Oct the band sat on the
+  light page: the phone number button and the "Also serving" links were
+  white on near-white, effectively invisible on phones and desktops (found
+  in a Playwright screenshot; computed background `rgba(0,0,0,0)`).
+  `.locp__cta` now has the black background and white text that the
+  projects page's `.pp__cta` already had; checked on all 7 pages at 390 and
+  1440 px. Same day, the Panvel page's commercial FAQ was rewritten to name
+  offices, godowns, industrial units and industrial plots (Search Console
+  1 Sep–30 Nov: "industrial plot for sale in panvel" 10 impressions at 8.5,
+  "commercial property in panvel" 6 at 6.0, both on the homepage), and a new
+  FAQ answers "Where can I find reliable information on upcoming commercial
+  projects near Panvel?" (6 impressions at 4.2) with the MahaRERA check and
+  the Greenscape office projects already in `src/data/projects.js`. Taloja's
+  submarket note now says "industrial plots" too. Property types come from
+  `categories`; nothing new is claimed. IndexNow: the 8 pages that went live
+  with the 28 Nov merge were submitted the same day.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
