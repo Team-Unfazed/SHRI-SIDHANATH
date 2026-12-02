@@ -73,6 +73,16 @@
   text-wrap: pretty;
 }
 
+/* Area-page links inside the card copy: underlined so they read as links,
+   in the copy's own colour so the card keeps its tone. */
+.loc__link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.loc__link:hover,
+.loc__link:focus-visible { color: var(--black); }
+
 .loc__cta { margin-top: auto; align-self: flex-start; }
 
 @media (max-width: 1100px) {

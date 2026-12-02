@@ -15,6 +15,7 @@
 import { services, locations, faqs, locationPages } from '../src/data/content.js';
 import { projects } from '../src/data/projects.js';
 import { site } from '../src/data/site.js';
+import { noteSegments } from '../src/lib/noteLinks.js';
 
 const ORIGIN = 'https://www.shrisidhanath.com';
 
@@ -35,7 +36,9 @@ function homeFallback() {
           l.pagePath
             ? `<a href="${esc(l.pagePath)}">Real estate agent in ${esc(l.name)}</a>`
             : `Real estate agent in ${esc(l.name)}`
-        }</h3><p>${esc(l.note)}</p></li>`
+        }</h3><p>${noteSegments(l.note, l.noteLinks)
+          .map((seg) => (seg.href ? `<a href="${esc(seg.href)}">${esc(seg.text)}</a>` : esc(seg.text)))
+          .join('')}</p></li>`
     )
     .join('');
   const faq = faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('');

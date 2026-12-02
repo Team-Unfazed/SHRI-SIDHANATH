@@ -70,7 +70,11 @@ export const locations = [
     licence: 'first-party',
     name: 'New Panvel',
     role: 'Headquarters',
-    note: 'Our office is on Plot 18, Sector 7, New Panvel West. Everything we know about this market, we learned on foot.',
+    note: 'Our office is on Plot 18, Sector 7, New Panvel West, the base for all our Panvel real estate work. Everything we know about this market, we learned on foot.',
+    // Contextual links inside the card copy. Since the New Panvel page took
+    // this card's main link (24 Nov), the Panvel page had no card link from
+    // the homepage; this restores one with the phrase people search for.
+    noteLinks: { 'Panvel real estate': '/real-estate-agent-panvel.html' },
     primary: true,
     pagePath: '/real-estate-agent-new-panvel.html',
   },
@@ -83,6 +87,12 @@ export const locations = [
     name: 'Navi Mumbai',
     role: 'Core market',
     note: 'Kharghar, Kamothe, Kalamboli, Taloja and Ulwe, alongside the Panvel node.',
+    noteLinks: {
+      Kharghar: '/real-estate-agent-kharghar.html',
+      Kamothe: '/real-estate-agent-kamothe.html',
+      Kalamboli: '/real-estate-agent-kalamboli.html',
+      'Panvel node': '/real-estate-agent-panvel.html',
+    },
     primary: false,
     pagePath: '/real-estate-agent-navi-mumbai.html',
   },

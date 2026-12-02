@@ -3,6 +3,7 @@ import SplitReveal from '../components/SplitReveal';
 import Pill from '../components/Pill';
 import Reveal from '../components/Reveal';
 import { locations } from '../data/content';
+import { noteSegments } from '../lib/noteLinks';
 import './Locations.css';
 
 /**
@@ -52,7 +53,17 @@ export default function Locations() {
                 <p className="loc__name h4">
                   {l.pagePath ? <a href={l.pagePath}>{l.name}</a> : l.name}
                 </p>
-                <h3>{l.note}</h3>
+                <h3>
+                  {noteSegments(l.note, l.noteLinks).map((seg, k) =>
+                    seg.href ? (
+                      <a key={k} href={seg.href} className="loc__link">
+                        {seg.text}
+                      </a>
+                    ) : (
+                      seg.text
+                    )
+                  )}
+                </h3>
                 <Pill as="a" href="#contact" tone="ghost" size="sm" className="loc__cta">
                   Enquire
                 </Pill>

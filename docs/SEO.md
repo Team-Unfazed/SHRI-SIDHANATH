@@ -215,6 +215,22 @@ same way it was fixed on 2026-10-06.
   submarket note now says "industrial plots" too. Property types come from
   `categories`; nothing new is claimed. IndexNow: the 8 pages that went live
   with the 28 Nov merge were submitted the same day.
+- **Homepage links back to the Panvel page (2026-12-02):** URL Inspection
+  showed Google had not re-crawled the Panvel page since 20 Nov (12 days),
+  while the homepage is crawled daily and the Navi Mumbai, Raigad and
+  projects pages were re-crawled 1–2 Dec. Since 24 Nov the homepage's New
+  Panvel / Headquarters card links to the New Panvel page, so the Panvel
+  page (the top-priority page) had no card link from the homepage, only the
+  "Area guides" line and the footer. Meanwhile "real estate panvel" (161
+  impressions in 3 months, the most-seen query) is still answered by the
+  homepage at position 23.5. Location cards in `src/data/content.js` now take
+  an optional `noteLinks` map (phrase -> page), rendered as links in both the
+  React card (`Locations.jsx`) and the crawlable HTML (`seo-fallback.js`) via
+  `src/lib/noteLinks.js`: the New Panvel card links "Panvel real estate" to
+  the Panvel page, and the Navi Mumbai card links Kharghar, Kamothe,
+  Kalamboli and "Panvel node" to their pages. Homepage sitemap lastmod
+  bumped to 2026-12-02. No facts changed; the New Panvel note gained one
+  clause ("the base for all our Panvel real estate work").
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
