@@ -231,6 +231,22 @@ same way it was fixed on 2026-10-06.
   Kalamboli and "Panvel node" to their pages. Homepage sitemap lastmod
   bumped to 2026-12-02. No facts changed; the New Panvel note gained one
   clause ("the base for all our Panvel real estate work").
+- **Plural "real estate agents in <area>" FAQs (2026-12-03):** Search
+  Console (5 Nov–2 Dec) shows the plural phrasing ranking well below the
+  singular on the area pages: "real estate agents in new panvel" 10.6,
+  "kalamboli real estate agents" 15 (answered by the homepage, not the
+  Kalamboli page), "real estate agents in kamothe" 19.4, against 5–8 for
+  the singular forms. No area page used the plural anywhere. A plural search
+  usually means the searcher is comparing several agents, so the New Panvel,
+  Kamothe and Kalamboli pages each gained one FAQ phrased as that search
+  ("How do I choose between real estate agents in <area>?") answering it
+  with the same four checks as the Navi Mumbai page (MahaRERA lookup, recent
+  Google reviews, brokerage agreed up front, OC/NOC/title checks) plus one
+  area-specific point (walk-in office in New Panvel; CIDCO-origin and newer
+  buildings in Kamothe; shops and commercial units in Kalamboli). Kharghar
+  was left alone (changed 26 Nov, re-crawled 29 Nov, still settling); Navi
+  Mumbai already has the equivalent FAQ (29 Nov). Sitemap lastmod for the
+  three pages bumped to 2026-12-03. No new facts; titles unchanged.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

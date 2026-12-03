@@ -514,6 +514,10 @@ export const locationPages = [
         a: 'Call or WhatsApp Shri Sidhanath on +91 80655 32578, open 9:00 to 22:00 daily. Tell the desk the sector, budget and flat size you want and whether you are buying or renting, and it will shortlist what is currently available in New Panvel.',
       },
       {
+        q: 'How do I choose between real estate agents in New Panvel?',
+        a: 'Check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC and clear title before showing a resale flat. In New Panvel it also helps if the office is in the node, so you can walk in and go straight on to a site visit. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and its office is in Sector 7, New Panvel West.',
+      },
+      {
         q: 'Is there a real estate agent in Khanda Colony?',
         a: 'Yes. The Shri Sidhanath office is in Khanda Colony itself: Office 1, Siddhivinayak Krupa CHS Ltd, Plot 18, Sector 7, New Panvel West, Navi Mumbai 410206. Walk in between 9:00 and 22:00 any day, or call +91 80655 32578 first.',
       },
@@ -786,6 +790,10 @@ export const locationPages = [
         a: 'Call or WhatsApp Shri Sidhanath on +91 80655 32578, open 9:00 to 22:00 daily. Share the sector, budget and configuration you want and the desk will shortlist what is currently available in Kamothe.',
       },
       {
+        q: 'How do I choose between real estate agents in Kamothe?',
+        a: 'Check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC, dues and clear title before showing a resale flat, which matters in Kamothe because its sectors mix CIDCO-origin society buildings with newer towers. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and covers Kamothe from its New Panvel office.',
+      },
+      {
         q: 'Can you help me rent a flat or a room in Kamothe?',
         a: 'Yes. The desk takes rental requirements from tenants and landlords in Kamothe, with the brokerage agreed before any work starts. In Maharashtra a residential rental is normally signed as a leave and licence agreement, which has to be registered, and landlords are expected to share tenant details with the local police for verification; plan for both before the move-in date.',
       },
@@ -854,6 +862,10 @@ export const locationPages = [
       {
         q: 'What is the contact number for a property broker in Kalamboli?',
         a: 'Call or WhatsApp Shri Sidhanath on +91 80655 32578, open 9:00 to 22:00 daily. Tell the desk the sector, budget and flat size you want in Kalamboli, and whether you are buying or renting, and it will shortlist what is available.',
+      },
+      {
+        q: 'How do I choose between real estate agents in Kalamboli?',
+        a: 'Check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC, dues and clear title before showing a resale flat. In Kalamboli, ask too whether the agent handles shops and commercial units, since much of the demand there is along its main roads. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and handles residential and commercial work in Kalamboli from its New Panvel office.',
       },
       {
         q: 'Can you find me a flat on rent in Kalamboli?',
