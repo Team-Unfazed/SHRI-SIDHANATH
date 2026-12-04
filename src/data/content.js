@@ -720,6 +720,10 @@ export const locationPages = [
         a: 'Shri Sidhanath Constructions & Estate Consultant is a MahaRERA-registered (A52000004595) real estate agent based in New Panvel, rated 4.8 on Google from 149 reviews. Kharghar is part of its core coverage for buying, selling, resale and rentals.',
       },
       {
+        q: 'How do I choose between real estate agents in Kharghar?',
+        a: 'Check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC, dues and clear title before showing a resale flat, which matters in Kharghar because CIDCO-origin buildings and newer towers stand side by side. Many Kharghar buyers also compare Kamothe, New Panvel and Ulwe, so an agent who covers those nodes too can shortlist across all of them. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and covers Kharghar and its neighbours from its New Panvel office.',
+      },
+      {
         q: 'Does Shri Sidhanath have flats for sale in Kharghar?',
         a: 'The desk markets Kharghar projects including Sai World Empire (Sector 36), Symphony and Adhiraj, and also handles resale flats. Call +91 80655 32578 with your budget and configuration and the desk will shortlist what is currently available.',
       },

@@ -247,6 +247,21 @@ same way it was fixed on 2026-10-06.
   was left alone (changed 26 Nov, re-crawled 29 Nov, still settling); Navi
   Mumbai already has the equivalent FAQ (29 Nov). Sitemap lastmod for the
   three pages bumped to 2026-12-03. No new facts; titles unchanged.
+- **Kharghar plural FAQ + homepage `hasMap` (2026-12-04):** Google re-read
+  the Kharghar page on 29 Nov (after the 28 Nov deploy), so the 26 Nov
+  "broker" change has been seen. In 13 Nov–3 Dec the page earned 73
+  appearances and 0 clicks; the plural searches are its largest cluster
+  after "kharghar broker contact number" (22, position 6.8): "real estate
+  agents kharghar" 12 at 7.3, "kharghar real estate agents" 7 at 9.9, "real
+  estate agents in kharghar" 7 at 9.6. Added the same "How do I choose
+  between real estate agents in Kharghar?" FAQ as the other area pages, with
+  two Kharghar points already stated on the page (CIDCO-origin and newer
+  towers side by side; buyers comparing Kamothe, New Panvel and Ulwe). The
+  homepage `RealEstateAgent` JSON-LD gained `hasMap` pointing at the Google
+  Business Profile by its CID (14041933793012083293), which ties the website
+  entity to the Maps listing; the brand query "sidhanath" sits at position
+  7.3 (8 impressions in 3 months), partly because the word is also a deity
+  name. Sitemap lastmod for the homepage and Kharghar bumped to 2026-12-04.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
