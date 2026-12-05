@@ -253,8 +253,12 @@ export const faqs = [
     a: 'A new project flat is bought directly from a developer, usually under construction or newly completed, with the price and payment schedule set by the project\'s RERA registration. A resale flat is bought from its current owner, is typically ready to move into, and needs its own checks — OC status, society NOC, outstanding dues and clear title — which is where an on-ground local agent earns their fee.',
   },
   {
-    q: 'Is Shri Sidhanath a real estate agent, a property broker, or a consultant?',
-    a: 'All three terms describe the same MahaRERA-registered practice (A52000004595) — "real estate agent", "property broker" and "property consultant" are used interchangeably in Panvel and Navi Mumbai for someone who is paid brokerage to connect buyers, sellers, landlords and tenants. Shri Sidhanath has operated as a real estate agent and property broker in Panvel since 2004, handling sales, resale, rentals, land and property management under one desk.',
+    // "property dealer" added 2026-12-05. Search Console (Sep–Dec 2026):
+    // "property dealers in panvel" (16 impressions, position 16.2) and
+    // "property dealer near me" (8, 10.4) land on the homepage, and this
+    // answer, the one that explains the terms, never used the word.
+    q: 'Is Shri Sidhanath a real estate agent, a property dealer, a broker or a consultant?',
+    a: 'All four terms describe the same MahaRERA-registered practice (A52000004595) — "real estate agent", "property dealer", "property broker" and "property consultant" are used interchangeably in Panvel and Navi Mumbai for someone who is paid brokerage to connect buyers, sellers, landlords and tenants. Shri Sidhanath has operated as a real estate agent and property broker in Panvel since 2004, handling sales, resale, rentals, land and property management under one desk.',
   },
 ];
 
@@ -446,6 +450,26 @@ export const locationPages = [
         // Central is left out because it has no MahaRERA number yet.
         q: 'Where can I find reliable information on upcoming commercial projects near Panvel?',
         a: 'Start with the MahaRERA website: every registered project has a public page showing its registration number, promoter, approvals and proposed completion date, so check it before paying a booking amount. Commercial projects the desk markets in Navi Mumbai include Cyber Square (Nerul, MahaRERA P51700035100), Cyber Code (Nerul, P51700022442) and Cyber Works (Ghansoli, P51700022663), office spaces by Greenscape on MIDC leasehold land; their details are on the projects page. For shops, offices and godowns in Panvel itself, call or WhatsApp +91 80655 32578 for what is available today.',
+      },
+      {
+        // Added 2026-12-05. Search Console (Sep–Dec 2026): "property dealers in
+        // panvel" (16 impressions, position 16.2), a tracked target phrase, is
+        // answered only by the homepage, while "real estate agents panvel" (59,
+        // 6.0) and "real estate agents in panvel" (30, 6.5) show searchers
+        // comparing several agents. Same four checks as the other area pages;
+        // the Panvel points (six micro-markets, CIDCO resale) are already
+        // stated on this page.
+        q: 'How do I choose between property dealers and real estate agents in Panvel?',
+        a: 'Check four things before you share a requirement. The dealer or agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC, dues and clear title before showing a resale flat, which matters for the CIDCO resale flats common in New Panvel and Old Panvel. Panvel is also several markets at once, so a dealer who covers New Panvel, Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe can shortlist across all of them. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and has worked in Panvel since 2004 from its office in New Panvel West.',
+      },
+      {
+        // Added 2026-12-05. Search Console (Sep–Dec 2026): "panvel real estate
+        // agents contact number" (62 impressions, position 5.4), "panvel room
+        // rent agent contact number" (26, 7.4) and "panvel broker number" (24,
+        // 3.8). Every other area page answers the contact-number search; this
+        // one did not. Phone, address and hours as in src/data/site.js.
+        q: 'What is the contact number for a property dealer or rental agent in Panvel?',
+        a: 'Call or WhatsApp Shri Sidhanath on +91 80655 32578 for buying, selling, resale or rental property in Panvel, including flats and rooms on rent. The office is at Plot 18, Sector 7, New Panvel West, open 9:00 to 22:00 daily.',
       },
       {
         q: 'How do I book a site visit in Panvel?',

@@ -262,6 +262,25 @@ same way it was fixed on 2026-10-06.
   entity to the Maps listing; the brand query "sidhanath" sits at position
   7.3 (8 impressions in 3 months), partly because the word is also a deity
   name. Sitemap lastmod for the homepage and Kharghar bumped to 2026-12-04.
+- **Panvel "property dealers" + contact-number FAQs (2026-12-05):** Search
+  Console (Sep–Dec) has "property dealers in panvel" (16 impressions,
+  position 16.2), a tracked target phrase, answered only by the homepage on
+  page two, and "property dealer near me" at 10.4. The homepage FAQ that
+  explains the terms ("Is Shri Sidhanath a real estate agent, a property
+  broker, or a consultant?") never said "dealer"; it now reads "…a real
+  estate agent, a property dealer, a broker or a consultant?" and its answer
+  lists all four terms. The Panvel page was the only area page without a
+  contact-number FAQ ("panvel real estate agents contact number" 62
+  impressions at 5.4, "panvel room rent agent contact number" 26 at 7.4,
+  "panvel broker number" 24 at 3.8) or a "how do I choose" FAQ; it gained
+  "How do I choose between property dealers and real estate agents in
+  Panvel?" (same four checks as the other area pages plus the CIDCO resale
+  and six-micro-market points already on the page) and "What is the contact
+  number for a property dealer or rental agent in Panvel?". Sitemap lastmod
+  for the homepage and Panvel bumped to 2026-12-05. No new facts. Note:
+  `npm test` (`scripts/interact.mjs`, last updated 5 Oct) times out because
+  the timed enquiry popup covers the menu button; the test predates the
+  popup and needs a dismiss step. Not caused by this change.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
