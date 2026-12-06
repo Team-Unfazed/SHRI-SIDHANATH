@@ -1,9 +1,9 @@
 // Live data from the admin panel's Supabase project.
 //
-// `projects.js` stays the source of truth for the 42 projects that pipeline
+// `projects.js` stays the source of truth for the projects that pipeline
 // already knows about (existingProjects + the MahaRERA search + the client's
 // register) and their image rights, which the admin panel's own three-value
-// `licence` column cannot fully represent. For those 42, Supabase only
+// `licence` column cannot fully represent. For those, Supabase only
 // overlays the fields the admin panel actually edits -- price, configuration,
 // the one-line detail, developer, name -- never image or licence, so a
 // developer-artwork credit or a placeholder flag can never be silently lost.
