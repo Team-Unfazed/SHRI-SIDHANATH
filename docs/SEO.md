@@ -281,6 +281,28 @@ same way it was fixed on 2026-10-06.
   `npm test` (`scripts/interact.mjs`, last updated 5 Oct) times out because
   the timed enquiry popup covers the menu button; the test predates the
   popup and needs a dismiss step. Not caused by this change.
+- **Navi Mumbai cards + hub-to-area links (2026-12-06):** the Navi Mumbai
+  page's intro says its deepest coverage is the Panvel node (Kharghar,
+  Kamothe, Kalamboli, Taloja, Ulwe), but its "Where in Navi Mumbai,
+  exactly" cards described only Kharghar plus the advisory nodes Vashi,
+  Nerul and Belapur. It now has Kamothe, Ulwe, Kalamboli and Taloja cards
+  (wording from the Panvel, Kamothe and Kalamboli pages; nothing new
+  claimed). Micro-market cards take an optional `pagePath`: the card heading
+  links to that area's page in both `LocationPage.jsx` and the crawlable HTML
+  (`seo-fallback.js`). The Panvel page (New Panvel, Kharghar, Kamothe,
+  Kalamboli) and the Navi Mumbai page (Kharghar, Kamothe, Kalamboli) now link
+  their area cards to the dedicated pages, so the two hub pages pass
+  in-context links down to the area pages instead of only the "Also serving"
+  list. Same day, the Navi Mumbai "best consultant" FAQ became "How do I
+  choose the best real estate agent or consultant in Navi Mumbai?", its
+  answer opening "When comparing real estate agents, property dealers and
+  consultants in Navi Mumbai…": Search Console (8 Nov–5 Dec) has "navi mumbai
+  real estate agents" at 24.1 (11 impressions), "real estate agents navi
+  mumbai" at 11 (11), "property dealer(s) in navi mumbai" at 27–64 (5),
+  against 6.2 for "real estate agent navi mumbai". Sitemap lastmod for Panvel
+  and Navi Mumbai bumped to 2026-12-06. Note: the Navi Mumbai page is a
+  top-two priority (top-five objective) and averages position 17.3 (29 Nov–5
+  Dec), the weakest of the area pages.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

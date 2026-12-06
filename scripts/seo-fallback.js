@@ -114,7 +114,14 @@ function projectsSchema() {
 // micro-market list and FAQ a crawler sees before React mounts.
 function locationFallback(lp) {
   const sub = lp.submarkets
-    .map((m) => `<li><h3>${esc(m.name)}</h3><p>${esc(m.note)}</p></li>`)
+    // A micro-market with its own area page links to it (pagePath), the same
+    // link LocationPage.jsx renders on the card heading.
+    .map(
+      (m) =>
+        `<li><h3>${
+          m.pagePath ? `<a href="${esc(m.pagePath)}">${esc(m.name)}</a>` : esc(m.name)
+        }</h3><p>${esc(m.note)}</p></li>`
+    )
     .join('');
   const faq = lp.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('');
   const intro = lp.intro.map((p) => `<p>${esc(p)}</p>`).join('');

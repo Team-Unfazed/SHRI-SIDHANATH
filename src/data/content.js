@@ -343,7 +343,10 @@ export const locationPages = [
     serviceAreas: ['New Panvel', 'Panvel', 'Kharghar', 'Kamothe', 'Kalamboli', 'Taloja', 'Ulwe'],
     submarkets: [
       {
+        // pagePath (2026-12-06): the Panvel page is the hub for these areas;
+        // a micro-market that has its own page links to it from the card.
         name: 'New Panvel',
+        pagePath: '/real-estate-agent-new-panvel.html',
         note:
           'Headquarters. Office 1, Siddhivinayak Krupa CHS Ltd, Plot 18, Sector 7, New Panvel West — the desk\'s own neighbourhood, within walking distance of Panvel railway station. Flats, shops and rentals on both sides of New Panvel, East and West, including Khanda Colony.',
       },
@@ -354,11 +357,13 @@ export const locationPages = [
       },
       {
         name: 'Kharghar',
+        pagePath: '/real-estate-agent-kharghar.html',
         note:
           'An established Navi Mumbai node with a deep resale and rental market — 1, 2 and 3 BHK flats, CIDCO-origin buildings and newer towers side by side.',
       },
       {
         name: 'Kamothe',
+        pagePath: '/real-estate-agent-kamothe.html',
         note:
           'Residential blocks and a working retail strip along the Panvel–Kharghar corridor; a steady source of resale and rental enquiries.',
       },
@@ -374,6 +379,7 @@ export const locationPages = [
       },
       {
         name: 'Kalamboli',
+        pagePath: '/real-estate-agent-kalamboli.html',
         note:
           'The circle and junction area on the Mumbai–Pune highway side of Panvel: resale flats and commercial frontage with heavy footfall.',
       },
@@ -647,10 +653,38 @@ export const locationPages = [
     heroImageAlt: 'Lunaris by Raheja, Navi Mumbai: residential towers above a wooded ridge at sunset.',
     serviceAreas: ['Navi Mumbai', 'Kharghar', 'Vashi', 'Nerul', 'Belapur'],
     submarkets: [
+      // 2026-12-06: the intro and H1 say the desk's deepest Navi Mumbai
+      // coverage is the Panvel node, but the cards only described Kharghar
+      // plus the advisory nodes (Vashi, Nerul, Belapur). Kamothe, Ulwe,
+      // Kalamboli and Taloja added, using facts already on the Panvel, Kamothe and
+      // Kalamboli pages; nodes with their own page link to it.
       {
         name: 'Kharghar',
+        pagePath: '/real-estate-agent-kharghar.html',
         note:
           'The desk\'s deepest Navi Mumbai coverage outside Panvel itself — resale and rental flats across CIDCO-origin and newer buildings alike.',
+      },
+      {
+        name: 'Kamothe',
+        pagePath: '/real-estate-agent-kamothe.html',
+        note:
+          'A CIDCO-planned node of numbered sectors between Kharghar and Kalamboli: resale and rental flats, and shops along its main roads. Mansarovar and Khandeshwar are the nearby Harbour line stations.',
+      },
+      {
+        name: 'Ulwe',
+        note:
+          'A CIDCO node that sits closest to Navi Mumbai International Airport, alongside neighbouring Dronagiri — the area drawing the most new-project interest right now.',
+      },
+      {
+        name: 'Kalamboli',
+        pagePath: '/real-estate-agent-kalamboli.html',
+        note:
+          'Where the Sion–Panvel Highway meets the Mumbai–Pune Expressway: CIDCO-sector flats to buy or rent, and shops and commercial units along its busy roads.',
+      },
+      {
+        name: 'Taloja',
+        note:
+          'Industrial estate alongside residential growth: flats to buy or rent, plus godowns, industrial units and industrial plots near Taloja\'s MIDC belt.',
       },
       {
         name: 'Vashi',
@@ -686,8 +720,14 @@ export const locationPages = [
         a: 'Yes. The registration (MahaRERA A52000004595) is held by the agency, not by a single locality, so it applies to every transaction the desk handles, in any Navi Mumbai node.',
       },
       {
-        q: 'How do I choose the best real estate consultant in Navi Mumbai?',
-        a: 'Check four things before you share a requirement. The consultant should be registered as an agent with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC and clear title before showing a resale flat. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and works that way across Kharghar, Kamothe, Ulwe and the Panvel node.',
+        // 2026-12-06: Search Console (8 Nov–5 Dec) has the plural phrasings
+        // ranking far below the singular: "navi mumbai real estate agents"
+        // 11 impressions at 24.1, "real estate agents navi mumbai" 11 at 11,
+        // "real estate agents in navi mumbai" 3 at 11.3, and "property
+        // dealer(s) in navi mumbai" 5 at 27–64. Question and opening now use
+        // those words; the four checks and facts are unchanged.
+        q: 'How do I choose the best real estate agent or consultant in Navi Mumbai?',
+        a: 'When comparing real estate agents, property dealers and consultants in Navi Mumbai, check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC and clear title before showing a resale flat. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and works that way across Kharghar, Kamothe, Ulwe and the Panvel node.',
       },
       {
         q: 'What is the contact number for a property broker in Navi Mumbai?',

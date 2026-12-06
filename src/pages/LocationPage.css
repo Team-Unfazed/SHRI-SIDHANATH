@@ -135,6 +135,16 @@
   background: var(--white);
 }
 
+/* Micro-markets that have their own area page link to it from the card
+   heading: underlined so it reads as a link, in the heading's own colour. */
+.locp__market-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.locp__market-link:hover,
+.locp__market-link:focus-visible { text-decoration-thickness: 2px; }
+
 .locp__market p {
   font-size: var(--t-small);
   letter-spacing: var(--ls-small);

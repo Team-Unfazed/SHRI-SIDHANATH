@@ -105,7 +105,15 @@ export default function LocationPage({ data }) {
             <ul className="locp__markets-grid">
               {data.submarkets.map((m, i) => (
                 <Reveal as="li" className="locp__market" key={m.name} delay={(i % 3) * 0.05}>
-                  <h3 className="h5">{m.name}</h3>
+                  <h3 className="h5">
+                    {m.pagePath ? (
+                      <a href={m.pagePath} className="locp__market-link">
+                        {m.name}
+                      </a>
+                    ) : (
+                      m.name
+                    )}
+                  </h3>
                   <p>{m.note}</p>
                 </Reveal>
               ))}
