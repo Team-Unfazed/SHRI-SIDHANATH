@@ -303,6 +303,31 @@ same way it was fixed on 2026-10-06.
   and Navi Mumbai bumped to 2026-12-06. Note: the Navi Mumbai page is a
   top-two priority (top-five objective) and averages position 17.3 (29 Nov–5
   Dec), the weakest of the area pages.
+- **Area pages match the 6 Dec project update (2026-12-07):** the
+  developer commit 803e0fd (6 Dec, on `main`) added seven client-supplied
+  listings to `src/data/projects.js` and renamed two: MahaRERA
+  PR1271012600320 is now marketed as "Kanakia Mumbai 2.5 – Riverside Homes"
+  (MahaRERA still calls it Kanakia Valley) and PR1271012502204 as "Sector
+  Green" (register name Olive Boulevard, Akurli). The area pages still said
+  "Kanakia Valley", which no longer appears on the projects page they link
+  to, and the Kalamboli page marketed no project although the client now
+  lists one there. Changes, all copied from `projects.js` /
+  `projectRegister.js`, no prices restated: Panvel card + projects FAQ +
+  builders FAQ use the marketed Kanakia name ("registered as Kanakia
+  Valley") and add Sai World City (Paradise Group, Palaspe Phata, three
+  phase registrations) and Krishna Sapphire (Urbanio Infra & Krishna Group,
+  Shedung); the builders FAQ adds Olive Builders (Sector Green) under New
+  Panvel; the New Panvel card and FAQ add Sector Green (2 and 3 BHK, Akurli,
+  completion December 2029); the Kalamboli page gains a "New projects in
+  Kalamboli" card and FAQ (Intelligentia Supreme by Haware Properties;
+  Metro One by Today Shyam Developers at the Navade–Roadpali junction); the
+  Raigad Karjat card and a new FAQ name Residences at Kalpataru Aria
+  (Varne, 2 BHK). Search Console demand for project searches is small
+  (e.g. "khanda colony new projects", 1-2 impressions), so this is an
+  accuracy and completeness change, not a query-led one. Sitemap lastmod:
+  projects 2026-12-06; Panvel, New Panvel, Kalamboli, Raigad 2026-12-07.
+  This branch also merges `main` (803e0fd) into the 29 Nov-6 Dec work, so
+  it is 10 commits ahead of `main` and 0 behind.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

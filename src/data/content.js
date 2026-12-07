@@ -393,7 +393,7 @@ export const locationPages = [
         // maharera-projects.json; no price is restated (prices change).
         name: 'New projects across Panvel',
         note:
-          'New and under-construction projects the desk markets in Panvel include Godrej City Panvel (2 and 3 BHK), Hiranandani Fortune City (2 and 3 BHK, Bhokarpada), L&T Realty Crestoria Estate (Bhokarpada, Old Mumbai–Pune Highway), Kanakia Valley (1 and 2 BHK, Bhokarpada, MahaRERA PR1271012600320), Today Global Anandam Phase II (1 and 2 BHK, Rohinjan, MahaRERA P52000048037), Deep Destiny-2 (1 and 2 BHK, Karanjade, MahaRERA PM1270002502941) and Meraki (1 and 2 BHK, Shedung, MahaRERA P52000054448). Configurations, proposed completion dates and starting prices are on the projects page.',
+          'New and under-construction projects the desk markets in Panvel include Godrej City Panvel (2 and 3 BHK), Hiranandani Fortune City (2 and 3 BHK, Bhokarpada), L&T Realty Crestoria Estate (Bhokarpada, Old Mumbai–Pune Highway), Kanakia Mumbai 2.5 – Riverside Homes (1 and 2 BHK, Bhokarpada, MahaRERA PR1271012600320, registered as Kanakia Valley), Sai World City (Paradise Group, 2 to 4 BHK, Palaspe Phata, registered in phases under MahaRERA P52000006318, P52000022708 and P52000053727), Today Global Anandam Phase II (1 and 2 BHK, Rohinjan, MahaRERA P52000048037), Deep Destiny-2 (1 and 2 BHK, Karanjade, MahaRERA PM1270002502941), Meraki (1 and 2 BHK, Shedung, MahaRERA P52000054448) and Krishna Sapphire (1 and 2 BHK plus shops, Shedung, MahaRERA PR1270002502555). Configurations, proposed completion dates and starting prices are on the projects page.',
       },
     ],
     faqs: [
@@ -407,7 +407,7 @@ export const locationPages = [
       },
       {
         q: 'Which new residential projects are there in Panvel?',
-        a: 'New projects the desk markets in Panvel include Godrej City Panvel, Hiranandani Fortune City and L&T Realty Crestoria Estate at Bhokarpada, Kanakia Valley (MahaRERA PR1271012600320), Today Global Anandam Phase II at Rohinjan (P52000048037), Deep Destiny-2 at Karanjade (PM1270002502941) and Meraki at Shedung (P52000054448), mostly 1, 2 and 3 BHK. Check the MahaRERA registration number of any project on the MahaRERA website before booking, and call +91 80655 32578 for what is open today.',
+        a: 'New projects the desk markets in Panvel include Godrej City Panvel, Hiranandani Fortune City and L&T Realty Crestoria Estate at Bhokarpada, Kanakia Mumbai 2.5 – Riverside Homes at Bhokarpada (MahaRERA PR1271012600320, registered as Kanakia Valley), Sai World City at Palaspe Phata (P52000006318, P52000022708 and P52000053727), Today Global Anandam Phase II at Rohinjan (P52000048037), Deep Destiny-2 at Karanjade (PM1270002502941), and Meraki (P52000054448) and Krishna Sapphire (PR1270002502555) at Shedung, mostly 1, 2 and 3 BHK. Check the MahaRERA registration number of any project on the MahaRERA website before booking, and call +91 80655 32578 for what is open today.',
       },
       {
         // Added 2026-11-30. Search Console (Aug–Nov 2026): "best builders in
@@ -417,7 +417,7 @@ export const locationPages = [
         // on the homepage, page 2–6. Developer names come from
         // src/data/projects.js and projectRegister.js; no ranking is claimed.
         q: 'Which builders have new projects in Panvel?',
-        a: 'Builders and developers behind the new projects the desk markets in Panvel include Godrej Properties (Godrej City Panvel), Hiranandani Communities (Hiranandani Fortune City, Bhokarpada), Larsen & Toubro Realty (L&T Realty Crestoria Estate, Bhokarpada), Kanakia (Kanakia Valley, Bhokarpada), Today Global Homes (Anandam Phase II, Rohinjan), Sambhav Arena (Deep Destiny-2, Karanjade), Ekdant Emperia (Meraki, Shedung) and Emporia World (Emporia Hillcrest), and in New Panvel, Delta Group (Delta Prestige), K T Infra (Sai Vrindavan) and Homely Land Developers and Builders (Park 11). Shri Sidhanath does not rank one builder above another: before booking, compare each project\'s MahaRERA registration, proposed completion date and the builder\'s finished buildings, and call +91 80655 32578 for site visits and what is open today.',
+        a: 'Builders and developers behind the new projects the desk markets in Panvel include Godrej Properties (Godrej City Panvel), Hiranandani Communities (Hiranandani Fortune City, Bhokarpada), Larsen & Toubro Realty (L&T Realty Crestoria Estate, Bhokarpada), Kanakia (Kanakia Mumbai 2.5 – Riverside Homes, Bhokarpada), Paradise Group (Sai World City, Palaspe Phata), Today Global Homes (Anandam Phase II, Rohinjan), Sambhav Arena (Deep Destiny-2, Karanjade), Ekdant Emperia (Meraki, Shedung), Urbanio Infra & Krishna Group (Krishna Sapphire, Shedung) and Emporia World (Emporia Hillcrest), and in New Panvel, Delta Group (Delta Prestige), K T Infra (Sai Vrindavan), Homely Land Developers and Builders (Park 11) and Olive Builders (Sector Green, Akurli). Shri Sidhanath does not rank one builder above another: before booking, compare each project\'s MahaRERA registration, proposed completion date and the builder\'s finished buildings, and call +91 80655 32578 for site visits and what is open today.',
       },
       {
         q: 'Which parts of Panvel does Shri Sidhanath cover?',
@@ -526,7 +526,7 @@ export const locationPages = [
       {
         name: 'New projects in New Panvel',
         note:
-          'Projects the desk markets inside the node include Delta Prestige (Delta Group, Sector 17, 2 and 3 BHK), Sai Vrindavan (K T Infra, Plot 30+31, Sector 17, New Panvel West, MahaRERA P52000055382) and Park 11 (Homely Land Developers and Builders, 1 and 2 BHK, MahaRERA PR1270002500699). Details are on the projects page.',
+          'Projects the desk markets inside the node include Delta Prestige (Delta Group, Sector 17, 2 and 3 BHK), Sai Vrindavan (K T Infra, Plot 30+31, Sector 17, New Panvel West, MahaRERA P52000055382) Park 11 (Homely Land Developers and Builders, 1 and 2 BHK, MahaRERA PR1270002500699) and Sector Green (Olive Builders, 2 and 3 BHK, Akurli, MahaRERA PR1271012502204). Details are on the projects page.',
       },
       {
         name: 'Rentals near Panvel station',
@@ -553,7 +553,7 @@ export const locationPages = [
       },
       {
         q: 'Which new projects can I buy into in New Panvel?',
-        a: 'Projects the desk markets in New Panvel include Delta Prestige (2 and 3 BHK, Sector 17), Sai Vrindavan (Sector 17, New Panvel West, MahaRERA P52000055382, proposed completion December 2029) and Park 11 (1 and 2 BHK, MahaRERA PR1270002500699, proposed completion May 2029). Availability and prices change, so call for what is open today.',
+        a: 'Projects the desk markets in New Panvel include Delta Prestige (2 and 3 BHK, Sector 17), Sai Vrindavan (Sector 17, New Panvel West, MahaRERA P52000055382, proposed completion December 2029) Park 11 (1 and 2 BHK, MahaRERA PR1270002500699, proposed completion May 2029) and Sector Green (2 and 3 BHK, Akurli, MahaRERA PR1271012502204, proposed completion December 2029). Availability and prices change, so call for what is open today.',
       },
       {
         q: 'Can you help me rent a flat in New Panvel?',
@@ -595,7 +595,7 @@ export const locationPages = [
       {
         name: 'Karjat',
         note:
-          'NA plots, villa plots and agricultural land, extending the practice\'s Khopoli coverage further along the Mumbai–Pune rail and road corridor.',
+          'NA plots, villa plots and agricultural land, extending the practice\'s Khopoli coverage further along the Mumbai–Pune rail and road corridor, plus new flats such as Residences at Kalpataru Aria (Kalpataru, 2 BHK, Varne, MahaRERA P52000080104).',
       },
       {
         name: 'Neral',
@@ -620,6 +620,10 @@ export const locationPages = [
       {
         q: 'Is Khopoli a good place to invest in a plot?',
         a: 'Khopoli is one of the desk\'s core areas in Raigad district for plotted development, including branded projects. Whether it suits a specific budget, timeline and use case (residence, weekend home or investment) depends on the individual parcel — call +91 80655 32578 to discuss a shortlist.',
+      },
+      {
+        q: 'Are there new flats for sale in Karjat?',
+        a: 'Yes. Alongside land and plots, the desk markets new flats in Karjat such as Residences at Kalpataru Aria at Varne (Kalpataru, 2 BHK, MahaRERA P52000080104). Check the registration on the MahaRERA website before booking, and call +91 80655 32578 for site visits and current availability.',
       },
       {
         q: 'Does Shri Sidhanath cover Alibaug or Pen?',
@@ -917,6 +921,16 @@ export const locationPages = [
           'Shops and commercial frontage on Kalamboli’s main roads, to buy or to rent. Godown enquiries along the highway corridors are taken by the same commercial desk that covers Taloja.',
       },
       {
+        // Added 2026-12-07. The client added Intelligentia Supreme (Kalamboli)
+        // and Metro One (Navade–Roadpali junction) to src/data/projects.js on
+        // 6 Dec; until then this page marketed no Kalamboli project. Names,
+        // developers, configurations and MahaRERA numbers are copied from
+        // projects.js; no price is restated (prices change).
+        name: 'New projects in Kalamboli',
+        note:
+          'New flats the desk markets here include Intelligentia Supreme (Haware Properties, 1 and 2 BHK, MahaRERA PR1270002601146) and, at the Navade–Roadpali junction on Kalamboli’s edge, Metro One (Today Shyam Developers, 1 and 2 BHK, MahaRERA P52000015331). Starting prices are on the projects page.',
+      },
+      {
         name: 'Kalamboli and New Panvel',
         note:
           'The office is a short drive away in New Panvel West, so buyers weighing Kalamboli against New Panvel, Kamothe or Taloja can shortlist across all of them with one desk and one phone number.',
@@ -942,6 +956,10 @@ export const locationPages = [
       {
         q: 'Do you handle shops or commercial property in Kalamboli?',
         a: 'Yes. Shops and commercial units on Kalamboli’s main roads, to buy or rent, alongside the residential work. Godown and warehouse requirements near the highway corridors are handled by the same desk that covers Taloja’s godowns and industrial units.',
+      },
+      {
+        q: 'Are there new residential projects in Kalamboli?',
+        a: 'Yes. New projects the desk markets in and around Kalamboli include Intelligentia Supreme by Haware Properties (1 and 2 BHK, MahaRERA PR1270002601146) and Metro One by Today Shyam Developers at the Navade–Roadpali junction (1 and 2 BHK, MahaRERA P52000015331). Check any project\'s registration on the MahaRERA website before booking, and call +91 80655 32578 for site visits and what is available today.',
       },
       {
         q: 'Is Kalamboli or New Panvel better for buying a flat?',
