@@ -53,11 +53,9 @@ export const projectMedia = {
   PR1270002502891: crestoriaTower('t3', 'T3'),
   PR1270002502890: crestoriaTower('t4', 'T4'),
   PR1270002502889: crestoria,
-  PR1271012600320: {
-    src: '/images/projects/kanakia-valley.webp',
-    alt: "Kanakia Valley, Panvel: developer's illustration of the towers.",
-    credit: 'Kanakia',
-  },
+  // PR1271012600320 (Kanakia Valley): no entry. The listing is the client's
+  // "Kanakia Mumbai 2.5, Riverside Homes" in projects.js, which carries the
+  // client-supplied picture itself.
   P52000078843: {
     src: '/images/projects/rainbow-life.webp',
     alt: "Rainbow Life, Panvel: developer's illustration of the tower.",
@@ -123,12 +121,8 @@ export const projectMedia = {
     credit: 'K T Infra',
   },
   // Olive Boulevard, Akurli, Panvel
-  PR1271012502204: {
-    src: '/images/portfolio/residential/olive-boulevard-panvel.jpg',
-    alt: "Olive Boulevard, Panvel: the residential tower elevation.",
-    sourceUrl: 'https://housing.com/',
-    credit: 'Olive Infra & Lifestyle',
-  },
+  // PR1271012502204 (Olive Boulevard): no entry. The listing is the client's
+  // "Sector Green" in projects.js, which carries the client-supplied picture itself.
   // Deep Destiny-2, Karanjade, Panvel — Sambhav Arena LLP
   PM1270002502941: {
     src: '/images/portfolio/residential/deep-destiny-2-panvel.jpg',

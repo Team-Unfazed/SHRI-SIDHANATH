@@ -107,6 +107,27 @@ export const existingProjects = [
     featured: true,
   },
   {
+    id: 'sai-world-city',
+    name: 'Sai World City',
+    location: 'Palaspe Phata, Panvel',
+    area: 'Panvel',
+    category: 'Residential',
+    developer: 'Paradise Group',
+    config: '2, 2.5, 3 & 4 BHK',
+    // Three registrations: the township is registered in phases, so all three
+    // are carried on the one listing rather than split into three cards.
+    reraNumber: 'P52000006318 / P52000022708 / P52000053727',
+    detail: null,
+    priceFrom: '1.30 Cr*',
+    image: '/images/portfolio/residential/sai-world-city-panvel.webp',
+    imageAlt: "Sai World City, Palaspe Phata, Panvel: developer's campaign artwork of the township.",
+    imageCredit: 'Paradise Group',
+    licence: 'client-supplied',
+    source: 'client',
+    verified: true,
+    featured: false,
+  },
+  {
     id: 'meraki-panvel',
     name: 'Meraki',
     location: 'Panvel',
@@ -251,6 +272,128 @@ export const existingProjects = [
     featured: false,
   },
   {
+    id: 'metro-one',
+    name: 'Metro One',
+    location: 'Navade–Roadpali Junction, Navi Mumbai',
+    area: 'Navi Mumbai',
+    category: 'Residential',
+    developer: 'Today Shyam Developers',
+    config: '1 & 2 BHK',
+    reraNumber: 'P52000015331',
+    detail: null,
+    priceFrom: null,
+    image: '/images/portfolio/residential/metro-one-navade-tower.jpg',
+    imageAlt: 'Metro One, Navade–Roadpali Junction: the residential tower above a retail frontage at blue hour.',
+    licence: 'client-supplied',
+    source: 'client',
+    verified: true,
+    featured: false,
+  },
+  {
+    id: 'kalpataru-aria',
+    name: 'Residences at Kalpataru Aria',
+    location: 'Varne, Karjat, Raigad – 410201',
+    area: 'Raigad',
+    pincode: '410201',
+    category: 'Residential',
+    developer: 'Kalpataru',
+    config: '2 BHK',
+    reraNumber: 'P52000080104',
+    detail: null,
+    priceFrom: null,
+    image: '/images/portfolio/residential/kalpataru-aria-karjat-night.jpg',
+    imageAlt: 'Residences at Kalpataru Aria, Karjat: two residential towers behind the lit entrance gate at dusk.',
+    imageCredit: 'Kalpataru',
+    licence: 'client-supplied',
+    source: 'client',
+    verified: true,
+    featured: false,
+  },
+  {
+    id: 'intelligentia-supreme',
+    name: 'Intelligentia Supreme',
+    location: 'Kalamboli, Navi Mumbai',
+    area: 'Navi Mumbai',
+    category: 'Residential',
+    developer: 'Haware Properties',
+    config: '1 & 2 BHK',
+    reraNumber: 'PR1270002601146',
+    detail: null,
+    priceFrom: '56.99 Lakh*',
+    image: '/images/portfolio/residential/intelligentia-supreme-kalamboli.jpg',
+    imageAlt: 'Intelligentia Supreme, Kalamboli: the high-rise residential tower above a landscaped podium and retail frontage.',
+    imageCredit: 'Haware Properties',
+    licence: 'client-supplied',
+    source: 'client',
+    verified: true,
+    featured: false,
+  },
+  {
+    // MahaRERA records this registration as "KANAKIA VALLEY"; the client markets
+    // it under this name. Same registration, so it merges with that record
+    // (district, pincode, MahaRERA link) rather than becoming a second card.
+    id: 'kanakia-mumbai-2-5',
+    name: 'Kanakia Mumbai 2.5 – Riverside Homes',
+    location: 'Panvel, Navi Mumbai',
+    area: 'Panvel',
+    category: 'Residential',
+    developer: 'Kanakia',
+    config: '1 & 2 BHK',
+    reraNumber: 'PR1271012600320',
+    detail: null,
+    priceFrom: '49.99 Lakh*',
+    image: '/images/portfolio/residential/kanakia-mumbai-2-5-riverside.jpg',
+    imageAlt: 'Kanakia Mumbai 2.5 – Riverside Homes, Panvel: high-rise towers along a riverside at sunset.',
+    imageCredit: 'Kanakia',
+    licence: 'client-supplied',
+    source: 'client',
+    verified: true,
+    featured: false,
+  },
+  {
+    id: 'krishna-sapphire',
+    name: 'Krishna Sapphire',
+    location: 'Shedung, Panvel, Navi Mumbai',
+    area: 'Panvel',
+    category: 'Residential',
+    developer: 'Urbanio Infra & Krishna Group',
+    config: '1 & 2 BHK, shops',
+    reraNumber: 'PR1270002502555',
+    detail: null,
+    priceFrom: null,
+    image: '/images/portfolio/residential/krishna-sapphire-shedung-night.jpg',
+    imageAlt: 'Krishna Sapphire, Shedung: the residential building above a row of ground-floor shops at dusk.',
+    imageCredit: 'Urbanio Infra & Krishna Group',
+    licence: 'client-supplied',
+    source: 'client',
+    verified: true,
+    featured: false,
+  },
+  {
+    // The client's register records this registration as "Olive Boulevard"
+    // (Olive Infra & Lifestyle LLP); the client markets it under this name.
+    // Same registration, so the register's detail lands on this listing.
+    id: 'sector-green',
+    name: 'Sector Green',
+    location: 'New Panvel, Navi Mumbai',
+    area: 'New Panvel',
+    pincode: '410206',
+    state: 'Maharashtra',
+    category: 'Residential',
+    developer: 'Olive Builders',
+    config: '2 & 3 BHK',
+    reraNumber: 'PR1271012502204',
+    detail: null,
+    priceFrom: '89.99 Lakh*',
+    image: '/images/portfolio/residential/sector-green-new-panvel.jpg',
+    imageAlt: 'Sector Green, New Panvel: residential towers around a landscaped courtyard with a sports court and pool.',
+    imageCredit: 'Olive Builders',
+    licence: 'client-supplied',
+    source: 'client',
+    verified: true,
+    featured: false,
+  },
+  {
     id: 'cyber-square',
     name: 'Cyber Square',
     location: 'Plot No. D102-104, MIDC, Nerul, Navi Mumbai, on the Sion-Panvel Highway opposite DY Patil Stadium',
@@ -352,7 +495,12 @@ export function mergeProjects(existing, incoming) {
         identity(p.developer) === identity(project.developer))
     );
     if (index === -1) merged.push(project);
-    else merged[index] = { ...merged[index], ...project, id: merged[index].id };
+    else {
+      // A hand-entered listing keeps what it states (its marketed name, price,
+      // picture); the registry record only fills the fields it leaves empty.
+      const stated = Object.fromEntries(Object.entries(merged[index]).filter(([, v]) => v != null));
+      merged[index] = { ...merged[index], ...project, ...stated, id: merged[index].id };
+    }
   }
   // Pictures are joined on last, by registration number, so re-importing the
   // register (which records `image: null`) can never strip them off again.
@@ -412,7 +560,7 @@ export function applyRegister(list, entries = registerEntries) {
   // Apply projectMedia join for register-only projects that applyRegister added
   // after mergeProjects already ran its own media join.
   return out.map((project) => {
-    if (project.image) return project; // already has an image � don't overwrite
+    if (project.image) return project; // already has an image � don't overwrite
     const media = projectMedia[project.reraNumber];
     return media
       ? {
