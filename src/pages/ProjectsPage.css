@@ -172,6 +172,28 @@
   margin-top: 10px;
 }
 
+.pp__guides {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  max-width: 760px;
+  margin-top: 28px;
+  color: var(--white-40);
+}
+
+.pp__guides a {
+  color: var(--white-70);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pp__count a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .pp__foot {
   padding: 26px 0;
   background: var(--black);

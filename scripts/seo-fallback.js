@@ -15,6 +15,7 @@
 import { services, locations, faqs, locationPages } from '../src/data/content.js';
 import { projects } from '../src/data/projects.js';
 import { site } from '../src/data/site.js';
+import { areaGuides } from '../src/data/areaGuides.js';
 import { noteSegments } from '../src/lib/noteLinks.js';
 
 const ORIGIN = 'https://www.shrisidhanath.com';
@@ -85,6 +86,9 @@ function projectsFallback() {
         <p>Residential and land projects marketed by ${esc(site.fullName)}, a MahaRERA-registered
         (${esc(site.rera)}) real estate consultant in New Panvel. Call <a href="tel:${esc(site.phoneIntl)}">${esc(site.phoneDisplay)}</a>.</p>
         <ul>${items}</ul>
+        <nav aria-label="Area guides"><p>Area guides: ${areaGuides
+          .map((g) => `<a href="${esc(g.href)}">Real estate agent in ${esc(g.label)}</a>`)
+          .join(' &middot; ')}</p></nav>
         <p><a href="/">Shri Sidhanath, real estate agent in Panvel</a></p>
       </main>`;
 }

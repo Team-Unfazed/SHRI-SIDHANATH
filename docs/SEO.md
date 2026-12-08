@@ -328,6 +328,27 @@ same way it was fixed on 2026-10-06.
   projects 2026-12-06; Panvel, New Panvel, Kalamboli, Raigad 2026-12-07.
   This branch also merges `main` (803e0fd) into the 29 Nov-6 Dec work, so
   it is 10 commits ahead of `main` and 0 behind.
+- **Projects page links to every area page + `npm run check:seo`
+  (2026-12-08):** URL Inspection (8 Dec) showed `projects.html` is the page
+  Google re-reads most often (last crawl 7 Dec 22:36 UTC; homepage 6 Dec)
+  while the Panvel page had not been re-read since 20 Nov. The projects page
+  linked only back to the homepage, in both the React page and its
+  crawlable fallback, so a crawl of it led nowhere else. It now carries an
+  "Area guides" row (all seven area pages) under the closing call to
+  action, mirrored in the fallback HTML, and choosing a market filter that
+  has an area page (Panvel, Kharghar, Navi Mumbai, Raigad) shows a
+  "<area> area guide" link next to the count. The link list lives in
+  `src/data/areaGuides.js` (labels and paths only, so the projects bundle
+  does not import all of `content.js`). New `scripts/seo-check.mjs`
+  (`npm run build && npm run check:seo`) checks the built HTML for what
+  earlier audits caught by hand: every sitemap URL built and not noindex;
+  one title, description, canonical (matching the sitemap) and H1 per page,
+  no duplicate titles/descriptions; JSON-LD parses; no `href="undefined"`
+  or links to unbuilt pages; the main phone number on every page;
+  `areaGuides.js` agrees with `locationPages`; the homepage and projects
+  page link to every area page. It warns (does not fail) on titles over 65
+  characters: today only the Navi Mumbai title (71). Sitemap lastmod:
+  projects 2026-12-08.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

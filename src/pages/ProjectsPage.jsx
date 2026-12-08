@@ -8,6 +8,7 @@ import PropertyDetail from '../components/PropertyDetail';
 import EnquiryModal from '../components/EnquiryModal';
 import { useProjects } from '../hooks/useProjects';
 import { site } from '../data/site';
+import { areaGuides, guideFor } from '../data/areaGuides';
 import { gsap, reducedMotion, initTilt, ScrollTrigger } from '../lib/motion';
 import './ProjectsPage.css';
 
@@ -141,6 +142,12 @@ export default function ProjectsPage() {
             </label>
             <p className="pp__count mono-sm" aria-live="polite">
               Showing {pad(shown.length)} of {pad(projects.length)}
+              {guideFor(market) && (
+                <>
+                  {' · '}
+                  <a href={guideFor(market).href}>{market} area guide &rarr;</a>
+                </>
+              )}
             </p>
 
             <ul className="pp__grid" ref={grid}>
@@ -168,6 +175,17 @@ export default function ProjectsPage() {
                 {site.phoneDisplay}
               </Pill>
             </div>
+            {/* The same area-guide links the homepage footer carries, so this
+                page (which Google re-reads most often) leads to every area
+                page rather than only back to the homepage. */}
+            <nav className="pp__guides mono-sm" aria-label="Area guides">
+              <span>Area guides:</span>
+              {areaGuides.map((g) => (
+                <a key={g.href} href={g.href}>
+                  Real estate agent in {g.label}
+                </a>
+              ))}
+            </nav>
           </div>
         </section>
       </main>
