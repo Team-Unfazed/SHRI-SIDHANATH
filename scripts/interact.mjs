@@ -2,9 +2,11 @@
  * Interaction assertions for the LivIn rebuild.
  *
  *   node scripts/interact.mjs
- *   node scripts/interact.mjs --url http://localhost:5174/studio.html
+ *   node scripts/interact.mjs --url http://localhost:4173/
  *
  * Run the dev server first; pass --url to point at a preview build.
+ * `?nomotion` (the QA hatch) is added to the URL so the timed enquiry
+ * popup and the intro animation stay out of the way of the clicks below.
  * Exits non-zero on the first failure so it is usable in a pre-deploy check.
  */
 import { chromium } from 'playwright';
@@ -12,16 +14,24 @@ import { projects } from '../src/data/projects.js';
 
 const args = process.argv.slice(2);
 const flagIndex = args.indexOf('--url');
-const URL = flagIndex === -1 ? 'http://localhost:5173/' : args[flagIndex + 1];
+const BASE = flagIndex === -1 ? 'http://localhost:5173/' : args[flagIndex + 1];
 let pass = 0, fail = 0;
 const ok = (n, c) => { c ? (pass++, console.log('  ok  ' + n)) : (fail++, console.log('  FAIL ' + n)); };
 
 const browser = await chromium.launch();
 const page = await (await browser.newContext({ viewport: { width: 1280, height: 860 } })).newPage();
 const errors = [];
-page.on('console', m => m.type() === 'error' && errors.push(m.text()));
+// A sandbox without internet (CI, cloud runners) cannot reach the live
+// listings database; that is the environment, not the page, so it is reported
+// as a note instead of failing the run.
+const offline = [];
+const OFFLINE = /net::ERR_(TUNNEL_CONNECTION_FAILED|PROXY_CONNECTION_FAILED|NAME_NOT_RESOLVED|INTERNET_DISCONNECTED)/;
+page.on('requestfailed', r => OFFLINE.test(r.failure()?.errorText || '') && offline.push(new URL(r.url()).host));
+page.on('console', m => m.type() === 'error' && !OFFLINE.test(m.text()) && errors.push(m.text()));
 page.on('pageerror', e => errors.push(String(e)));
-await page.goto(URL, { waitUntil: 'networkidle' });
+const target = new URL(BASE);
+target.searchParams.set('nomotion', '');
+await page.goto(target.href, { waitUntil: 'networkidle' });
 await page.waitForTimeout(1200);
 
 // menu
@@ -41,23 +51,27 @@ await page.waitForTimeout(400);
 ok('escape closes menu', !(await page.locator('#fnav-menu').isVisible()));
 ok('page never scroll-locked', await page.evaluate(() => document.body.style.overflow === ''));
 
-// menu link scrolls
+// menu link scrolls (the Services section was removed on 27 Oct; Locations
+// is the menu entry that matters most for local search)
 await page.locator('.fnav__burger').click();
 await page.waitForTimeout(300);
-await page.locator('#fnav-menu a[href="#services"]').click();
+await page.locator('#fnav-menu a[href="#locations"]').click();
 await page.waitForTimeout(1400);
 ok('menu link closes menu', !(await page.locator('#fnav-menu').isVisible()));
-ok('menu link scrolls to services', await page.evaluate(() => window.scrollY > 500));
+ok('menu link scrolls to locations', await page.evaluate(() => window.scrollY > 500));
 
-// hero tabs
+// hero calls to action (the hero tabs were replaced by a single headline
+// with "Enquire now" and "Call" on 5 Oct; these are the enquiry routes)
 await page.evaluate(() => window.scrollTo(0, 0));
 await page.waitForTimeout(500);
-const first = await page.locator('.banner__card-name').textContent();
-await page.locator('.banner__tabs button').nth(2).click();
-await page.waitForTimeout(400);
-const third = await page.locator('.banner__card-name').textContent();
-ok('hero tabs change the card', first !== third);
-ok('active tab is marked', await page.locator('.banner__tabs button').nth(2).getAttribute('data-on') !== null);
+ok('hero call button dials the main number', await page.locator('.banner__cta-row a[href="tel:+918065532578"]').count() === 1);
+await page.locator('.banner__cta-row button', { hasText: 'Enquire now' }).click();
+await page.waitForTimeout(1200);
+ok('enquire now opens the enquiry form', await page.locator('.enquiry-overlay[data-open="true"] form.enquiry-form').isVisible());
+await page.keyboard.press('Escape');
+await page.waitForTimeout(1200);
+ok('escape closes the enquiry form', await page.locator('.enquiry-overlay[data-open="true"]').count() === 0);
+ok('page scrolls again after the form closes', await page.evaluate(() => document.body.style.overflow === ''));
 
 // faq accordion
 await page.locator('#faq').scrollIntoViewIfNeeded();
@@ -82,6 +96,7 @@ ok('all images have alt attributes', await page.evaluate(() =>
 ok('single h1', await page.locator('h1').count() === 1);
 ok('no console errors', errors.length === 0);
 if (errors.length) console.log(errors.slice(0, 5));
+if (offline.length) console.log(`  note: could not reach ${[...new Set(offline)].join(', ')} (no internet here; not counted)`);
 
 console.log(`\n${pass} passed, ${fail} failed`);
 await browser.close();

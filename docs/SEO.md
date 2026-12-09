@@ -349,6 +349,20 @@ same way it was fixed on 2026-10-06.
   page link to every area page. It warns (does not fail) on titles over 65
   characters: today only the Navi Mumbai title (71). Sitemap lastmod:
   projects 2026-12-08.
+- **`npm test` works again + pre-merge sweep (2026-12-09):** the
+  interaction test (`scripts/interact.mjs`) had failed since October: it
+  clicked a `#services` menu link (section removed 27 Oct) and hero tabs
+  (replaced by the single headline), and the timed enquiry popup covered the
+  menu button. It now loads the page with the existing `?nomotion` QA hatch
+  (which skips the popup), scrolls via the Locations menu link, and checks
+  the hero's enquiry routes instead: the Call button dials +91 80655 32578,
+  "Enquire now" opens the form, Escape closes it and the page scrolls again.
+  Requests a sandbox cannot make (the live listings database) are reported as
+  a note, not a failure. Run: `npm run build && npx vite preview` then
+  `node scripts/interact.mjs --url http://localhost:4173/` (22 passed, 0
+  failed). The 12-commit branch was also swept in a browser at 390 and 1440 px:
+  all 9 pages load (200), one H1 each, the main phone and WhatsApp links on
+  every page, no horizontal scroll, 0 page errors. No page content changed.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
