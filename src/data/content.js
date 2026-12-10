@@ -249,6 +249,18 @@ export const faqs = [
     a: 'Brokerage is agreed up front for each transaction rather than published as a fixed rate, since it depends on the property, the deal size and whether it is a sale, resale or rental. Call +91 80655 32578 and we will quote a figure before any work starts.',
   },
   {
+    // Added 2026-12-10. Search Console (7 Sep-7 Dec 2026): rental searches
+    // land on the homepage, not an area page — "brokers in panvel for rent"
+    // (122 impressions, position 5.3; 6.7 on 24 Nov-9 Dec), "panvel room
+    // rent agent contact number" (27, 7.3), "panvel broker number for rent",
+    // "shop for rent in panvel" — and none of these FAQs mentioned renting.
+    // Facts are the ones already on the Panvel page and in llms.txt
+    // (rentals in the seven areas, brokerage agreed up front, leave and
+    // licence agreements).
+    q: 'Are you rental brokers in Panvel — flats, rooms and shops for rent?',
+    a: 'Yes. Rentals are a regular part of the desk\'s work: tenants looking for a flat, room, row house, shop or office on rent, and landlords looking for a tenant, across New Panvel, Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe. The brokerage is agreed before any work starts. A residential rental in Maharashtra is signed as a registered leave and licence agreement, and landlords share tenant details with the police for verification, so plan for both before the move-in date. Call or WhatsApp +91 80655 32578 with your budget, area and move-in date.',
+  },
+  {
     q: 'What is the difference between buying a new project flat and a resale flat in Panvel?',
     a: 'A new project flat is bought directly from a developer, usually under construction or newly completed, with the price and payment schedule set by the project\'s RERA registration. A resale flat is bought from its current owner, is typically ready to move into, and needs its own checks — OC status, society NOC, outstanding dues and clear title — which is where an on-ground local agent earns their fee.',
   },

@@ -363,6 +363,21 @@ same way it was fixed on 2026-10-06.
   failed). The 12-commit branch was also swept in a browser at 390 and 1440 px:
   all 9 pages load (200), one H1 each, the main phone and WhatsApp links on
   every page, no horizontal scroll, 0 page errors. No page content changed.
+- **Homepage rental FAQ (2026-12-10):** Search Console (7 Sep–7 Dec)
+  shows rental searches landing almost only on the homepage, not an area
+  page: "brokers in panvel for rent" (122 impressions, position 5.3, slipping
+  to 6.7 on 24 Nov–9 Dec, 2 clicks), "panvel room rent agent contact number"
+  (27, 7.3), "panvel broker number for rent" (4, 1.8), "shop for rent in
+  panvel", "row house for rent in panvel" and some 25 "…for rent near me"
+  variants. None of the homepage's eight FAQs mentioned renting. It gained a
+  ninth, "Are you rental brokers in Panvel — flats, rooms and shops for
+  rent?", using only facts already on the Panvel page and in llms.txt (the
+  seven areas, brokerage agreed up front, leave and licence registration and
+  tenant police verification). Homepage FAQPage JSON-LD now has 9 questions.
+  Sitemap lastmod for the homepage 2026-12-10. Checks: build OK; check:seo
+  0 failures; npm test 22/22; the new question opens at 390 and 1440 px with
+  no sideways scroll and 0 page errors. Still not live: main is 803e0fd (6
+  Dec) and the Panvel page was last crawled 20 Nov.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
