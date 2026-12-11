@@ -8,7 +8,8 @@
  * or duplicated title/description/H1/canonical, JSON-LD that does not parse,
  * links to "undefined" or to pages that do not exist (the 17 broken MahaRERA
  * links of 28 Nov 2026), a page without the main phone number, and an area
- * page that the homepage or projects page no longer links to. Long titles are
+ * page that the homepage or projects page no longer links to, and a
+ * RealEstateAgent JSON-LD node whose @id is not the homepage's `/#agency`. Long titles are
  * warnings, not failures: Google cuts by pixel width, not a fixed count.
  * Exits non-zero on any failure.
  */
@@ -21,6 +22,7 @@ import { site } from '../src/data/site.js';
 const DIST = new URL('../dist/', import.meta.url).pathname;
 const ORIGIN = 'https://www.shrisidhanath.com';
 const TITLE_WARN = 65;
+const AGENCY_ID = `${ORIGIN}/#agency`;
 
 let failures = 0;
 let warnings = 0;
@@ -81,10 +83,17 @@ for (const url of urls) {
   if (h1s.length !== 1) fail(`${path}: ${h1s.length} <h1> elements in the crawlable HTML (want 1)`);
 
   for (const [, body] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    let node;
     try {
-      JSON.parse(body);
+      node = JSON.parse(body);
     } catch (e) {
       fail(`${path}: JSON-LD does not parse (${e.message})`);
+      continue;
+    }
+    // One business, one entity: every RealEstateAgent node on the site must
+    // carry the homepage's @id, not a per-page one (fixed 11 Dec 2026).
+    if (node['@type'] === 'RealEstateAgent' && node['@id'] !== AGENCY_ID) {
+      fail(`${path}: RealEstateAgent @id is ${node['@id']}, want ${AGENCY_ID}`);
     }
   }
 

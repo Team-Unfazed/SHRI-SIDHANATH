@@ -28,9 +28,11 @@ same way it was fixed on 2026-10-06.
   `src/pages/LocationPage.jsx`.
 - **Structured data:** `RealEstateAgent` (name, address, phone, hours,
   MahaRERA, areas served, services), `WebSite`, `FAQPage` and, on the projects
-  page, an `ItemList` of projects. Each location page additionally gets its
-  own area-scoped `RealEstateAgent`, a `BreadcrumbList` and a `FAQPage`
-  (see `scripts/seo-fallback.js`'s `locationSchema`).
+  page, an `ItemList` of projects. Each location page additionally gets a
+  `WebPage` (about the business, part of the `WebSite`), the business's
+  `RealEstateAgent` node under the homepage's `@id` with that page's
+  `areaServed`, a `BreadcrumbList` and a `FAQPage` (see
+  `scripts/seo-fallback.js`'s `locationSchema`; one-entity change 2026-12-11).
 - **Internal links (2026-11-16):** Search Console showed the Panvel and Navi
   Mumbai pages as "Discovered - currently not indexed" (Google knew the URLs
   but had never crawled them) while Raigad and Kharghar were indexed. Every
@@ -378,6 +380,29 @@ same way it was fixed on 2026-10-06.
   0 failures; npm test 22/22; the new question opens at 390 and 1440 px with
   no sideways scroll and 0 page errors. Still not live: main is 803e0fd (6
   Dec) and the Panvel page was last crawled 20 Nov.
+- **Area pages describe one business, not seven (2026-12-11):** each
+  area page's JSON-LD declared its own `RealEstateAgent` with a page-specific
+  `@id` (`…/real-estate-agent-kamothe.html#agency`), `url` set to the area
+  page and `sameAs` pointing at the homepage, so in structured-data terms the
+  site described eight businesses with the same name, address and phone. The
+  node now uses the homepage's `@id` (`https://www.shrisidhanath.com/#agency`)
+  and `url`, the homepage's phone format (+91-80655-32578), the Business
+  Profile `hasMap` (CID, now `site.google.mapsCidUrl` in `src/data/site.js`)
+  and the Instagram, Facebook and YouTube profiles as `sameAs`, keeping only
+  that page's `areaServed`. A new `WebPage` node per area page says the page
+  is `about` the business and `isPartOf` the site's `WebSite`, and links its
+  `BreadcrumbList` by `@id`. Name, address, RERA number and phone are
+  unchanged and still read from `site.js`. `npm run check:seo` now fails if
+  any `RealEstateAgent` node carries a different `@id` (checked by
+  breaking one page by hand: it failed as expected). Why: consistent entity
+  signals help Google and AI answer engines tie the area pages, the website
+  and the Maps listing to one business; this is groundwork, not a ranking
+  change anyone should expect to see in a week. No visible content changed.
+  Checks: build OK; check:seo 0 failures (1 warning, Navi Mumbai title 71
+  characters); npm test 22/22; all 9 pages at 390 and 1440 px load (200),
+  one H1, phone link present, no sideways scroll, 0 page errors.
+  validator.schema.org is not reachable from the automation, so validation
+  was by parse and property check only.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

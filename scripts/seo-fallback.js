@@ -155,24 +155,42 @@ function locationFallback(lp) {
       </main>`;
 }
 
-// RealEstateAgent (scoped to this page's service areas), BreadcrumbList and
-// FAQPage JSON-LD for one location page. The RERA number, phone and address
-// are read from src/data/site.js, never restated by hand, so they cannot drift
-// from the homepage's figures. No aggregateRating: the 4.8 / review count are
-// Google reviews, and Google's review-snippet rules do not allow a business to
-// mark up ratings collected on another site (or self-serving LocalBusiness
-// ratings). The rating stays as visible text on the page.
+// WebPage, RealEstateAgent, BreadcrumbList and FAQPage JSON-LD for one
+// location page. There is one business with one office, so the
+// RealEstateAgent node reuses the homepage's @id (`/#agency`) and url instead
+// of declaring a separate business per area page; the WebPage node says the
+// page is *about* that business and part of the site's WebSite (`/#website`).
+// areaServed lists only this page's areas, a subset of the homepage's list.
+// The RERA number, phone, address and social profiles are read from
+// src/data/site.js, never restated by hand, so they cannot drift from the
+// homepage's figures; hasMap is the Google Business Profile CID also used in
+// the homepage JSON-LD (index.html). No aggregateRating: the 4.8 / review
+// count are Google reviews, and Google's review-snippet rules do not allow a
+// business to mark up ratings collected on another site (or self-serving
+// LocalBusiness ratings). The rating stays as visible text on the page.
 function locationSchema(lp) {
   const url = `${ORIGIN}${lp.path}`;
   return [
     jsonld({
       '@context': 'https://schema.org',
-      '@type': 'RealEstateAgent',
-      '@id': `${url}#agency`,
-      name: site.fullName,
-      description: lp.metaDescription,
+      '@type': 'WebPage',
+      '@id': `${url}#webpage`,
       url,
-      telephone: site.phoneIntl,
+      name: lp.title,
+      description: lp.metaDescription,
+      inLanguage: 'en-IN',
+      isPartOf: { '@id': `${ORIGIN}/#website` },
+      about: { '@id': `${ORIGIN}/#agency` },
+      breadcrumb: { '@id': `${url}#breadcrumb` },
+    }),
+    jsonld({
+      '@context': 'https://schema.org',
+      '@type': 'RealEstateAgent',
+      '@id': `${ORIGIN}/#agency`,
+      name: site.fullName,
+      url: `${ORIGIN}/`,
+      // Same written form as the homepage JSON-LD (+91-80655-32578).
+      telephone: site.phoneDisplay.replace(/ /g, '-'),
       address: {
         '@type': 'PostalAddress',
         streetAddress: `${site.address.line1}, ${site.address.line2}, ${site.address.line3}`,
@@ -181,13 +199,15 @@ function locationSchema(lp) {
         postalCode: site.address.pincode,
         addressCountry: site.address.country,
       },
+      hasMap: site.google.mapsCidUrl,
       areaServed: lp.serviceAreas.map((name) => ({ '@type': 'Place', name })),
       identifier: { '@type': 'PropertyValue', propertyID: 'MahaRERA', value: site.rera },
-      sameAs: [`${ORIGIN}/`],
+      sameAs: Object.values(site.social),
     }),
     jsonld({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
+      '@id': `${url}#breadcrumb`,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
         { '@type': 'ListItem', position: 2, name: lp.breadcrumbLabel, item: url },

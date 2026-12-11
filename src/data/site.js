@@ -44,6 +44,9 @@ export const site = {
     closes: '22:00',
     hoursLabel: '9:00 to 22:00, daily',
     url: 'https://www.google.com/maps/search/?api=1&query=Shri+Sidhanath+Constructions+%26+Estate+Consultant%2C+Sector+7%2C+Panvel',
+    // The Business Profile's CID, as in the homepage JSON-LD `hasMap`
+    // (index.html, added 2026-12-04). Used by the area pages' JSON-LD.
+    mapsCidUrl: 'https://maps.google.com/?cid=14041933793012083293',
   },
 
   social: {
