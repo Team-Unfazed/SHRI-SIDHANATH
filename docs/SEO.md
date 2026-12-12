@@ -403,6 +403,29 @@ same way it was fixed on 2026-10-06.
   one H1, phone link present, no sideways scroll, 0 page errors.
   validator.schema.org is not reachable from the automation, so validation
   was by parse and property check only.
+- **Live on 11 Dec:** GitHub shows a Vercel *Production* deployment of
+  `main` at 4c2a40a (all work from 29 Nov to 11 Dec) succeeding at
+  2026-12-11 12:38 UTC. URL Inspection (12 Dec): the Panvel page was
+  finally re-crawled on 10 Dec (first time since 20 Nov); 9/9 pages indexed.
+- **Navi Mumbai page leads with the areas it really covers (2026-12-12):**
+  Search Console 5–11 Dec: 115 appearances, 0 clicks, average position
+  19.8 (16.8 the week before; ~10 of those appearances are an irrelevant
+  "real estate lead generation in navi mumbai" at position ~92). The H1,
+  lede and `areaServed` led with Vashi, Nerul and Belapur, the nodes the
+  page itself says are covered only on request, while the intro, cards and
+  FAQs say the deepest coverage is the Panvel node. H1 now "Real estate
+  agent & property consultant in Navi Mumbai — Kharghar, Kamothe,
+  Kalamboli, Ulwe & Taloja"; lede rewritten to match; `areaServed` gains
+  Kamothe, Kalamboli, Ulwe and Taloja (Vashi, Nerul, Belapur kept). Title
+  shortened from 71 to 62 characters ("Real Estate Agent & Consultant in
+  Navi Mumbai | Shri Sidhanath") in `content.js` and the page's HTML head,
+  which clears the last `check:seo` warning. No new facts. Sitemap lastmod
+  2026-12-12. Checks: build OK; check:seo 0 failures, 0 warnings; npm test
+  22/22; page at 390 and 1440 px loads (200), one H1, phone link, no
+  sideways scroll, 0 page errors. A Panvel FAQ about the agency office and
+  hours (suggested by another 12 Dec report) was not added: the Panvel
+  page's intro already says "real estate agency, property dealer and
+  consultant" and two of its FAQs already give the address and hours.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

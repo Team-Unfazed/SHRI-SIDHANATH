@@ -653,13 +653,23 @@ export const locationPages = [
     path: '/real-estate-agent-navi-mumbai.html',
     navLabel: 'Navi Mumbai',
     breadcrumbLabel: 'Navi Mumbai',
-    title: 'Real Estate Agent & Property Consultant in Navi Mumbai | Shri Sidhanath',
+    // 2026-12-12: was 'Real Estate Agent & Property Consultant in Navi Mumbai
+    // | Shri Sidhanath' (71 characters, cut off in Google and the one warning
+    // npm run check:seo raised). Search Console 5–11 Dec: the page had 115
+    // appearances, 0 clicks, average position 19.8 (16.8 the week before).
+    title: 'Real Estate Agent & Consultant in Navi Mumbai | Shri Sidhanath',
     metaDescription:
       "Real estate agent, property broker & dealer for Navi Mumbai — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Kharghar, Kamothe, Ulwe and the Panvel node, plus Vashi, Nerul & Belapur.",
     kicker: 'Navi Mumbai',
-    h1: 'Real estate agent & property consultant in Navi Mumbai — Kharghar, Ulwe, Vashi, Nerul & Belapur',
+    // 2026-12-12: the H1, lede and areaServed led with Vashi, Nerul and
+    // Belapur, the nodes this page itself says are covered only on request,
+    // while the intro, cards and FAQs say the deepest coverage is the Panvel
+    // node. They now lead with Kharghar, Kamothe, Kalamboli, Ulwe and Taloja
+    // (the areas the business serves day to day); Vashi, Nerul and Belapur
+    // stay in the copy, cards, FAQs and areaServed. No new facts.
+    h1: 'Real estate agent & property consultant in Navi Mumbai — Kharghar, Kamothe, Kalamboli, Ulwe & Taloja',
     lede:
-      'From the Panvel node outward: the same MahaRERA-registered desk extends its advisory to Navi Mumbai\'s established nodes for buyers who want one point of contact across the city.',
+      'One MahaRERA-registered desk for Navi Mumbai\'s Panvel side — Kharghar, Kamothe, Kalamboli, Ulwe and Taloja — run from the office in New Panvel, with Vashi, Nerul and Belapur taken on request.',
     intro: [
       "As a real estate agent and property broker, Shri Sidhanath's deepest coverage in Navi Mumbai is the Panvel node — Kharghar, Kamothe, Kalamboli, Taloja and Ulwe — run from the practice's own office in New Panvel. The same MahaRERA-registered (A52000004595) desk also takes buying, selling, resale and rental requirements in Navi Mumbai's other established nodes: Vashi, Nerul and Belapur.",
       "This is advisory coverage in the same vein as the practice's selective mandates in Mumbai, Thane and Pune — real requirements the desk works on, not a claim of an office or an exclusive listing in every node named. For a buyer who wants a shortlist across more than one part of Navi Mumbai without talking to five different agents, it is one desk and one phone number.",
@@ -667,7 +677,7 @@ export const locationPages = [
     heroImage: '/images/locations/navi-mumbai-lunaris-1200.webp',
     heroImageSmall: '/images/locations/navi-mumbai-lunaris-800.webp',
     heroImageAlt: 'Lunaris by Raheja, Navi Mumbai: residential towers above a wooded ridge at sunset.',
-    serviceAreas: ['Navi Mumbai', 'Kharghar', 'Vashi', 'Nerul', 'Belapur'],
+    serviceAreas: ['Navi Mumbai', 'Kharghar', 'Kamothe', 'Kalamboli', 'Ulwe', 'Taloja', 'Vashi', 'Nerul', 'Belapur'],
     submarkets: [
       // 2026-12-06: the intro and H1 say the desk's deepest Navi Mumbai
       // coverage is the Panvel node, but the cards only described Kharghar
