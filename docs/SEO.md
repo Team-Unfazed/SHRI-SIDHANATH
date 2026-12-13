@@ -448,6 +448,21 @@ same way it was fixed on 2026-10-06.
   (3 months) shows 2 searches each, the site markets no project in either
   node, and OpenSEO had too few credits for volume data, so a page there
   would be thin today.
+- **Homepage business data readable again (2026-12-13):** URL Inspection
+  (13 Dec) of the homepage, re-crawled 12 Dec 15:27 UTC, reported its
+  rich-results check as FAIL: "Unparsable structured data — Duplicate
+  unique property" (error). The homepage `RealEstateAgent` object carried
+  `hasMap` twice: a Maps search URL from the original markup and the
+  Business Profile CID added on 4 Dec (2642db2, live from 11 Dec).
+  `JSON.parse` keeps the last value silently, so the build check passed,
+  but Google drops the whole block, which means name, address, phone,
+  hours, MahaRERA number and areas served were not being read from the
+  homepage. The search-URL `hasMap` is removed; the CID one stays (it
+  matches the area pages and `site.google.mapsCidUrl`). `check:seo` now
+  fails on any JSON-LD object that repeats a property name (tested by
+  re-adding a duplicate to the built homepage: it failed as expected).
+  After the merge, request indexing of the homepage in Search Console
+  (URL Inspection → Request indexing) so Google re-reads it sooner.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

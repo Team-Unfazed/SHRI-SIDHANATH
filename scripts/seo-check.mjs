@@ -9,7 +9,9 @@
  * links to "undefined" or to pages that do not exist (the 17 broken MahaRERA
  * links of 28 Nov 2026), a page without the main phone number, and an area
  * page that the homepage or projects page no longer links to, and a
- * RealEstateAgent JSON-LD node whose @id is not the homepage's `/#agency`. Long titles are
+ * RealEstateAgent JSON-LD node whose @id is not the homepage's `/#agency`, and a JSON-LD
+ * object that repeats a property name (JSON.parse keeps the last one silently; Google
+ * reports "Duplicate unique property" and drops the block). Long titles are
  * warnings, not failures: Google cuts by pixel width, not a fixed count.
  * Exits non-zero on any failure.
  */
@@ -28,6 +30,37 @@ let failures = 0;
 let warnings = 0;
 const fail = (msg) => (failures++, console.log('  FAIL ' + msg));
 const warn = (msg) => (warnings++, console.log('  warn ' + msg));
+
+// Property names that appear twice in the same JSON object. JSON.parse keeps
+// the last value without complaint, but Google's parser rejects the whole
+// block ("Unparsable structured data: Duplicate unique property"), which is
+// what happened to the homepage's two `hasMap` lines (live 11-13 Dec 2026).
+function duplicateKeys(text) {
+  const found = [];
+  const stack = [];
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === '"') {
+      let j = i + 1;
+      while (text[j] !== '"') j += text[j] === '\\' ? 2 : 1;
+      const top = stack[stack.length - 1];
+      if (top && top.obj && top.expectKey) {
+        const key = JSON.parse(text.slice(i, j + 1));
+        if (top.keys.has(key)) found.push(key);
+        top.keys.add(key);
+        top.expectKey = false;
+      }
+      i = j;
+    } else if (c === '{') stack.push({ obj: true, keys: new Set(), expectKey: true });
+    else if (c === '[') stack.push({ obj: false });
+    else if (c === '}' || c === ']') stack.pop();
+    else if (c === ',') {
+      const top = stack[stack.length - 1];
+      if (top && top.obj) top.expectKey = true;
+    }
+  }
+  return found;
+}
 
 if (!existsSync(join(DIST, 'index.html'))) {
   console.log('dist/ is missing: run `npm run build` first.');
@@ -89,6 +122,9 @@ for (const url of urls) {
     } catch (e) {
       fail(`${path}: JSON-LD does not parse (${e.message})`);
       continue;
+    }
+    for (const key of duplicateKeys(body)) {
+      fail(`${path}: JSON-LD repeats the property "${key}" in one object`);
     }
     // One business, one entity: every RealEstateAgent node on the site must
     // carry the homepage's @id, not a per-page one (fixed 11 Dec 2026).
