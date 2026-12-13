@@ -767,9 +767,9 @@ export const locationPages = [
     path: '/real-estate-agent-kharghar.html',
     navLabel: 'Kharghar',
     breadcrumbLabel: 'Kharghar',
-    title: 'Real Estate Agent & Property Broker in Kharghar | Shri Sidhanath',
+    title: 'Property Broker & Real Estate Agent in Kharghar | Shri Sidhanath',
     metaDescription:
-      "Real estate agent & property broker for Kharghar — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Resale and rental flats, new projects such as Sai World Empire, registration help.",
+      "Call +91 80655 32578 — Kharghar property broker & real estate agent for flats to buy, resale and rent. MahaRERA-registered, 4.8★ on Google (149 reviews).",
     kicker: 'Kharghar',
     h1: 'Real estate agent & property broker in Kharghar — flats to buy, resale and rent',
     lede:

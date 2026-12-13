@@ -426,6 +426,28 @@ same way it was fixed on 2026-10-06.
   hours (suggested by another 12 Dec report) was not added: the Panvel
   page's intro already says "real estate agency, property dealer and
   consultant" and two of its FAQs already give the address and hours.
+- **Kharghar snippet leads with "broker" and the phone number
+  (2026-12-13):** the Kharghar page is the most-seen area page (Search
+  Console 15 Nov–12 Dec: 171 appearances, 0 clicks, positions 6–10). More
+  than half of those appearances are broker phrasings: "kharghar broker
+  contact number" 40 (position 6.0), "brokers in kharghar" 21 (7.3),
+  "broker in kharghar for rent" 15 (8.9), "broker in kharghar" 14 (7.0);
+  the agent phrasings add up to about 69. The title now reads "Property
+  Broker & Real Estate Agent in Kharghar | Shri Sidhanath" (64 characters,
+  same words, broker first) and the description opens with the phone
+  number, the same pattern the homepage has used since 17 Nov: "Call +91
+  80655 32578 — Kharghar property broker & real estate agent for flats to
+  buy, resale and rent. MahaRERA-registered, 4.8★ on Google (149
+  reviews)." (153 characters, down from 199, so it is not cut). H1, body,
+  FAQs and schema are unchanged; no new facts. This is a click-rate test:
+  compare clicks on the Kharghar page for the 14 days after it goes live
+  against 15 Nov–12 Dec (0 clicks / 171). Sitemap lastmod 2026-12-13.
+  Checks: build OK; check:seo 0 failures, 0 warnings; npm test 22/22; all
+  9 pages at 390 and 1440 px load (200), one H1, phone link, no sideways
+  scroll, 0 page errors. Not done: an Ulwe or Taloja page. Search Console
+  (3 months) shows 2 searches each, the site markets no project in either
+  node, and OpenSEO had too few credits for volume data, so a page there
+  would be thin today.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
