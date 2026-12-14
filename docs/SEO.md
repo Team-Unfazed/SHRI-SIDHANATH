@@ -479,10 +479,13 @@ same way it was fixed on 2026-10-06.
   check:seo 0/0; npm test 22/22; all 9 pages at 390 and 1440 px: 200, one
   H1, phone link, every logo image loaded (natural width 208), no sideways
   scroll, 0 page errors.
-- **Homepage mobile speed (measured 2026-12-14, not changed):** Lighthouse
-  mobile (simulated slow 4G, local production build, `/` without
-  `?nomotion`): performance 36, accessibility 93, best practices 96, SEO
-  100; FCP 3.4 s, LCP 10.7 s, TBT 2,060 ms, CLS 0, 8.5 MB transferred.
+- **Homepage mobile speed (re-measured 2026-12-14, not changed):** same
+  finding as 23 Nov (performance 29-30 then, see "Below-the-fold videos"
+  above). Lighthouse mobile (simulated slow 4G, local production build,
+  `/` without `?nomotion`; headless Chromium renders WebGL in software, so
+  real phones fare better than this): performance 36, accessibility 93,
+  best practices 96, SEO 100; FCP 3.4 s, LCP 10.7 s, TBT 2,060 ms, CLS 0,
+  8.5 MB transferred.
   The LCP element is the hero H1 and 96% of the LCP time is render delay:
   the headline waits for the 3D intro (`FLOOR` 3.6 s, `CAP` 6.5 s in
   `Intro.jsx`) under a throttled CPU. The 6 MB `main-bg-video.mp4` starts
