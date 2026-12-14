@@ -62,7 +62,7 @@ export default function About() {
 
               <h2 className="about__name">
                 <img
-                  src="/images/branding/logo-mark-trimmed.png"
+                  src="/images/branding/logo-mark-208.png"
                   alt=""
                   width="20"
                   height="20"

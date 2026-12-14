@@ -31,7 +31,7 @@ export default function LocationPage({ data }) {
 
       <header className="locp__bar">
         <a className="locp__brand" href="/">
-          <img src="/images/branding/logo-mark-trimmed.png" alt="" width="36" height="20" />
+          <img src="/images/branding/logo-mark-208.png" alt="" width="36" height="20" />
           <span>{site.name}</span>
         </a>
         <nav className="locp__nav mono-sm" aria-label="Location page">

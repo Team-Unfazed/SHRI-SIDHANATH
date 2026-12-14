@@ -463,6 +463,35 @@ same way it was fixed on 2026-10-06.
   re-adding a duplicate to the built homepage: it failed as expected).
   After the merge, request indexing of the homepage in Search Console
   (URL Inspection → Request indexing) so Google re-reads it sooner.
+- **Logo file sized for how it is shown (2026-12-14):** every page loaded
+  `logo-mark-trimmed.png` (855×451 px, 74 KB) to show it at 20–52 CSS px.
+  On the area pages it was the largest single file (74 of 327 KB in a
+  Lighthouse mobile run of the Panvel page). `logo-mark-208.png` (208×110,
+  11 KB, same artwork resized with Lanczos, full colour, no palette
+  reduction) is now used in every `<img>` that showed the old file: the
+  area-page and projects-page headers, the floating nav, the hero bar, the
+  About heading, project cards, the project ring and the property detail.
+  208 px covers the largest display size (52 px) at 4×. The original file
+  stays in `public/` (nothing in the repo references it any more). Panvel
+  page total transfer 327 → 265 KB, Kharghar 262 KB; Lighthouse mobile
+  score 94 → 92 and LCP 2.9 s both times (score difference is run-to-run
+  noise; LCP there is the lede text, not the logo). Checks: build OK;
+  check:seo 0/0; npm test 22/22; all 9 pages at 390 and 1440 px: 200, one
+  H1, phone link, every logo image loaded (natural width 208), no sideways
+  scroll, 0 page errors.
+- **Homepage mobile speed (measured 2026-12-14, not changed):** Lighthouse
+  mobile (simulated slow 4G, local production build, `/` without
+  `?nomotion`): performance 36, accessibility 93, best practices 96, SEO
+  100; FCP 3.4 s, LCP 10.7 s, TBT 2,060 ms, CLS 0, 8.5 MB transferred.
+  The LCP element is the hero H1 and 96% of the LCP time is render delay:
+  the headline waits for the 3D intro (`FLOOR` 3.6 s, `CAP` 6.5 s in
+  `Intro.jsx`) under a throttled CPU. The 6 MB `main-bg-video.mp4` starts
+  downloading about 0.5 s in. Both are deliberate design decisions (see
+  `src/lib/intro.js` and `docs/hero-video-preservation.json`), so nothing
+  was changed. Options for the owner: play the intro once per visitor
+  (e.g. `sessionStorage`) so people returning from Google land straight on
+  the page; and/or serve a smaller hero clip or the poster only on phones.
+  Area pages are unaffected (92–94).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

@@ -82,7 +82,7 @@ export default function ProjectsPage() {
 
       <header className="pp__bar on-dark">
         <a className="pp__brand" href="/">
-          <img src="/images/branding/logo-mark-trimmed.png" alt="" width="36" height="20" />
+          <img src="/images/branding/logo-mark-208.png" alt="" width="36" height="20" />
           <span>{site.name}</span>
         </a>
         <nav className="pp__nav mono-sm" aria-label="Projects page">

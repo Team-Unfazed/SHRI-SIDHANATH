@@ -99,7 +99,7 @@ export default function FloatingNav({ count }) {
         </a>
 
         <a className="fnav__brand" href="#top">
-          <img src="/images/branding/logo-mark-trimmed.png" alt="" width="36" height="20" />
+          <img src="/images/branding/logo-mark-208.png" alt="" width="36" height="20" />
           <span>
             <span className="fnav__first">Shri </span>
             <em>Sidhanath</em>

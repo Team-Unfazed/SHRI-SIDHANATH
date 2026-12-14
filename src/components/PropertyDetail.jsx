@@ -63,7 +63,7 @@ export default function PropertyDetail({ project: p, onClose }) {
             <img src={p.image} alt={p.imageAlt} />
           ) : (
             <span className="pdetail__plate">
-              <img src="/images/branding/logo-mark-trimmed.png" alt="" width="52" height="28" />
+              <img src="/images/branding/logo-mark-208.png" alt="" width="52" height="28" />
               <span className="h4">{p.developer || p.area}</span>
             </span>
           )}

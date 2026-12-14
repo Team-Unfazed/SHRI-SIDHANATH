@@ -59,7 +59,7 @@ export default function Hero() {
 
       <header className="banner__bar">
         <a className="banner__brand" href="#top" aria-label={site.fullName}>
-          <img src="/images/branding/logo-mark-trimmed.png" alt="" width="36" height="36" />
+          <img src="/images/branding/logo-mark-208.png" alt="" width="36" height="36" />
           <span className="banner__brand-name">{site.name}</span>
         </a>
         <div className="banner__bar-actions">

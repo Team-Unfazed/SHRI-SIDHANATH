@@ -27,7 +27,7 @@ export default function ProjectCard({ project: p, onOpen }) {
               </span>
               <span className="pcard__overlay-bottom">
                 <span className="pcard__dev-brand">
-                  <img src="/images/branding/logo-mark-trimmed.png" alt="" width="28" height="15" />
+                  <img src="/images/branding/logo-mark-208.png" alt="" width="28" height="15" />
                   <span className="pcard__dev-name">{p.developer || p.area}</span>
                 </span>
                 {p.area && <span className="pcard__location">{p.area}</span>}
@@ -36,7 +36,7 @@ export default function ProjectCard({ project: p, onOpen }) {
           </>
         ) : (
           <span className="pcard__plate">
-            <img src="/images/branding/logo-mark-trimmed.png" alt="" width="52" height="28" />
+            <img src="/images/branding/logo-mark-208.png" alt="" width="52" height="28" />
             <span className="h4">{p.developer || p.area}</span>
           </span>
         )}

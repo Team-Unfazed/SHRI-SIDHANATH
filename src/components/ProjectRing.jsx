@@ -239,7 +239,7 @@ export default function ProjectRing({ items, onOpen }) {
                   <img src={it.image} alt="" width="320" height="400" draggable="false" />
                 ) : (
                   <span className="ring__plate">
-                    <img src="/images/branding/logo-mark-trimmed.png" alt="" width="46" height="25" draggable="false" />
+                    <img src="/images/branding/logo-mark-208.png" alt="" width="46" height="25" draggable="false" />
                     <span className="h4">{it.developer || it.area}</span>
                   </span>
                 )}
