@@ -495,6 +495,33 @@ same way it was fixed on 2026-10-06.
   (e.g. `sessionStorage`) so people returning from Google land straight on
   the page; and/or serve a smaller hero clip or the poster only on phones.
   Area pages are unaffected (92–94).
+- **Panvel page title leads with "Panvel Real Estate" + projects share
+  preview (2026-12-15):** the Panvel page and the homepage had almost the
+  same title ("Real Estate Agent & Property Broker in Panvel" vs "Real
+  Estate Agents & Property Brokers in Panvel"), and Google answers nearly
+  every Panvel agent search with the homepage (Search Console 15 Nov–14
+  Dec: "real estate agents panvel" 73 appearances at 6.8 on the homepage,
+  10 at 8.9 on the Panvel page; "real estate agents in panvel" 40 at 6.4
+  vs 3 at 33.7). The Panvel page fell from 100 appearances / position 9.3
+  (30 Nov–6 Dec) to 68 / 10.9 (7–13 Dec), 0 clicks. Meanwhile "real
+  estate panvel", the most-seen query the site does not rank for, sits at
+  position 22 (70 appearances, homepage only), against 5 for "panvel real
+  estate". The Panvel page title is now "Panvel Real Estate Agent &
+  Property Broker | Shri Sidhanath" (59 characters, same words, "Panvel
+  Real Estate" first) and its description opens "Panvel real estate
+  agent & property dealer — call …", so the two snippets differ and the
+  Panvel page carries the "Panvel real estate" phrasing the 25 Nov
+  content already answers. Homepage, H1 and body unchanged; no new facts.
+  Measure: Panvel page appearances, position and clicks, and "real estate
+  panvel", for 14 days after it goes live vs 7–13 Dec. Same day,
+  `projects.html` gained the `og:description` it lacked (WhatsApp and
+  Facebook showed no summary when the page was forwarded), and
+  `check:seo` now fails on any sitemap page without `og:title`,
+  `og:description` or `og:image` (checked: it failed on the old
+  projects page). Sitemap lastmod: Panvel and projects 2026-12-15.
+  Checks: build OK; check:seo 0 failures, 0 warnings; npm test 22/22;
+  Panvel, projects and homepage at 390 and 1440 px: 200, one H1, phone
+  and WhatsApp links, no sideways scroll, 0 page errors.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

@@ -108,6 +108,13 @@ for (const url of urls) {
     descriptions.set(d, path);
   }
 
+  // Share previews (WhatsApp, Facebook): a page without og:description shows
+  // a bare link when someone forwards it (projects.html until 2026-12-15).
+  for (const prop of ['og:title', 'og:description', 'og:image']) {
+    const m = html.match(new RegExp(`<meta\\s+property="${prop}"\\s+content="([^"]*)"`));
+    if (!m || !m[1].trim()) fail(`${path}: no ${prop} (share preview)`);
+  }
+
   const canonical = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/);
   if (!canonical) fail(`${path}: no canonical`);
   else if (canonical[1] !== url) fail(`${path}: canonical ${canonical[1]} differs from sitemap URL ${url}`);

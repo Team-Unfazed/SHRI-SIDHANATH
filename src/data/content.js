@@ -338,9 +338,9 @@ export const locationPages = [
     path: '/real-estate-agent-panvel.html',
     navLabel: 'Panvel',
     breadcrumbLabel: 'Panvel',
-    title: 'Real Estate Agent & Property Broker in Panvel | Shri Sidhanath',
+    title: 'Panvel Real Estate Agent & Property Broker | Shri Sidhanath',
     metaDescription:
-      "Real estate agent & property dealer in Panvel — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Buy, sell or rent flats, land and shops in Panvel, Kharghar, Kamothe, Taloja & Ulwe.",
+      "Panvel real estate agent & property dealer — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Buy, sell or rent flats, land and shops in Panvel, Kharghar, Kamothe, Taloja & Ulwe.",
     kicker: 'Panvel desk',
     h1: 'Real estate agent in Panvel — New Panvel, Kharghar, Kamothe, Taloja, Ulwe & Kalamboli',
     lede:
