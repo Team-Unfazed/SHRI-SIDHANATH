@@ -3,6 +3,7 @@ import SplitReveal from '../components/SplitReveal';
 import Pill from '../components/Pill';
 import Reveal from '../components/Reveal';
 import { site, tel, mailto } from '../data/site';
+import { trackEvent } from '../lib/tracking';
 import './Footer.css';
 
 const MAIN = [
@@ -40,6 +41,7 @@ export default function Footer({ ref }) {
     const subject = encodeURIComponent('Property enquiry');
     const body = encodeURIComponent(q.trim());
     const query = body ? '?subject=' + subject + '&body=' + body : '?subject=' + subject;
+    trackEvent('generate_lead', { form: 'footer_email' });
     window.location.href = mailto + query;
   };
 

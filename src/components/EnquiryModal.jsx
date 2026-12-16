@@ -3,6 +3,7 @@ import { introComplete } from '../lib/intro';
 import { site } from '../data/site';
 import { gsap } from '../lib/motion';
 import { saveEnquiry } from '../lib/enquiries';
+import { sourceNote, trackEvent } from '../lib/tracking';
 import './EnquiryModal.css';
 
 const TRANSACTION_TYPES = [
@@ -224,11 +225,18 @@ export default function EnquiryModal() {
         full_name: name.trim(),
         phone: phone.trim(),
         property_type: intent,
-        message: `${selectedConfig}. ${budgetNote.trim()}`.trim(),
+        // The source line (e.g. "Source: Google, first page
+        // /real-estate-agent-kharghar.html") tells the desk which search or
+        // page each enquiry came from; see src/lib/tracking.js.
+        message: [`${selectedConfig}. ${budgetNote.trim()}`.trim(), sourceNote()]
+          .filter(Boolean)
+          .join(' | '),
       }).catch(() => {});
     } catch {
       // Non-blocking
     }
+
+    trackEvent('generate_lead', { form: 'enquiry', intent });
 
     // Brief tactile transition before revealing 3D tick checkmark
     setTimeout(() => {

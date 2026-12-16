@@ -522,6 +522,40 @@ same way it was fixed on 2026-10-06.
   Checks: build OK; check:seo 0 failures, 0 warnings; npm test 22/22;
   Panvel, projects and homepage at 390 and 1440 px: 200, one H1, phone
   and WhatsApp links, no sideways scroll, 0 page errors.
+- **Enquiry tracking (2026-12-16):** the site had no analytics at all
+  (no GA4, no Vercel Analytics, no tag manager), so nothing could say which
+  calls, WhatsApp chats or enquiries came from Google, an area page or an AI
+  assistant. Search Console counts clicks, not enquiries, and most of the
+  site's searches are "contact number" searches where Google shows the phone
+  number and people may call without clicking. Meanwhile Google's AI
+  features (AI Overviews / AI Mode) showed the site 1,370 times from 15 Sep
+  to 14 Dec (homepage 1,234, 11 clicks), rising from about 6 a day in
+  October to about 32 a day in December. `src/lib/tracking.js`, imported by
+  every page entry, now:
+  1. **Always:** records the first page a visitor opens in a tab and where
+     they came from (`Google`, `Bing`, `ChatGPT`, `Perplexity`, `Gemini`,
+     `Facebook`, …, `direct`, or the link's `utm_source`) in
+     sessionStorage. Only the referring host name is kept. The enquiry form
+     appends it to the message it already saves to Supabase, e.g.
+     `2 BHK. | Source: Google, first page /real-estate-agent-kharghar.html`,
+     so every enquiry in `website_enquiries` names its source. No new
+     columns: the insert still sends only full_name, phone, property_type
+     and message.
+  2. **Only once `VITE_GA4_ID` is set** (Vercel → Project → Settings →
+     Environment Variables, value `G-…`, then redeploy): loads gtag.js after
+     the page's load event and sends `phone_click`, `whatsapp_click`,
+     `email_click` and `generate_lead` with the page path and first-touch
+     source. Mark the first, second and fourth as key events in GA4. Before
+     switching it on, add a line about analytics cookies to the site's
+     privacy wording (India's DPDP Act). Without the variable no script
+     loads and no request goes to Google.
+  Checks: build OK; check:seo 0/0; npm test 22/22; `npm run test:tracking`
+  10/10 without GA4 and 12/12 with a test ID (`G-TEST12345`, separate
+  build): first touch from a Google referrer on the Kharghar page survives
+  moving to the homepage, the stubbed Supabase insert carries the source
+  line and only the four existing fields, phone and WhatsApp clicks produce
+  events with page and source, no googletagmanager request without the ID;
+  all 9 pages at 390 px: 200, one H1, no sideways scroll, 0 page errors.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
