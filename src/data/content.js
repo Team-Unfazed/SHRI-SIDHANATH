@@ -994,3 +994,112 @@ export const locationPages = [
     ],
   },
 ];
+
+// Service landing pages: same layout as the area pages (LocationPage.jsx) but
+// organised around one kind of work rather than one place, so they are kept
+// out of `locationPages` and the "Real estate agent in <area>" link lists.
+//
+// Rentals (added 2026-12-17). Search Console, 17 Sep-16 Dec 2026: rental
+// searches are the largest group of non-brand queries with no page of their
+// own — "brokers in panvel for rent" (157 impressions, position 5.6, 2
+// clicks), "panvel room rent agent contact number" (45, 6.7-7.8), "broker in
+// kharghar for rent" (16, 8.6), "panvel broker number for rent", "shop for
+// rent in panvel" and some 25 "...for rent near me" variants — about 250
+// impressions and 3 clicks, nearly all landing on the homepage, whose title
+// says nothing about renting. Every fact below is already stated elsewhere on
+// the site (areas, brokerage agreed up front, leave and licence registration,
+// tenant police verification, Harbour line stations, commercial and Taloja
+// industrial work); no rents, fees or listings are claimed.
+export const servicePages = [
+  {
+    id: 'rent-panvel',
+    slug: 'rental-broker-panvel.html',
+    path: '/rental-broker-panvel.html',
+    navLabel: 'Panvel rentals',
+    linkLabel: 'Rental broker in Panvel',
+    breadcrumbLabel: 'Rentals in Panvel',
+    title: 'Panvel Rental Broker: Flats & Rooms for Rent | Shri Sidhanath',
+    metaDescription:
+      'Flats, rooms and shops for rent in Panvel — call or WhatsApp +91 80655 32578. MahaRERA-registered rental broker, 4.8★ on Google (149 reviews). New Panvel, Kharghar, Kamothe, Kalamboli, Taloja & Ulwe.',
+    kicker: 'Rentals',
+    h1: 'Rental broker in Panvel — flats, rooms and shops for rent',
+    lede:
+      'Looking for a flat or a room on rent in Panvel, or a tenant for one? The New Panvel desk takes rental requirements from both sides, with the brokerage agreed before any work starts.',
+    intro: [
+      "Shri Sidhanath Constructions & Estate Consultant is a MahaRERA-registered (A52000004595) real estate agency and property broker in New Panvel, rated 4.8 on Google from 149 reviews. Rentals are a regular part of the desk's work: tenants looking for a flat, room, row house, shop or office on rent, and landlords looking for a tenant, across New Panvel, Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe.",
+      'Most rental enquiries start with three things: the area or station you need to be near, the budget, and the move-in date. Share those on a call or WhatsApp and the desk shortlists what is currently available, arranges visits, and once terms are agreed coordinates the leave and licence agreement, its registration and the tenant details the landlord shares with the police.',
+    ],
+    heroImage: '/images/locations/new-panvel-office-1200.webp',
+    heroImageSmall: '/images/locations/new-panvel-office-800.webp',
+    heroImageAlt: 'The Shri Sidhanath shopfront in New Panvel at night, MahaRERA seal above the door.',
+    serviceAreas: ['Panvel', 'New Panvel', 'Kharghar', 'Kamothe', 'Kalamboli', 'Taloja', 'Ulwe'],
+    marketsLabel: 'Where to rent',
+    marketsHeading: 'Renting across the Panvel node',
+    faqHeading: 'Renting in Panvel, answered',
+    ctaHeading: 'Looking for a flat, room or shop on rent?',
+    submarkets: [
+      {
+        name: 'New Panvel, East and West',
+        pagePath: '/real-estate-agent-new-panvel.html',
+        note:
+          "The office's own neighbourhood, including Khanda Colony: flats and rooms on rent for tenants who want Panvel station within reach, and shops on the main roads.",
+      },
+      {
+        name: 'Kharghar',
+        pagePath: '/real-estate-agent-kharghar.html',
+        note: 'Flats on rent in CIDCO-origin buildings and newer towers, for tenants and for landlords looking for one.',
+      },
+      {
+        name: 'Kamothe',
+        pagePath: '/real-estate-agent-kamothe.html',
+        note:
+          'Flats and rooms on rent in its numbered sectors. Commuters usually ask about the Harbour line first: Mansarovar and Khandeshwar are the nearby stations.',
+      },
+      {
+        name: 'Kalamboli',
+        pagePath: '/real-estate-agent-kalamboli.html',
+        note: 'CIDCO-sector flats on rent, and shops and commercial units along its busy roads.',
+      },
+      {
+        name: 'Taloja and Ulwe',
+        note:
+          "Flats on rent in both nodes, plus godowns and industrial units near Taloja's MIDC belt for businesses that need space rather than a home.",
+      },
+      {
+        name: 'Shops, offices and godowns',
+        note:
+          'Commercial space on rent across the Panvel node: shops and retail frontage, office floors, godowns and industrial units, with the industrial work concentrated towards Taloja.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is there a rental broker in Panvel for flats and rooms?',
+        a: 'Yes. Shri Sidhanath, a MahaRERA-registered (A52000004595) property broker in New Panvel rated 4.8 on Google from 149 reviews, takes rental requirements from tenants and landlords across New Panvel, Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe: flats, rooms, row houses, shops and offices. Call or WhatsApp +91 80655 32578.',
+      },
+      {
+        q: 'What is the contact number for a room rent agent in Panvel?',
+        a: 'Call or WhatsApp Shri Sidhanath on +91 80655 32578, open 9:00 to 22:00 daily. Say which area or station you need to be near, your budget, the flat size or room you want and your move-in date, and the desk will shortlist what is currently available.',
+      },
+      {
+        q: 'How much brokerage does a rental broker charge in Panvel?',
+        a: 'At Shri Sidhanath the brokerage is agreed up front for each rental rather than published as a fixed rate, since it depends on the property and the deal. Ask for the figure on the first call; you will have it before any visit is arranged.',
+      },
+      {
+        q: 'What paperwork is needed to rent a flat in Panvel?',
+        a: 'In Maharashtra a residential rental is normally signed as a leave and licence agreement, which has to be registered, with stamp duty and a registration fee paid on it. Both sides provide identity and address proof. Landlords are also expected to share tenant details with the local police for verification. Plan for all three before the move-in date; the desk coordinates them once terms are agreed.',
+      },
+      {
+        q: 'I own a flat in Panvel. Can you find a tenant for it?',
+        a: 'Yes. Landlords in New Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe list flats, shops and offices with the desk. It shows the property to prospective tenants, and once terms are agreed it coordinates the leave and licence agreement and its registration. Brokerage is agreed before any work starts.',
+      },
+      {
+        q: 'Do you have shops and offices for rent in Panvel?',
+        a: 'The desk handles commercial rentals alongside homes: shops and retail frontage, office floors, godowns and industrial units, with the industrial work concentrated towards Taloja and its MIDC belt. Call +91 80655 32578 with the area, size and budget and it will tell you what is currently available.',
+      },
+      {
+        q: 'Where is the office for rental enquiries in Panvel?',
+        a: 'Office 1, Siddhivinayak Krupa CHS Ltd, Plot 18, Sector 7, New Panvel West, Navi Mumbai 410206, within walking distance of Panvel railway station and open 9:00 to 22:00 daily. Visits to rental flats are arranged at a time that suits you.',
+      },
+    ],
+  },
+];

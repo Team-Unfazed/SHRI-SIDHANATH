@@ -3,7 +3,7 @@ import Label from '../components/Label';
 import Pill from '../components/Pill';
 import SplitReveal from '../components/SplitReveal';
 import Reveal from '../components/Reveal';
-import { locationPages } from '../data/content';
+import { locationPages, servicePages } from '../data/content';
 import { site, tel } from '../data/site';
 import './LocationPage.css';
 
@@ -22,6 +22,9 @@ import './LocationPage.css';
 export default function LocationPage({ data }) {
   const [open, setOpen] = useState(0);
   const others = locationPages.filter((l) => l.id !== data.id);
+  // Service pages (rentals) are linked from every page but are not areas, so
+  // they keep their own label instead of the area name.
+  const services = servicePages.filter((l) => l.id !== data.id);
 
   return (
     <>
@@ -99,8 +102,10 @@ export default function LocationPage({ data }) {
         <section className="locp__markets band" id="markets">
           <div className="wrap">
             <Reveal className="locp__markets-head">
-              <Label>Micro-markets</Label>
-              <h2 className="h2 locp__markets-title">Where in {data.navLabel}, exactly</h2>
+              <Label>{data.marketsLabel || 'Micro-markets'}</Label>
+              <h2 className="h2 locp__markets-title">
+                {data.marketsHeading || `Where in ${data.navLabel}, exactly`}
+              </h2>
             </Reveal>
             <ul className="locp__markets-grid">
               {data.submarkets.map((m, i) => (
@@ -125,7 +130,7 @@ export default function LocationPage({ data }) {
           <div className="wrap">
             <Reveal className="locp__faq-head">
               <Label>Frequently asked questions</Label>
-              <h2 className="h2 locp__faq-title">{data.navLabel}, answered</h2>
+              <h2 className="h2 locp__faq-title">{data.faqHeading || `${data.navLabel}, answered`}</h2>
             </Reveal>
 
             <ul className="locp__faq-list">
@@ -156,7 +161,7 @@ export default function LocationPage({ data }) {
 
         <section className="locp__cta band on-dark">
           <div className="wrap locp__cta-inner">
-            <h2 className="h2">Looking for something in {data.navLabel}?</h2>
+            <h2 className="h2">{data.ctaHeading || `Looking for something in ${data.navLabel}?`}</h2>
             <p className="lede">Tell the desk what you need and we will come back with a shortlist.</p>
             <div className="locp__cta-actions">
               <Pill href={site.whatsapp} target="_blank" rel="noreferrer">
@@ -171,6 +176,11 @@ export default function LocationPage({ data }) {
               {others.map((o) => (
                 <a key={o.id} href={o.path}>
                   {o.navLabel}
+                </a>
+              ))}
+              {services.map((o) => (
+                <a key={o.id} href={o.path}>
+                  {o.linkLabel}
                 </a>
               ))}
               <a href="/#locations">Mumbai, Thane &amp; Pune</a>

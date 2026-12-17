@@ -17,7 +17,7 @@
  */
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { locationPages } from '../src/data/content.js';
+import { locationPages, servicePages } from '../src/data/content.js';
 import { areaGuides } from '../src/data/areaGuides.js';
 import { site } from '../src/data/site.js';
 
@@ -169,6 +169,13 @@ for (const hub of ['index.html', 'projects.html']) {
 }
 // Every area page in the sitemap.
 for (const p of pagePaths) if (!urls.includes(ORIGIN + p)) fail(`${p} is not in sitemap.xml`);
+// Service pages (rentals): linked from the homepage and every area page, and in the sitemap.
+for (const { path: p } of servicePages) {
+  if (!urls.includes(ORIGIN + p)) fail(`${p} is not in sitemap.xml`);
+  for (const hub of ['index.html', ...locationPages.map((l) => l.slug)]) {
+    if (!readFileSync(join(DIST, hub), 'utf8').includes(`href="${p}"`)) fail(`${hub} does not link to ${p}`);
+  }
+}
 
 console.log(`\n${urls.length} pages checked: ${failures} failure(s), ${warnings} warning(s).`);
 process.exit(failures ? 1 : 0);

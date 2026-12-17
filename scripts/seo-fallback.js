@@ -12,7 +12,7 @@
  * Because it is generated from src/data, the fallback cannot drift from the
  * page. Edit the data, not this file.
  */
-import { services, locations, faqs, locationPages } from '../src/data/content.js';
+import { services, locations, faqs, locationPages, servicePages } from '../src/data/content.js';
 import { projects } from '../src/data/projects.js';
 import { site } from '../src/data/site.js';
 import { areaGuides } from '../src/data/areaGuides.js';
@@ -47,7 +47,9 @@ function homeFallback() {
   // every location page, Kharghar included, is one link from the homepage HTML.
   const guides = `<p>Area guides: ${locationPages
     .map((o) => `<a href="${esc(o.path)}">Real estate agent in ${esc(o.navLabel)}</a>`)
-    .join(' &middot; ')}</p>`;
+    .join(' &middot; ')}</p>${servicePages
+    .map((o) => `<p><a href="${esc(o.path)}">${esc(o.linkLabel)}</a></p>`)
+    .join('')}`;
   const proj = projects
     .map((p) => `<li>${esc(p.name)}, ${esc(p.area)}${p.config ? ` (${esc(p.config)})` : ''}</li>`)
     .join('');
@@ -132,10 +134,14 @@ function locationFallback(lp) {
   // Mirrors the "Also serving" links LocationPage.jsx renders, so a crawler
   // reading the HTML before React mounts can reach every sibling page directly
   // instead of only via the homepage.
-  const others = locationPages
-    .filter((o) => o.id !== lp.id)
-    .map((o) => `<a href="${esc(o.path)}">Real estate agent in ${esc(o.navLabel)}</a>`)
-    .join(' &middot; ');
+  const others = [
+    ...locationPages
+      .filter((o) => o.id !== lp.id)
+      .map((o) => `<a href="${esc(o.path)}">Real estate agent in ${esc(o.navLabel)}</a>`),
+    ...servicePages
+      .filter((o) => o.id !== lp.id)
+      .map((o) => `<a href="${esc(o.path)}">${esc(o.linkLabel)}</a>`),
+  ].join(' &middot; ');
 
   return `
       <main data-fallback>
@@ -147,7 +153,7 @@ function locationFallback(lp) {
           Phone <a href="tel:${esc(site.phoneIntl)}">${esc(site.phoneDisplay)}</a>. Open
           ${esc(site.google.hoursLabel)}. ${esc(site.reraAuthority)} ${esc(site.rera)}.
         </address>
-        <section><h2>Micro-markets in ${esc(lp.navLabel)}</h2><ul>${sub}</ul></section>
+        <section><h2>${esc(lp.marketsHeading || `Micro-markets in ${lp.navLabel}`)}</h2><ul>${sub}</ul></section>
         <section><h2>Frequently asked questions</h2>${faq}</section>
         <nav aria-label="Other areas we serve"><p>Also serving: ${others}</p></nav>
         <p><a href="/">Shri Sidhanath, real estate agent in Panvel</a> &middot;
@@ -235,7 +241,7 @@ export default function seoFallback() {
         .replace('<!--seo:projects-->', projectsFallback())
         .replace('<!--seo:projects-schema-->', projectsSchema());
 
-      for (const lp of locationPages) {
+      for (const lp of [...locationPages, ...servicePages]) {
         out = out
           .replace(`<!--seo:${lp.id}-->`, locationFallback(lp))
           .replace(`<!--seo:${lp.id}-schema-->`, locationSchema(lp));

@@ -556,6 +556,31 @@ same way it was fixed on 2026-10-06.
   line and only the four existing fields, phone and WhatsApp clicks produce
   events with page and source, no googletagmanager request without the ID;
   all 9 pages at 390 px: 200, one H1, no sideways scroll, 0 page errors.
+- **Rental broker page (2026-12-17):** `rental-broker-panvel.html`.
+  Search Console (17 Sep–16 Dec) showed rental searches as the largest
+  non-brand query group with no page of their own: "brokers in panvel for
+  rent" (157 impressions, position 5.6, 2 clicks), "panvel room rent agent
+  contact number" (45, 6.7), "broker in kharghar for rent" (16, 8.6), "panvel
+  broker number for rent", "shop for rent in panvel" and ~25 "…for rent near
+  me" variants: about 250 impressions and 3 clicks, nearly all on the
+  homepage, whose title does not mention renting. The page is a service page,
+  not another area page: its data is `servicePages` in `src/data/content.js`
+  (kept out of `locationPages` so it does not appear as "Real estate agent in
+  …" in the area link lists), rendered by the same `LocationPage.jsx`, which
+  now takes optional `marketsLabel`, `marketsHeading`, `faqHeading` and
+  `ctaHeading`. Content uses only facts already on the site (areas, brokerage
+  agreed up front, registered leave and licence agreement, tenant police
+  verification, Mansarovar/Khandeshwar stations, Taloja commercial work); no
+  rents, fees or listings are claimed. Linked from the footer and homepage
+  HTML, and from every area page's "Also serving" row; in the sitemap and
+  llms.txt. `check:seo` now fails if a service page is missing from the
+  sitemap or not linked from the homepage and every area page. Watch for:
+  the homepage should keep its rental impressions for a few weeks while
+  Google picks the new page up; if both pages split "brokers in panvel for
+  rent" for more than a month, revisit the homepage rental FAQ. Checks:
+  build OK; check:seo 0 failures, 0 warnings (10 pages); npm test 22/22;
+  test:tracking 10/10; homepage, rental, Panvel and Kamothe pages at 390 and
+  1440 px: 200, one H1, phone link, no sideways scroll, 0 page errors.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

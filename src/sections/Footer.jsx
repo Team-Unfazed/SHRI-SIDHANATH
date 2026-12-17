@@ -18,6 +18,7 @@ const MAIN = [
   { label: 'Agent in Kharghar', href: '/real-estate-agent-kharghar.html' },
   { label: 'Agent in Kamothe', href: '/real-estate-agent-kamothe.html' },
   { label: 'Agent in Kalamboli', href: '/real-estate-agent-kalamboli.html' },
+  { label: 'Rentals in Panvel', href: '/rental-broker-panvel.html' },
 ];
 
 const PRACTICE = [

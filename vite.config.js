@@ -18,7 +18,7 @@ export default defineConfig({
     // The real-estate-agent-*.html entries are the location landing
     // pages (Panvel, New Panvel, Raigad, Navi Mumbai, Kharghar, Kamothe, Kalamboli —
     // src/data/content.js's `locationPages`), added for local SEO coverage
-    // beyond the homepage.
+    // beyond the homepage, plus rental-broker-panvel.html (`servicePages`).
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
@@ -31,6 +31,7 @@ export default defineConfig({
         kharghar: resolve(import.meta.dirname, 'real-estate-agent-kharghar.html'),
         kamothe: resolve(import.meta.dirname, 'real-estate-agent-kamothe.html'),
         kalamboli: resolve(import.meta.dirname, 'real-estate-agent-kalamboli.html'),
+        rentPanvel: resolve(import.meta.dirname, 'rental-broker-panvel.html'),
       },
     },
   },
