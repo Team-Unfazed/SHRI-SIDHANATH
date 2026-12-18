@@ -581,6 +581,27 @@ same way it was fixed on 2026-10-06.
   build OK; check:seo 0 failures, 0 warnings (10 pages); npm test 22/22;
   test:tracking 10/10; homepage, rental, Panvel and Kamothe pages at 390 and
   1440 px: 200, one H1, phone link, no sideways scroll, 0 page errors.
+- **WhatsApp buttons open with a first message (2026-12-18):** every
+  "WhatsApp the desk" button opened an empty chat, so a WhatsApp enquiry
+  said nothing about which page it started on, and the site has no
+  analytics until `VITE_GA4_ID` is set (the enquiry form already records
+  its source since 16 Dec; WhatsApp did not). Search Console 11–17 Dec: the
+  area pages earned 8 of the site's 17 clicks (Navi Mumbai 4, Kamothe 2,
+  Kalamboli 1, Raigad 1), so most search visitors now land on an area page.
+  `src/data/site.js` gains `waLink(text)`, `waHome` and `waForPage(page)`.
+  Area pages open WhatsApp with "Hi Shri Sidhanath, I found your <area>
+  page. I'm looking for property in <area> — budget and BHK: "; the rental
+  page asks about renting (its own `whatsappText` in `servicePages`); the
+  projects page names new projects; the homepage's floating menu, FAQ and
+  footer buttons say "I found you on your website". The visitor sees the
+  text and can edit or delete it before sending; nothing is sent for them.
+  The enquiry-form and property-detail WhatsApp messages are unchanged.
+  This is a conversion and attribution change, not a ranking change: the
+  desk can count WhatsApp chats per page from the first line. Checks: build
+  OK; check:seo 0/0 (10 pages); npm test 22/22; `test:tracking` 13/13
+  (three new checks: Kharghar, rental and homepage links carry their
+  message); all 10 pages at 390 and 1440 px: 200, one H1, every WhatsApp
+  link prefilled, phone link, no sideways scroll, 0 page errors.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

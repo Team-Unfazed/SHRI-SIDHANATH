@@ -4,7 +4,7 @@ import Pill from '../components/Pill';
 import SplitReveal from '../components/SplitReveal';
 import Reveal from '../components/Reveal';
 import { locationPages, servicePages } from '../data/content';
-import { site, tel } from '../data/site';
+import { site, tel, waForPage } from '../data/site';
 import './LocationPage.css';
 
 /**
@@ -25,6 +25,8 @@ export default function LocationPage({ data }) {
   // Service pages (rentals) are linked from every page but are not areas, so
   // they keep their own label instead of the area name.
   const services = servicePages.filter((l) => l.id !== data.id);
+  // WhatsApp opens with a first line naming this page (editable before sending).
+  const wa = waForPage(data);
 
   return (
     <>
@@ -64,7 +66,7 @@ export default function LocationPage({ data }) {
               <p className="lede locp__lede">{data.lede}</p>
               <div className="locp__hero-actions">
                 <Pill href={tel}>{site.phoneDisplay}</Pill>
-                <Pill as="a" href={site.whatsapp} target="_blank" rel="noreferrer" tone="ghost">
+                <Pill as="a" href={wa} target="_blank" rel="noreferrer" tone="ghost">
                   WhatsApp the desk
                 </Pill>
               </div>
@@ -164,7 +166,7 @@ export default function LocationPage({ data }) {
             <h2 className="h2">{data.ctaHeading || `Looking for something in ${data.navLabel}?`}</h2>
             <p className="lede">Tell the desk what you need and we will come back with a shortlist.</p>
             <div className="locp__cta-actions">
-              <Pill href={site.whatsapp} target="_blank" rel="noreferrer">
+              <Pill href={wa} target="_blank" rel="noreferrer">
                 WhatsApp the desk
               </Pill>
               <Pill href={tel} tone="ghost">

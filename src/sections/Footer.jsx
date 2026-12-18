@@ -2,7 +2,7 @@ import { useState } from 'react';
 import SplitReveal from '../components/SplitReveal';
 import Pill from '../components/Pill';
 import Reveal from '../components/Reveal';
-import { site, tel, mailto } from '../data/site';
+import { site, tel, mailto, waHome } from '../data/site';
 import { trackEvent } from '../lib/tracking';
 import './Footer.css';
 
@@ -99,7 +99,7 @@ export default function Footer({ ref }) {
                 <a href={tel}>{site.phoneDisplay}</a>
               </li>
               <li>
-                <a href={site.whatsapp} target="_blank" rel="noreferrer">
+                <a href={waHome} target="_blank" rel="noreferrer">
                   WhatsApp
                 </a>
               </li>

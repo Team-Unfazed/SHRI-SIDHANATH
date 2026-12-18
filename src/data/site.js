@@ -65,3 +65,23 @@ export const navLinks = [
 
 export const tel = `tel:${site.phoneIntl}`;
 export const mailto = `mailto:${site.emails[0]}`;
+
+// WhatsApp link that opens the chat with a first message already typed. The
+// visitor sees it and can edit or delete it before sending; nothing is sent
+// on their behalf. The message names the page they came from, so the desk can
+// tell which page a WhatsApp enquiry started on (the site has no analytics
+// unless VITE_GA4_ID is set, and a blank chat says nothing). Added 2026-12-18.
+export const waLink = (text) => `${site.whatsapp}?text=${encodeURIComponent(text)}`;
+
+// Homepage and site-wide WhatsApp buttons.
+export const waHome = waLink(
+  "Hi Shri Sidhanath, I found you on your website. I'm looking for property — area, budget and BHK: "
+);
+
+// Area and service pages: `navLabel` is the page's area name ("Kamothe"),
+// or a page can set its own `whatsappText` in src/data/content.js.
+export const waForPage = (page) =>
+  waLink(
+    page.whatsappText ||
+      `Hi Shri Sidhanath, I found your ${page.navLabel} page. I'm looking for property in ${page.navLabel} — budget and BHK: `
+  );

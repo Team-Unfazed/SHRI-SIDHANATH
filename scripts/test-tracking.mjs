@@ -57,6 +57,16 @@ const p3 = await ctx.newPage(); await p3.goto(base + '/real-estate-agent-panvel.
 ok(JSON.parse(await p3.evaluate(() => sessionStorage.getItem('ss_first_touch'))).source === 'gbp', 'utm_source wins over referrer');
 const p4 = await ctx.newPage(); await p4.goto(base + '/real-estate-agent-panvel.html', { referer: 'https://chatgpt.com/', waitUntil: 'load' });
 ok(JSON.parse(await p4.evaluate(() => sessionStorage.getItem('ss_first_touch'))).source === 'ChatGPT', 'ChatGPT referrer named');
+// 5. WhatsApp buttons open with a first message naming the page (2026-12-18).
+const waTexts = async (p) => p.$$eval('a[href*="wa.me"]', (as) => as.map((a) => new URL(a.href).searchParams.get('text') || ''));
+const kh = await waTexts(pg.url().includes('kharghar') ? pg : await (async () => { const p = await ctx.newPage(); await p.goto(base + '/real-estate-agent-kharghar.html', { waitUntil: 'load' }); return p; })());
+ok(kh.length >= 2 && kh.every((t) => t.includes('Kharghar page') && t.includes('property in Kharghar')), 'Kharghar page WhatsApp links name Kharghar: ' + JSON.stringify(kh[0]));
+const rp = await ctx.newPage(); await rp.goto(base + '/rental-broker-panvel.html', { waitUntil: 'load' });
+const rt = await waTexts(rp);
+ok(rt.length >= 2 && rt.every((t) => t.includes('Panvel rentals page') && t.includes('on rent')), 'rental page WhatsApp links ask about renting: ' + JSON.stringify(rt[0]));
+const hp = await ctx.newPage(); await hp.goto(base + '/?nomotion', { waitUntil: 'load' });
+const ht = await waTexts(hp);
+ok(ht.length >= 2 && ht.every((t) => t.includes('found you on your website')), `homepage WhatsApp links (${ht.length}) carry the website line`);
 ok(errs.length === 0, 'no page errors ' + errs.join(';'));
 console.log(`\n${pass} passed, ${fail} failed`);
 await b.close(); process.exit(fail ? 1 : 0);

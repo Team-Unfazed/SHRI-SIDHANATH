@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { site, tel } from '../data/site';
+import { site, tel, waHome } from '../data/site';
 import './FloatingNav.css';
 
 const LINKS = [
@@ -167,7 +167,7 @@ export default function FloatingNav({ count }) {
             </svg>
             Call now
           </a>
-          <a className="fmenu__btn" href={site.whatsapp} target="_blank" rel="noreferrer">
+          <a className="fmenu__btn" href={waHome} target="_blank" rel="noreferrer">
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
               <path
                 d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20Z"

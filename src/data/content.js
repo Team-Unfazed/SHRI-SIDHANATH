@@ -1017,6 +1017,8 @@ export const servicePages = [
     path: '/rental-broker-panvel.html',
     navLabel: 'Panvel rentals',
     linkLabel: 'Rental broker in Panvel',
+    whatsappText:
+      "Hi Shri Sidhanath, I found your Panvel rentals page. I'm looking for a place on rent / a tenant — area, budget and move-in date: ",
     breadcrumbLabel: 'Rentals in Panvel',
     title: 'Panvel Rental Broker: Flats & Rooms for Rent | Shri Sidhanath',
     metaDescription:

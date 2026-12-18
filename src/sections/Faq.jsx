@@ -3,7 +3,7 @@ import Label from '../components/Label';
 import Pill from '../components/Pill';
 import Reveal from '../components/Reveal';
 import { faqs } from '../data/content';
-import { site } from '../data/site';
+import { site, waHome } from '../data/site';
 import './Faq.css';
 
 /**
@@ -45,7 +45,7 @@ export default function Faq() {
               </figcaption>
             </figure>
             <p className="faq__open mono-sm">Open {site.google.hoursLabel}</p>
-            <Pill tone="white" href={site.whatsapp} target="_blank" rel="noreferrer" className="pill--block-sm">
+            <Pill tone="white" href={waHome} target="_blank" rel="noreferrer" className="pill--block-sm">
               Ask on WhatsApp
             </Pill>
           </Reveal>

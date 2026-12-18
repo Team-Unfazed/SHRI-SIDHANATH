@@ -7,7 +7,7 @@ import ProjectCard from '../components/ProjectCard';
 import PropertyDetail from '../components/PropertyDetail';
 import EnquiryModal from '../components/EnquiryModal';
 import { useProjects } from '../hooks/useProjects';
-import { site } from '../data/site';
+import { site, waLink } from '../data/site';
 import { areaGuides, guideFor } from '../data/areaGuides';
 import { gsap, reducedMotion, initTilt, ScrollTrigger } from '../lib/motion';
 import './ProjectsPage.css';
@@ -168,7 +168,7 @@ export default function ProjectsPage() {
               Tell the desk what you need and we will come back with a shortlist.
             </p>
             <div className="pp__cta-actions">
-              <Pill href={site.whatsapp} target="_blank" rel="noreferrer">
+              <Pill href={waLink("Hi Shri Sidhanath, I found your projects page. I'm interested in a new project — name or area, budget and BHK: ")} target="_blank" rel="noreferrer">
                 WhatsApp the desk
               </Pill>
               <Pill href={`tel:${site.phoneIntl}`} tone="ghost">
