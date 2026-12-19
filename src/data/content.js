@@ -793,6 +793,24 @@ export const locationPages = [
         note:
           'Rental requirements for tenants and landlords, agreed with the brokerage fixed up front rather than discovered at the end.',
       },
+      // Added 2026-12-19. Kharghar is the area page with the most Google
+      // appearances (153 in 11-17 Dec, avg position 8.4, 0 clicks) but, unlike
+      // the Kamothe and Kalamboli pages, it said nothing local: no station, no
+      // commute. These two cards and the "which part of Kharghar" FAQ add that
+      // context. Facts: Kharghar station is on the Harbour line; Navi Mumbai
+      // Metro Line 1 (CBD Belapur to Pendhar, through Kharghar, stations
+      // include Central Park) opened 17 Nov 2023 (CIDCO; Wikipedia "Line 1
+      // (Navi Mumbai Metro)"). No sector numbers beyond those already on the page.
+      {
+        name: 'Near Kharghar station',
+        note:
+          'Kharghar railway station is on the Harbour line, so tenants and buyers who commute by train usually start with the sectors within walking distance of it. Resale and rental flats here are mostly in CIDCO-origin society buildings.',
+      },
+      {
+        name: 'Along Metro Line 1 and the newer sectors',
+        note:
+          'Navi Mumbai Metro Line 1 runs from CBD Belapur through Kharghar, past Central Park, to Pendhar. The newer towers are mostly in the higher-numbered sectors on the Taloja side, such as Sector 36, where Sai World Empire stands.',
+      },
       {
         name: 'New projects in Kharghar',
         note:
@@ -820,6 +838,10 @@ export const locationPages = [
       {
         q: 'Is there a broker in Kharghar who handles rentals?',
         a: 'Yes. Shri Sidhanath takes rental requirements from both tenants and landlords in Kharghar, with the brokerage agreed up front before any work starts. In Maharashtra a residential rental is normally signed as a leave and licence agreement, which has to be registered, and landlords are expected to share tenant details with the local police for verification; plan for both before the move-in date. Call or WhatsApp +91 80655 32578 with your budget, sector and move-in date.',
+      },
+      {
+        q: 'Which part of Kharghar should I look at to buy or rent a flat?',
+        a: 'Start from your commute and the age of building you want. If you travel by Harbour line train, look first at the sectors within walking distance of Kharghar station. If you travel within Navi Mumbai, the sectors along Metro Line 1, which runs from CBD Belapur through Kharghar and Central Park to Pendhar, are worth comparing. Newer towers are mostly in the higher-numbered sectors on the Taloja side, while the sectors nearer the station are mostly older CIDCO-origin society buildings, where OC status and society paperwork need a closer look. Call or WhatsApp +91 80655 32578 with your budget, flat size and where you travel to, and the desk will shortlist across Kharghar and, if useful, Kamothe next door.',
       },
       {
         q: 'What checks are done on a resale flat in Kharghar?',

@@ -602,6 +602,20 @@ same way it was fixed on 2026-10-06.
   (three new checks: Kharghar, rental and homepage links carry their
   message); all 10 pages at 390 and 1440 px: 200, one H1, every WhatsApp
   link prefilled, phone link, no sideways scroll, 0 page errors.
+- **Kharghar page gets local commute context (2026-12-19):** Kharghar is
+  the area page Google shows most (153 appearances in 11-17 Dec, position
+  8.4, 0 clicks; "kharghar broker contact number" 51 and "kharghar real
+  estate agents" 26 over 30 days) but, unlike Kamothe and Kalamboli, it said
+  nothing about the place itself. Two new cards ("Near Kharghar station",
+  "Along Metro Line 1 and the newer sectors") and a FAQ "Which part of
+  Kharghar should I look at to buy or rent a flat?" add commute-led guidance:
+  Kharghar station on the Harbour line; Navi Mumbai Metro Line 1 (CBD
+  Belapur through Kharghar and Central Park to Pendhar, opened 17 Nov 2023);
+  newer towers on the Taloja side such as Sector 36 (Sai World Empire, already
+  on the page). No new business claims, prices or sector numbers. Sitemap
+  lastmod Kharghar 2026-12-19. Judge on the Kharghar page's clicks and
+  position for 14 days after it goes live (baseline 11-17 Dec: 0 clicks,
+  153 appearances, 8.4).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
