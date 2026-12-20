@@ -616,6 +616,31 @@ same way it was fixed on 2026-10-06.
   lastmod Kharghar 2026-12-19. Judge on the Kharghar page's clicks and
   position for 14 days after it goes live (baseline 11-17 Dec: 0 clicks,
   153 appearances, 8.4).
+- **Kamothe page: "broker" in the H1, phone-first snippet, where to look
+  (2026-12-20):** Search Console 10–18 Dec: the Kamothe page earned 141
+  appearances and 2 clicks at position 7.3; over 3 months "kamothe real
+  estate agent" 30 appearances at 8.4, "kamothe broker contact number" 21
+  (3.8 when this page answers, 14.8 when the homepage does) and "real
+  estate agents in kamothe" 17 at 11.6. The description was 205 characters
+  (cut off in Google) and the H1 never said "broker". Same treatment the
+  Kharghar page got on 13 and 19 Dec: description now "Call +91 80655
+  32578 — Kamothe property broker & real estate agent for resale flats,
+  rentals and shops. MahaRERA-registered, 4.8★ on Google (149 reviews)."
+  (about 150 characters) in both `content.js` and the page head; H1 "Real
+  estate agent & property broker in Kamothe — resale flats, rentals and
+  shops"; `og:description` says "property broker"; a new card "Near
+  Mansarovar and Khandeshwar stations" and a FAQ "Which part of Kamothe
+  should I look at to buy or rent a flat?" (Harbour line stations vs the
+  Sion–Panvel Highway, building age and paperwork). Title unchanged (it
+  already says "Broker"). FAQPage now 8 questions. No sector numbers,
+  prices or new business claims. Sitemap lastmod Kamothe 2026-12-20.
+  Judge on the Kamothe page's clicks and position for 14 days after it
+  goes live (baseline 10–18 Dec: 2 clicks, 141 appearances, 7.3). Checks:
+  build OK; check:seo 10 pages 0 failures, 0 warnings; npm test 22/22;
+  test:tracking 13/13; all 10 pages at 390 and 1440 px: 200, one H1, phone
+  and WhatsApp links, no sideways scroll, 0 page errors. Still not live:
+  main is 4c2a40a (11 Dec); the homepage rich-results check still reads
+  FAIL ("Duplicate unique property", last crawl 14 Dec).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

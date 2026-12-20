@@ -861,9 +861,9 @@ export const locationPages = [
     breadcrumbLabel: 'Kamothe',
     title: 'Real Estate Agent & Broker in Kamothe | Shri Sidhanath',
     metaDescription:
-      "Real estate agent & property broker for Kamothe, Navi Mumbai — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Resale flats, rentals and shops, from the New Panvel desk next door.",
+      "Call +91 80655 32578 — Kamothe property broker & real estate agent for resale flats, rentals and shops. MahaRERA-registered, 4.8★ on Google (149 reviews).",
     kicker: 'Kamothe',
-    h1: 'Real estate agent in Kamothe — resale flats, rentals and shops',
+    h1: 'Real estate agent & property broker in Kamothe — resale flats, rentals and shops',
     lede:
       'Kamothe sits between Kharghar and Kalamboli, a short drive from the New Panvel office: resale and rental flats in its numbered sectors, and shops along its main roads.',
     intro: [
@@ -884,6 +884,18 @@ export const locationPages = [
         name: 'Flats and rooms on rent in Kamothe',
         note:
           'Rental requirements from tenants and landlords, with the brokerage agreed up front. Commuters usually ask about the Harbour line first: Mansarovar and Khandeshwar are the nearby stations.',
+      },
+      // Added 2026-12-20, same treatment as the Kharghar page on 19 Dec.
+      // Search Console (3 months): "kamothe real estate agent" 30 appearances
+      // at 8.4, "real estate agents in kamothe" 17 at 11.6, "kamothe broker
+      // contact number" 21 (3.8 on this page, 14.8 when the homepage answers).
+      // Facts: Mansarovar and Khandeshwar are consecutive Harbour line stations
+      // between Kharghar and Panvel (Central Railway); the Sion–Panvel Highway
+      // was already on this page. No sector numbers, prices or new claims.
+      {
+        name: 'Near Mansarovar and Khandeshwar stations',
+        note:
+          'Mansarovar and Khandeshwar, the two Harbour line stations between Kharghar and Panvel, are the stations Kamothe commuters use. Tenants and buyers who travel by train usually start with the sectors within walking or short auto distance of one of them.',
       },
       {
         name: 'Shops and commercial frontage',
@@ -912,6 +924,10 @@ export const locationPages = [
       {
         q: 'Can you help me rent a flat or a room in Kamothe?',
         a: 'Yes. The desk takes rental requirements from tenants and landlords in Kamothe, with the brokerage agreed before any work starts. In Maharashtra a residential rental is normally signed as a leave and licence agreement, which has to be registered, and landlords are expected to share tenant details with the local police for verification; plan for both before the move-in date.',
+      },
+      {
+        q: 'Which part of Kamothe should I look at to buy or rent a flat?',
+        a: 'Start from how you travel. If you commute by Harbour line train, look first at the sectors nearest Mansarovar or Khandeshwar station. If you mostly drive, the sectors closer to the Sion–Panvel Highway make the run towards Kharghar, Vashi or Mumbai easier. Across Kamothe, CIDCO-origin society buildings and newer towers stand side by side, so the age of the building matters as much as the sector: older buildings need a closer look at OC status and society paperwork. Call or WhatsApp +91 80655 32578 with your budget, flat size and where you travel to, and the desk will shortlist across Kamothe and, if useful, Kharghar or Kalamboli next door.',
       },
       {
         q: 'What checks are done on a resale flat in Kamothe?',
