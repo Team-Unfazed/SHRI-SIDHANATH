@@ -641,6 +641,30 @@ same way it was fixed on 2026-10-06.
   and WhatsApp links, no sideways scroll, 0 page errors. Still not live:
   main is 4c2a40a (11 Dec); the homepage rich-results check still reads
   FAIL ("Duplicate unique property", last crawl 14 Dec).
+- **New Panvel page: "broker" in the H1, phone-first snippet
+  (2026-12-21):** Search Console 20 Sep–19 Dec: "real estate agents in new
+  panvel" 44 appearances at position 8.7 and "new panvel real estate
+  agents" 24 at 5.1, both answered by the homepage; the New Panvel page
+  caught 3 at 26.3. In 13–19 Dec the page had 71 appearances, 1 click,
+  position 6.6 (63 / 0 / 9.0 the week before). Its description was 205
+  characters (cut off before "Flats, rentals, shops") and its H1 never said
+  "broker". Same treatment as Kharghar (13 Dec) and Kamothe (20 Dec):
+  description "Call +91 80655 32578 — New Panvel real estate agent &
+  property broker, office in Khanda Colony. Flats to buy or rent, shops.
+  MahaRERA, 4.8★ (149 reviews)." (154 characters) in `content.js` and the
+  page head; H1 "Real estate agent & property broker in New Panvel — East,
+  West and Khanda Colony"; `og:description` says "property broker". Title,
+  body and FAQs unchanged; no new facts. Note: Google last read this page
+  on 1 Dec, before the 11 Dec deploy, so it has not yet seen the 3 Dec
+  plural FAQ either; after the merge, request indexing of this page.
+  Sitemap lastmod 2026-12-21. Judge on the page's clicks and position for
+  14 days after it goes live (baseline 13–19 Dec: 1 click, 71 appearances,
+  6.6). Checks: build OK; check:seo 10 pages 0 failures, 0 warnings; npm
+  test 22/22; test:tracking 13/13; all 10 pages at 390 and 1440 px: 200,
+  one H1, phone and WhatsApp links, no sideways scroll, 0 page errors.
+  Still not live: main is 4c2a40a (11 Dec); the homepage rich-results
+  check still reads FAIL ("Duplicate unique property", re-crawled 20 Dec
+  18:07 UTC).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

@@ -510,10 +510,16 @@ export const locationPages = [
     navLabel: 'New Panvel',
     breadcrumbLabel: 'New Panvel',
     title: 'Real Estate Agent in New Panvel & Khanda Colony | Shri Sidhanath',
+    // 2026-12-21: description was 205 characters (cut off in Google before
+    // "Flats, rentals, shops") and the H1 never said "broker". Search Console
+    // 20 Sep–19 Dec: "real estate agents in new panvel" 44 appearances at
+    // 8.7 and "new panvel real estate agents" 24 at 5.1, both answered by the
+    // homepage; this page caught 3 at 26.3. Same phone-first pattern as
+    // Kharghar (13 Dec) and Kamothe (20 Dec). No new facts.
     metaDescription:
-      'Real estate agent & property broker in New Panvel — call +91 80655 32578. Office in Sector 7, Khanda Colony, New Panvel West. MahaRERA-registered, 4.8★ on Google (149 reviews). Flats, rentals, shops.',
+      'Call +91 80655 32578 — New Panvel real estate agent & property broker, office in Khanda Colony. Flats to buy or rent, shops. MahaRERA, 4.8★ (149 reviews).',
     kicker: 'New Panvel desk',
-    h1: 'Real estate agent in New Panvel — East, West and Khanda Colony',
+    h1: 'Real estate agent & property broker in New Panvel — East, West and Khanda Colony',
     lede:
       'The office is in New Panvel itself, on Plot 18, Sector 7, New Panvel West, in the Khanda Colony area. This is the market the desk works every day: flats to buy or rent, shops, and new projects inside the node.',
     intro: [
