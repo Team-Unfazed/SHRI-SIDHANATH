@@ -665,6 +665,33 @@ same way it was fixed on 2026-10-06.
   Still not live: main is 4c2a40a (11 Dec); the homepage rich-results
   check still reads FAIL ("Duplicate unique property", re-crawled 20 Dec
   18:07 UTC).
+- **Navi Mumbai page: phone-first snippet + "real estate company" FAQ
+  (2026-12-22):** the Navi Mumbai page is a top-two priority (top-five
+  objective) and still the weakest area page: 72 appearances, 1 click,
+  position 14.1 in 14–20 Dec (124 / 3 / 21.6 the week before). Its
+  description was 210 characters, so Google cut it off before the areas.
+  It now reads "Call +91 80655 32578 — Navi Mumbai real estate agent,
+  property consultant & broker for Kharghar, Kamothe, Kalamboli & Ulwe.
+  MahaRERA, 4.8★ (149 reviews)." (153 characters, "property consultant"
+  kept for "property consultant in navi mumbai", 9 appearances at 17.6) in
+  `content.js` and the page head; `og:description` says "broker" and names
+  Kalamboli and Taloja. Search Console (21 Sep–20 Dec) also has "real
+  estate company / companies in navi mumbai" and "top real estate companies
+  in navi mumbai" (20 appearances, positions 30–62, mostly on the homepage)
+  with no page using the word "company". New FAQ "Is Shri Sidhanath a real
+  estate company in Navi Mumbai, or a builder?" says plainly that it is a
+  MahaRERA-registered agency and consultancy, not the developer of the
+  projects it markets, names developers' projects already in
+  `src/data/projects.js` (Sai World Empire, Metro One, Cyber Square, Cyber
+  Code) and explains "Constructions" in the name with the existing
+  "hands-on construction and project experience" wording. FAQPage now 7
+  questions. Title and H1 unchanged; no new facts. Sitemap lastmod
+  2026-12-22. Judge on the page's clicks and position for 14 days after it
+  goes live (baseline 14–20 Dec: 1 click, 72 appearances, 14.1). Checks:
+  build OK; check:seo 10 pages 0 failures, 0 warnings; npm test 22/22;
+  test:tracking 13/13; all 10 pages at 390 and 1440 px: 200, one H1, phone
+  and WhatsApp links, no sideways scroll, 0 page errors; the new FAQ opens
+  at 390 px. Still not live: main is 4c2a40a (11 Dec).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

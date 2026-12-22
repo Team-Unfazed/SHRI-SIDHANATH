@@ -665,7 +665,9 @@ export const locationPages = [
     // appearances, 0 clicks, average position 19.8 (16.8 the week before).
     title: 'Real Estate Agent & Consultant in Navi Mumbai | Shri Sidhanath',
     metaDescription:
-      "Real estate agent, property broker & dealer for Navi Mumbai — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Kharghar, Kamothe, Ulwe and the Panvel node, plus Vashi, Nerul & Belapur.",
+      // 2026-12-22: was 210 characters, so Google cut it off before the
+      // areas; now phone-first like the Kharghar, Kamothe and New Panvel pages.
+      "Call +91 80655 32578 — Navi Mumbai real estate agent, property consultant & broker for Kharghar, Kamothe, Kalamboli & Ulwe. MahaRERA, 4.8★ (149 reviews).",
     kicker: 'Navi Mumbai',
     // 2026-12-12: the H1, lede and areaServed led with Vashi, Nerul and
     // Belapur, the nodes this page itself says are covered only on request,
@@ -760,6 +762,16 @@ export const locationPages = [
         // those words; the four checks and facts are unchanged.
         q: 'How do I choose the best real estate agent or consultant in Navi Mumbai?',
         a: 'When comparing real estate agents, property dealers and consultants in Navi Mumbai, check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC and clear title before showing a resale flat. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and works that way across Kharghar, Kamothe, Ulwe and the Panvel node.',
+      },
+      {
+        // 2026-12-22: Search Console (21 Sep–20 Dec) has "real estate
+        // company / companies in navi mumbai" and "top real estate companies
+        // in navi mumbai" (20 appearances, positions 30–62) answered by the
+        // homepage, which never uses the word "company". Many such searchers
+        // mean developers, so the answer says plainly what the business is
+        // and is not. Projects named are already in src/data/projects.js.
+        q: 'Is Shri Sidhanath a real estate company in Navi Mumbai, or a builder?',
+        a: 'Shri Sidhanath Constructions & Estate Consultant is a real estate company in the sense most buyers mean: a MahaRERA-registered (A52000004595) agency and property consultancy, working in Panvel since 2004 from its office in New Panvel. It is not the developer of the projects it markets. Many lists of top real estate companies in Navi Mumbai are lists of builders; the desk works alongside them, marketing developers\' projects such as Sai World Empire by Paradise Group in Kharghar, Metro One by Today Shyam Developers at the Navade–Roadpali junction, and Greenscape\'s Cyber Square and Cyber Code office projects in Nerul, as well as resale flats and rentals across Kharghar, Kamothe, Kalamboli, Ulwe and Taloja. The "Constructions" in the name reflects hands-on construction and project experience, which the desk uses to read a plan, a specification and a stage of completion before recommending a project.',
       },
       {
         q: 'What is the contact number for a property broker in Navi Mumbai?',
