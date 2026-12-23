@@ -969,9 +969,9 @@ export const locationPages = [
     breadcrumbLabel: 'Kalamboli',
     title: 'Real Estate Agent & Broker in Kalamboli | Shri Sidhanath',
     metaDescription:
-      'Real estate agent & property broker for Kalamboli, Navi Mumbai — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Resale flats, rentals and commercial space, from the New Panvel office.',
+      'Call +91 80655 32578 — Kalamboli property broker & real estate agent for resale flats, rentals, shops and new projects. MahaRERA, 4.8★ (149 reviews).',
     kicker: 'Kalamboli',
-    h1: 'Real estate agent in Kalamboli — resale flats, rentals and commercial space',
+    h1: 'Real estate agent & property broker in Kalamboli — resale flats, rentals and commercial space',
     lede:
       'Kalamboli sits at the junction where the Sion–Panvel Highway meets the Mumbai–Pune Expressway, next to New Panvel: CIDCO-sector flats to buy or rent, and shops and commercial units along its busy roads.',
     intro: [

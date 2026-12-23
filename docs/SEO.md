@@ -692,6 +692,29 @@ same way it was fixed on 2026-10-06.
   test:tracking 13/13; all 10 pages at 390 and 1440 px: 200, one H1, phone
   and WhatsApp links, no sideways scroll, 0 page errors; the new FAQ opens
   at 390 px. Still not live: main is 4c2a40a (11 Dec).
+- **Kalamboli page: "broker" in the H1, phone-first snippet
+  (2026-12-23):** Kalamboli was the last area page with the old
+  description: 209 characters, so Google cut it off, with the phone number
+  after the areas. It now reads "Call +91 80655 32578 — Kalamboli property
+  broker & real estate agent for resale flats, rentals, shops and new
+  projects. MahaRERA, 4.8★ (149 reviews)." (149 characters) in
+  `content.js` and the page head; H1 "Real estate agent & property broker in
+  Kalamboli — resale flats, rentals and commercial space";
+  `og:description` says "property broker" and "new projects" (the page
+  already lists Intelligentia Supreme and Metro One). Title unchanged (it
+  already says "Broker"); body and FAQs unchanged; no new facts. Search
+  Console 15–21 Dec: 61 appearances, 1 click, position 6.8 (8–14 Dec: 49,
+  0, 6.7); named queries are few ("kalamboli real estate agents" 9 at 7.6,
+  "real estate agent in kalamboli" 7 at 7.0 over 30 days), so this is a
+  consistency change, not a query-led one. Google last read the page on 1
+  Dec. Sitemap lastmod 2026-12-23. Judge on the page's clicks and position
+  for 14 days after it goes live (baseline 15–21 Dec: 1 click, 61
+  appearances, 6.8). Checks: build OK; check:seo 10 pages 0 failures, 0
+  warnings; npm test 22/22; test:tracking 13/13; all 10 pages at 390 and
+  1440 px: 200, one H1, phone and WhatsApp links, no sideways scroll, 0
+  page errors. Still not live: main is 4c2a40a (11 Dec); the homepage
+  rich-results check still reads FAIL ("Duplicate unique property",
+  re-crawled 20 Dec 18:07 UTC).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
