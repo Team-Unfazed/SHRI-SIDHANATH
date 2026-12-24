@@ -24,6 +24,9 @@ import { site } from '../src/data/site.js';
 const DIST = new URL('../dist/', import.meta.url).pathname;
 const ORIGIN = 'https://www.shrisidhanath.com';
 const TITLE_WARN = 65;
+// Google usually cuts a description at about 155-160 characters on mobile.
+// Every page was trimmed under this between 13 and 24 Dec 2026.
+const DESC_WARN = 160;
 const AGENCY_ID = `${ORIGIN}/#agency`;
 
 let failures = 0;
@@ -104,6 +107,7 @@ for (const url of urls) {
   if (!desc || !desc[1].trim()) fail(`${path}: no meta description`);
   else {
     const d = decode(desc[1].trim());
+    if (d.length > DESC_WARN) warn(`${path}: description is ${d.length} characters, may be cut in Google`);
     if (descriptions.has(d)) fail(`${path}: same description as ${descriptions.get(d)}`);
     descriptions.set(d, path);
   }

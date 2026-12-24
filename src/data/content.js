@@ -340,7 +340,7 @@ export const locationPages = [
     breadcrumbLabel: 'Panvel',
     title: 'Panvel Real Estate Agent & Property Broker | Shri Sidhanath',
     metaDescription:
-      "Panvel real estate agent & property dealer — call +91 80655 32578. MahaRERA-registered, 4.8★ on Google (149 reviews). Buy, sell or rent flats, land and shops in Panvel, Kharghar, Kamothe, Taloja & Ulwe.",
+      "Call +91 80655 32578 — Panvel real estate agent & property dealer: flats, land and shops to buy, sell or rent. MahaRERA-registered, 4.8★ (149 reviews).",
     kicker: 'Panvel desk',
     h1: 'Real estate agent in Panvel — New Panvel, Kharghar, Kamothe, Taloja, Ulwe & Kalamboli',
     lede:
@@ -591,7 +591,7 @@ export const locationPages = [
     breadcrumbLabel: 'Raigad',
     title: 'Real Estate Agent in Raigad, Khopoli & Karjat | Shri Sidhanath',
     metaDescription:
-      "Real estate agent for Raigad district — call +91 80655 32578. MahaRERA-registered (A52000004595): land, NA plots and property in Khopoli, Karjat and the Pen–Alibaug corridor. Rated 4.8★ on Google.",
+      "Call +91 80655 32578 — Raigad real estate agent for land, NA plots and property in Khopoli, Karjat and Pen–Alibaug. MahaRERA-registered, 4.8★ on Google.",
     kicker: 'Raigad district',
     h1: 'Real estate agent in Raigad district — Khopoli, Karjat and the Pen–Alibaug corridor',
     lede:
@@ -1078,7 +1078,7 @@ export const servicePages = [
     breadcrumbLabel: 'Rentals in Panvel',
     title: 'Panvel Rental Broker: Flats & Rooms for Rent | Shri Sidhanath',
     metaDescription:
-      'Flats, rooms and shops for rent in Panvel — call or WhatsApp +91 80655 32578. MahaRERA-registered rental broker, 4.8★ on Google (149 reviews). New Panvel, Kharghar, Kamothe, Kalamboli, Taloja & Ulwe.',
+      'Call or WhatsApp +91 80655 32578 — Panvel rental broker for flats, rooms and shops on rent. MahaRERA-registered, 4.8★ on Google (149 reviews).',
     kicker: 'Rentals',
     h1: 'Rental broker in Panvel — flats, rooms and shops for rent',
     lede:

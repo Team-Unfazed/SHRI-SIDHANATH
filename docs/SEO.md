@@ -715,6 +715,36 @@ same way it was fixed on 2026-10-06.
   page errors. Still not live: main is 4c2a40a (11 Dec); the homepage
   rich-results check still reads FAIL ("Duplicate unique property",
   re-crawled 20 Dec 18:07 UTC).
+- **Every page description fits Google's snippet (2026-12-24):** after the
+  area-page series (13-23 Dec), five pages still had descriptions Google cuts
+  off at about 155-160 characters: homepage 208, projects 227, Panvel 207,
+  Raigad 204, rental 205. The homepage matters most: Search Console 16-22
+  Dec gives it 1,056 of the site's 1,476 appearances (13 of 18 clicks,
+  position 5.8), and its top searches are "panvel real estate agents contact
+  number" (77 in 25 Nov-22 Dec, position 6.0, 0 clicks), "real estate agents
+  panvel" (73, 6.9, 0) and "brokers in panvel for rent" (83, 6.6, 0). New
+  descriptions, all phone first, no new facts: homepage (148) "Call +91 80655
+  32578 — real estate agents & property brokers in Panvel and New Panvel to
+  buy, sell or rent. MahaRERA-registered, 4.8★ (149 reviews)."; Panvel (151)
+  "…Panvel real estate agent & property dealer: flats, land and shops to buy,
+  sell or rent…"; Raigad (152) "…Raigad real estate agent for land, NA plots
+  and property in Khopoli, Karjat and Pen–Alibaug…" (the MahaRERA number
+  stays on the page, not in the snippet); rental (142) "Call or WhatsApp …
+  Panvel rental broker for flats, rooms and shops on rent…"; projects (156)
+  keeps Hiranandani Fortune City, Godrej City Panvel and Delta Prestige and
+  adds the phone number. `content.js` and the page heads changed together;
+  titles, H1s, body text and `og:description` unchanged. `npm run check:seo`
+  now warns on any description over 160 characters (it caught the projects
+  page, which the manual list had missed). Google may still write its own
+  snippet; this makes the one we supply complete. Sitemap lastmod 2026-12-24
+  for the five pages. Judge on homepage clicks and click rate for 14 days
+  after it goes live (baseline 16-22 Dec: 13 clicks, 1,056 appearances,
+  1.23%, position 5.8). Checks: build OK; check:seo 10 pages 0 failures, 0
+  warnings; npm test 22/22; test:tracking 13/13; all 10 pages at 390 and
+  1440 px: 200, one H1, phone link, JSON-LD parses, rendered description at
+  or under 160, no sideways scroll, 0 page errors. Still not live: main is
+  4c2a40a (11 Dec); the homepage rich-results check still reads FAIL
+  ("Duplicate unique property", re-crawled 23 Dec 12:00 UTC, day 13).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
