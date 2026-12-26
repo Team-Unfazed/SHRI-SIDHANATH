@@ -11,7 +11,8 @@
  * page that the homepage or projects page no longer links to, and a
  * RealEstateAgent JSON-LD node whose @id is not the homepage's `/#agency`, and a JSON-LD
  * object that repeats a property name (JSON.parse keeps the last one silently; Google
- * reports "Duplicate unique property" and drops the block). Long titles are
+ * reports "Duplicate unique property" and drops the block), and a makesOffer list that
+ * names a service twice or not at all. Long titles are
  * warnings, not failures: Google cuts by pixel width, not a fixed count.
  * Exits non-zero on any failure.
  */
@@ -141,6 +142,17 @@ for (const url of urls) {
     // carry the homepage's @id, not a per-page one (fixed 11 Dec 2026).
     if (node['@type'] === 'RealEstateAgent' && node['@id'] !== AGENCY_ID) {
       fail(`${path}: RealEstateAgent @id is ${node['@id']}, want ${AGENCY_ID}`);
+    }
+    // Service names in makesOffer mirror the Google Business Profile's service
+    // list (plain names, 26 Dec 2026): each name once, none empty.
+    if (Array.isArray(node.makesOffer)) {
+      const seen = new Set();
+      for (const offer of node.makesOffer) {
+        const name = offer?.itemOffered?.name?.trim();
+        if (!name) fail(`${path}: makesOffer entry without a service name`);
+        else if (seen.has(name.toLowerCase())) fail(`${path}: makesOffer lists "${name}" twice`);
+        else seen.add(name.toLowerCase());
+      }
     }
   }
 

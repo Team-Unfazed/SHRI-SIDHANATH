@@ -745,6 +745,30 @@ same way it was fixed on 2026-10-06.
   or under 160, no sideways scroll, 0 page errors. Still not live: main is
   4c2a40a (11 Dec); the homepage rich-results check still reads FAIL
   ("Duplicate unique property", re-crawled 23 Dec 12:00 UTC, day 13).
+- **Homepage service names match the Business Profile (2026-12-26):** the
+  Business Profile routine renamed two GBP services on 25 Dec to plain names,
+  "Property consultant" and "Property broker (buy, sell, rent)", and on 26 Dec
+  Google already showed "Provides: Property broker (buy, sell, rent)" under
+  the listing on "property broker in panvel" (it never showed a "Provides"
+  line under the old, place-stuffed name). The homepage `RealEstateAgent`
+  JSON-LD still listed made-up service names ("Property buying assistance in
+  Panvel", "Resale and rental property services", ...). `makesOffer` now
+  starts with the same two plain names, each with a one-line description
+  taken from visible FAQ copy (brokerage agreed up front; flats, shops, plots
+  and land), and lists "Flat registration and stamp duty assistance"
+  (visible FAQ), "Exclusive selling mandates", "Property management" and
+  "Project management and advisory". No visible text changed: the homepage
+  has no services section, and its FAQ "Is Shri Sidhanath a real estate
+  agent, a property dealer, a broker or a consultant?" already says "property
+  broker" and "property consultant". `npm run check:seo` now fails if a
+  `makesOffer` list names a service twice or has an unnamed entry (tested by
+  duplicating a name by hand). This is EXP-015 in the GBP experiment log;
+  judge 7 days after it goes live on whether "property consultant in panvel"
+  gets a "Provides" line (baseline 26 Dec: Maps consultant 6th, broker 4th).
+  Sitemap lastmod homepage 2026-12-26. Checks: build OK; check:seo 10 pages
+  0 failures; npm test 22/22; test:tracking 13/13. Still not live: main is
+  4c2a40a (11 Dec); the homepage rich-results check still reads FAIL
+  ("Duplicate unique property", last crawl 23 Dec 12:00 UTC, day 15).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
