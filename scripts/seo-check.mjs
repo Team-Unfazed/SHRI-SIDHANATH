@@ -12,11 +12,12 @@
  * RealEstateAgent JSON-LD node whose @id is not the homepage's `/#agency`, and a JSON-LD
  * object that repeats a property name (JSON.parse keeps the last one silently; Google
  * reports "Duplicate unique property" and drops the block), and a makesOffer list that
- * names a service twice or not at all. Long titles are
+ * names a service twice or not at all, and a Google rating or review count that differs
+ * from src/data/site.js (change them with npm run set:reviews). Long titles are
  * warnings, not failures: Google cuts by pixel width, not a fixed count.
  * Exits non-zero on any failure.
  */
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { locationPages, servicePages } from '../src/data/content.js';
 import { areaGuides } from '../src/data/areaGuides.js';
@@ -191,6 +192,37 @@ for (const { path: p } of servicePages) {
   for (const hub of ['index.html', ...locationPages.map((l) => l.slug)]) {
     if (!readFileSync(join(DIST, hub), 'utf8').includes(`href="${p}"`)) fail(`${hub} does not link to ${p}`);
   }
+}
+
+// Google rating and review count: written out by hand in every description,
+// several FAQ answers, the crawlable homepage text and llms.txt. All of them
+// must agree with src/data/site.js, so a page never says 149 reviews next to
+// one that says 152. To change the figures: npm run set:reviews -- <count> [rating].
+{
+  const { rating, reviews } = site.google;
+  const targets = [
+    ...readdirSync(DIST).filter((f) => f.endsWith('.html') || f.endsWith('.txt')),
+    ...readdirSync(join(DIST, 'assets')).filter((f) => f.endsWith('.js')).map((f) => `assets/${f}`),
+  ];
+  let seen = 0;
+  for (const file of targets) {
+    const text = readFileSync(join(DIST, file), 'utf8');
+    const bad = new Set();
+    for (const [, n] of text.matchAll(/\b(\d[\d,]*) reviews\b/g)) {
+      seen++;
+      if (n.replace(/,/g, '') !== String(reviews)) bad.add(`"${n} reviews"`);
+    }
+    for (const [, r] of text.matchAll(/(\d\.\d) ?★/g)) {
+      seen++;
+      if (r !== rating) bad.add(`"${r}★"`);
+    }
+    for (const [, r] of text.matchAll(/\b[Rr]ated (\d\.\d)(?:\/5)? on Google/g)) {
+      seen++;
+      if (r !== rating) bad.add(`"rated ${r} on Google"`);
+    }
+    for (const b of bad) fail(`${file}: says ${b}, but site.js has ${rating} from ${reviews} reviews (npm run set:reviews)`);
+  }
+  if (!seen) fail('no Google rating or review count found anywhere in dist/; has the wording changed?');
 }
 
 console.log(`\n${urls.length} pages checked: ${failures} failure(s), ${warnings} warning(s).`);

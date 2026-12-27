@@ -12,6 +12,7 @@
     "shoot": "node scripts/shoot.mjs",
     "check:assets": "node scripts/check-assets.mjs",
     "check:seo": "node scripts/seo-check.mjs",
+    "set:reviews": "node scripts/set-google-rating.mjs",
     "test:motion": "node scripts/motion.mjs",
     "test:tracking": "node scripts/test-tracking.mjs"
   },

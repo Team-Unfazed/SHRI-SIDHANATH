@@ -769,6 +769,28 @@ same way it was fixed on 2026-10-06.
   0 failures; npm test 22/22; test:tracking 13/13. Still not live: main is
   4c2a40a (11 Dec); the homepage rich-results check still reads FAIL
   ("Duplicate unique property", last crawl 23 Dec 12:00 UTC, day 15).
+- **Google rating and review count from one place (2026-12-27):** "4.8"
+  and "149 reviews" were typed out by hand in 36 places: every page's meta
+  description, 25 FAQ and intro answers in `content.js`, the crawlable
+  homepage text and `public/llms.txt`. The Business Profile routine's main
+  lever is new reviews (EXP-009/013), so the count will change, and a missed
+  copy would leave one page saying 149 next to one saying 152: conflicting
+  facts for Google and AI answers, and careless-looking to a customer.
+  `npm run set:reviews -- <count> [rating]` now rewrites every phrasing the
+  site uses (only where the current figures appear, so MahaRERA IDs and
+  prices cannot be touched) plus `src/data/site.js`. `npm run check:seo`
+  now fails if any built page, script bundle or `llms.txt` states a rating
+  or review count that differs from `site.js`. Use only a figure read off
+  the live Business Profile that day. Tested: changing one Kalamboli
+  description to "150 reviews" fails the check; `set:reviews -- 152 4.9`
+  changed all 36 places and site.js, the check passed with no 149 left, and
+  running it again reported nothing to change (then reverted). No visible
+  text or figure changed today; the site still says 4.8 from 149 reviews,
+  which the Business Profile routine confirmed this morning. Checks: build
+  OK; check:seo 10 pages 0 failures, 0 warnings; npm test 22/22;
+  test:tracking 13/13. Still not live: main is 4c2a40a (11 Dec); the
+  homepage rich-results check still reads FAIL ("Duplicate unique
+  property", last crawl 23 Dec 12:00 UTC, day 16).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
