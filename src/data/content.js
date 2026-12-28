@@ -760,8 +760,10 @@ export const locationPages = [
         // "real estate agents in navi mumbai" 3 at 11.3, and "property
         // dealer(s) in navi mumbai" 5 at 27–64. Question and opening now use
         // those words; the four checks and facts are unchanged.
+        // 2026-12-28: answer also says "real estate brokers" ("top real
+        // estate brokers in navi mumbai" 2 at 7; no page used the phrase).
         q: 'How do I choose the best real estate agent or consultant in Navi Mumbai?',
-        a: 'When comparing real estate agents, property dealers and consultants in Navi Mumbai, check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC and clear title before showing a resale flat. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and works that way across Kharghar, Kamothe, Ulwe and the Panvel node.',
+        a: 'When comparing real estate agents, real estate brokers, property dealers and consultants in Navi Mumbai, check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC and clear title before showing a resale flat. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and works that way across Kharghar, Kamothe, Ulwe and the Panvel node.',
       },
       {
         // 2026-12-22: Search Console (21 Sep–20 Dec) has "real estate
@@ -846,8 +848,12 @@ export const locationPages = [
         a: 'Shri Sidhanath Constructions & Estate Consultant is a MahaRERA-registered (A52000004595) real estate agent based in New Panvel, rated 4.8 on Google from 149 reviews. Kharghar is part of its core coverage for buying, selling, resale and rentals.',
       },
       {
-        q: 'How do I choose between real estate agents in Kharghar?',
-        a: 'Check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC, dues and clear title before showing a resale flat, which matters in Kharghar because CIDCO-origin buildings and newer towers stand side by side. Many Kharghar buyers also compare Kamothe, New Panvel and Ulwe, so an agent who covers those nodes too can shortlist across all of them. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and covers Kharghar and its neighbours from its New Panvel office.',
+        // 2026-12-28: Search Console (29 Nov–26 Dec) has "real estate brokers
+        // in kharghar" (9 appearances, position 14) and "estate agents in
+        // kharghar" (5, 15.2) well below "brokers in kharghar" (7.7); no page
+        // on the site used the words "real estate broker". Wording only.
+        q: 'How do I choose between real estate agents and brokers in Kharghar?',
+        a: 'When comparing real estate agents and real estate brokers in Kharghar, check four things before you share a requirement. The agent should be registered with MahaRERA (the number can be looked up on the MahaRERA website), have recent Google reviews from real clients, agree the brokerage up front before any work starts, and check occupancy certificate (OC) status, society NOC, dues and clear title before showing a resale flat, which matters in Kharghar because CIDCO-origin buildings and newer towers stand side by side. Many Kharghar buyers also compare Kamothe, New Panvel and Ulwe, so an agent who covers those nodes too can shortlist across all of them. Shri Sidhanath is registered under MahaRERA A52000004595, is rated 4.8 on Google from 149 reviews, and covers Kharghar and its neighbours from its New Panvel office.',
       },
       {
         q: 'Does Shri Sidhanath have flats for sale in Kharghar?',

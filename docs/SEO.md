@@ -791,6 +791,31 @@ same way it was fixed on 2026-10-06.
   test:tracking 13/13. Still not live: main is 4c2a40a (11 Dec); the
   homepage rich-results check still reads FAIL ("Duplicate unique
   property", last crawl 23 Dec 12:00 UTC, day 16).
+- **"Real estate brokers" in the Kharghar and Navi Mumbai FAQs
+  (2026-12-28):** no page on the site used the words "real estate
+  broker(s)" (it says "property broker"). Search Console (29 Nov–26 Dec):
+  "real estate brokers in kharghar" 9 appearances at position 14 and
+  "estate agents in kharghar" 5 at 15.2, against 7.7 for "brokers in
+  kharghar"; "top real estate brokers in navi mumbai" 2 at 7; "real estate
+  brokers in panvel" 29 at 4.6 (homepage, already fine, not changed). The
+  Kharghar FAQ is now "How do I choose between real estate agents and
+  brokers in Kharghar?", its answer opening "When comparing real estate
+  agents and real estate brokers in Kharghar, …"; the Navi Mumbai choose
+  FAQ's answer now opens "When comparing real estate agents, real estate
+  brokers, property dealers and consultants in Navi Mumbai, …". Wording
+  only: same four checks, same facts; titles, H1s and descriptions
+  unchanged. Sitemap lastmod for both pages 2026-12-28. Small demand, so
+  judge it only together with the other Kharghar / Navi Mumbai changes once
+  the branch is live. Same day, a note for the report: the 11.7 average
+  for "real estate agents in panvel" (20–26 Dec) is not a slip; the
+  homepage held 3–9 every day, and the Panvel page appearing alongside it
+  at 32–35 drags the average down. Checks: build OK; check:seo 10 pages 0
+  failures, 0 warnings; npm test 22/22; test:tracking 13/13; both pages at
+  390 and 1440 px: 200, one H1, the FAQ opens and shows the new answer, no
+  sideways scroll, 0 page errors. Still not live: main is 4c2a40a (11
+  Dec); URL Inspection 28 Dec: homepage re-crawled 28 Dec 03:13 UTC and
+  its rich-results check still reads FAIL ("Duplicate unique property",
+  day 17; fixed on this branch since 13 Dec).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
