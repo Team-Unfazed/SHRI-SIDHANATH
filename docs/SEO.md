@@ -816,6 +816,30 @@ same way it was fixed on 2026-10-06.
   Dec); URL Inspection 28 Dec: homepage re-crawled 28 Dec 03:13 UTC and
   its rich-results check still reads FAIL ("Duplicate unique property",
   day 17; fixed on this branch since 13 Dec).
+- **Panvel page FAQ for owners selling a flat (2026-12-29):** every
+  page says the desk handles "selling", but no page told an owner how
+  selling works, though sellers are half of every resale deal. The
+  Panvel page gained "How do I sell my flat in Panvel or New Panvel?",
+  adapted from the Business Profile routine's 18 Dec patch (EXP-007,
+  which could not reach the repository): valuation from recent local
+  transactions, brokerage agreed before work starts, buyers checked
+  before visits, the papers buyers and banks ask for (registered purchase
+  agreement, share certificate, maintenance and property tax receipts, OC
+  for older buildings; CIDCO transfer permission for CIDCO flats), then
+  paperwork, sub-registrar registration and handover. Services named are
+  the homepage's ("Resale valuation grounded in local transactions",
+  "Tenant and buyer qualification", "Documentation and handover
+  support"); no fee, timeline or result is promised. Search Console shows
+  almost no seller searches (2 in 6 months), so this is a completeness
+  change, not a query-led one: do not expect a measurable traffic change.
+  Sitemap lastmod for the Panvel page 2026-12-29. Checks: build OK;
+  check:seo 10 pages 0 failures, 0 warnings (the question is in the
+  crawlable HTML and the FAQPage JSON-LD); npm test 22/22; test:tracking
+  13/13; Panvel page at 390 and 1440 px: 200, one H1, the question opens
+  and shows the answer, no sideways scroll, 0 page errors. Still not live:
+  main is 4c2a40a (11 Dec); URL Inspection 29 Dec: homepage last read 28
+  Dec 03:13 UTC, rich results still FAIL ("Duplicate unique property",
+  day 18); Panvel page last read 10 Dec, New Panvel 1 Dec.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

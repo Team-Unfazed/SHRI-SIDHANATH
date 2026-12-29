@@ -436,6 +436,21 @@ export const locationPages = [
         a: 'New Panvel (where the office is), Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe — buying, selling, resale, rental and property management in each.',
       },
       {
+        // 2026-12-29: every page says the desk handles "selling", but no
+        // page told an owner how selling works, although sellers are the
+        // other half of every resale deal. Drafted by the Business Profile
+        // routine on 18 Dec (EXP-007, AnswerSocrates: "flat sale panvel",
+        // "flat sale in new panvel", "flat sell karne ka tarika"); Search
+        // Console shows almost no seller searches yet, so this is a
+        // completeness change, not a query-led one. Services named are the
+        // ones on the homepage (resale valuation, buyer qualification,
+        // documentation and handover support, registration and stamp duty
+        // coordination); the paperwork list is general Maharashtra resale
+        // practice. No fees, timelines or results are promised.
+        q: 'How do I sell my flat in Panvel or New Panvel?',
+        a: 'Shri Sidhanath works for owners selling resale flats across New Panvel, Old Panvel, Kharghar, Kamothe and Kalamboli, not only for buyers. The desk starts with a valuation based on recent local transactions, agrees its brokerage with you before any work starts, and checks that buyers are genuine before arranging visits. Keep these ready, because buyers and their banks ask for them: the registered agreement you bought the flat with, the society share certificate, paid maintenance and property tax receipts and, for older buildings, the OC (occupancy certificate). For a CIDCO flat, check whether CIDCO transfer permission is needed. Once a price is agreed, the desk coordinates the paperwork, registration at the sub-registrar\'s office and handover. Call or WhatsApp +91 80655 32578 with the building, flat size and floor.',
+      },
+      {
         q: 'Can I find a CIDCO resale flat in New Panvel through Shri Sidhanath?',
         a: 'Yes. CIDCO resale flats across New Panvel, Old Panvel and Kharghar are a core part of the practice, including an OC (occupancy certificate) check on the building before it is shown as an option.',
       },
