@@ -840,6 +840,27 @@ same way it was fixed on 2026-10-06.
   main is 4c2a40a (11 Dec); URL Inspection 29 Dec: homepage last read 28
   Dec 03:13 UTC, rich results still FAIL ("Duplicate unique property",
   day 18); Panvel page last read 10 Dec, New Panvel 1 Dec.
+- **Homepage FAQ for land and plot searches (2026-12-30):** Search
+  Console (27 Sep-27 Dec) shows land and plot searches reaching only the
+  homepage: "land for sale in panvel" and variants (9 impressions,
+  positions 2-7.5), "land dealer near me" (5, 9.8), "land for sale near
+  me" (4, 9.3), "industrial plot for sale in panvel" (10, 8.5) and about
+  12 one-off plot searches. None of the homepage FAQs said "land" or
+  "plot". It gained a tenth, "Do you deal in land and plots for sale in
+  Panvel?", using only facts already on the site (industrial plots towards
+  Taloja from the Panvel page; NA / villa plots and agricultural land in
+  Khopoli, Karjat and Neral from the Raigad page), plus three public-record
+  checks for buyers (7/12 extract, NA conversion order, whether the parcel
+  is in NAINA, CIDCO's planning area around the airport). llms.txt now
+  names industrial plots towards Taloja. Demand is small (~50 appearances
+  in 3 months), but land buyers are high-value enquiries. Sitemap lastmod
+  for the homepage 2026-12-30. Checks: build OK; check:seo 10 pages, 0
+  failures, 0 warnings (homepage FAQPage JSON-LD 10 questions); npm test
+  22/22; test:tracking 13/13; homepage at 390 and 1440 px: 200, one H1,
+  the question opens, no sideways scroll, 0 page errors. Still not live:
+  main is 4c2a40a (11 Dec); URL Inspection 30 Dec: homepage last read 28
+  Dec 03:13 UTC, rich results still FAIL ("Duplicate unique property",
+  day 19); Panvel page last read 10 Dec.
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

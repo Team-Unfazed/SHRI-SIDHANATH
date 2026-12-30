@@ -261,6 +261,20 @@ export const faqs = [
     a: 'Yes. Rentals are a regular part of the desk\'s work: tenants looking for a flat, room, row house, shop or office on rent, and landlords looking for a tenant, across New Panvel, Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe. The brokerage is agreed before any work starts. A residential rental in Maharashtra is signed as a registered leave and licence agreement, and landlords share tenant details with the police for verification, so plan for both before the move-in date. Call or WhatsApp +91 80655 32578 with your budget, area and move-in date.',
   },
   {
+    // Added 2026-12-30. Search Console (27 Sep-27 Dec 2026): land and plot
+    // searches reach only the homepage — "land for sale in panvel" and its
+    // variants (9 impressions, positions 2-7.5), "land dealer near me" (5,
+    // 9.8), "land for sale near me" (4, 9.3), "industrial plot for sale in
+    // panvel" (10, 8.5) and ~12 one-off plot searches — and no homepage
+    // FAQ said "land" or "plot". Facts are the ones already on the site:
+    // land is in the practice (FAQ below), industrial plots towards Taloja
+    // (Panvel page), NA / villa plots and agricultural land in Khopoli,
+    // Karjat and Neral (Raigad page). The buyer checks are public-record
+    // facts (7/12 extract, NA order, NAINA), not claims about the business.
+    q: 'Do you deal in land and plots for sale in Panvel?',
+    a: 'Yes. Land and plots are part of the same desk\'s work: industrial plots towards Taloja on the Panvel side, and NA (non-agricultural) plots, villa plots and agricultural land further into Raigad district, in Khopoli, Karjat and Neral, where most of the land work is. Title, zoning and approvals are checked on every parcel before it is recommended. As a buyer, ask to see the 7/12 extract (the state land record showing the owner), the NA conversion order for a non-agricultural plot, and whether the land falls under NAINA, the area around Navi Mumbai International Airport where CIDCO decides what can be built. Call or WhatsApp +91 80655 32578 with the size, use and budget you have in mind.',
+  },
+  {
     q: 'What is the difference between buying a new project flat and a resale flat in Panvel?',
     a: 'A new project flat is bought directly from a developer, usually under construction or newly completed, with the price and payment schedule set by the project\'s RERA registration. A resale flat is bought from its current owner, is typically ready to move into, and needs its own checks — OC status, society NOC, outstanding dues and clear title — which is where an on-ground local agent earns their fee.',
   },
