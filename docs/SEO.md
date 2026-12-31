@@ -861,6 +861,29 @@ same way it was fixed on 2026-10-06.
   main is 4c2a40a (11 Dec); URL Inspection 30 Dec: homepage last read 28
   Dec 03:13 UTC, rich results still FAIL ("Duplicate unique property",
   day 19); Panvel page last read 10 Dec.
+- **Homepage FAQ: where the office is (2026-12-31):** Search Console
+  (1 Oct-29 Dec) shows "near me" searches as the homepage's largest
+  cluster after the Panvel phrases: "real estate agents near me" 81
+  appearances at position 5.6 (1 click), "real estate agent near me" 29
+  at 6.7, "broker near me" 15, "property agent near me" 13, "estate agent
+  near me" 10, "property broker office near me" 8 at 10.3, plus dealer and
+  consultant variants: about 200 appearances, 2 clicks. No homepage FAQ
+  said where the office is or when it is open (the address was only in
+  the footer). New second FAQ "Where is your office, and when can I
+  visit?": full address with the Khanda Colony locality, walking distance
+  from Panvel station, 9:00-22:00 daily, the Google Maps listing name,
+  and call / WhatsApp first. Every fact was already on the site. Ranking
+  for "near me" depends mostly on where the searcher is, so this helps
+  the people who land decide to visit or call; expect little ranking
+  change. Same day, `llms.txt` now says Vashi, Nerul and Belapur are
+  covered "on request", matching the Navi Mumbai page since 12 Dec.
+  Homepage FAQPage JSON-LD 11 questions; sitemap lastmod homepage
+  2026-12-31. Checks: build OK; check:seo 10 pages, 0 failures, 0
+  warnings; npm test 22/22; test:tracking 13/13; homepage at 390 and
+  1440 px: 200, one H1, the question opens and shows the answer, no
+  sideways scroll, 0 page errors. Still not live: main is 4c2a40a (11
+  Dec); URL Inspection 31 Dec: homepage last read 28 Dec 03:13 UTC, rich
+  results still FAIL ("Duplicate unique property", day 20).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.

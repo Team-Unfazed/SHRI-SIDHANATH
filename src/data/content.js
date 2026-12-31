@@ -229,6 +229,23 @@ export const faqs = [
     a: 'Mumbai, Navi Mumbai, Thane, Raigad and Pune. Our deepest coverage is the Panvel node, where we are based, along with Kharghar, Kamothe, Kalamboli, Taloja and Ulwe.',
   },
   {
+    // Added 2026-12-31. Search Console (1 Oct-29 Dec 2026): "near me"
+    // searches are the homepage's largest cluster after the Panvel phrases —
+    // "real estate agents near me" (81 impressions, position 5.6, 1 click),
+    // "real estate agent near me" (29, 6.7), "broker near me" (15, 6.7),
+    // "property agent near me" (13, 4.8), "estate agent near me" (10, 8.5),
+    // "property broker office near me" (8, 10.3), "brokers near me",
+    // "best real estate agent near me", "property dealer near me",
+    // "property / real estate consultant near me" (6-8 each): about 200
+    // appearances, 2 clicks. None of the homepage FAQs said where the
+    // office is or when it is open; the address only sat in the footer.
+    // Every fact is already on the site: address (site.js, footer), Khanda
+    // Colony locality (Business Profile, New Panvel page), walking distance
+    // from Panvel station (rental page), hours (site.js, Business Profile).
+    q: 'Where is your office, and when can I visit?',
+    a: 'Office 1, Siddhivinayak Krupa CHS Ltd, Plot 18, Sector 7, New Panvel West (Khanda Colony), Navi Mumbai 410206, within walking distance of Panvel railway station. The office is open 9:00 to 22:00 every day, and on Google Maps it is listed as Shri Sidhanath Constructions & Estate Consultant. If you are looking for a real estate agent or property broker near you in Panvel, New Panvel, Kharghar, Kamothe or Kalamboli, call or WhatsApp +91 80655 32578 before you come, so the visit or a site visit can be set at a time that suits you.',
+  },
+  {
     q: 'Is Shri Sidhanath MahaRERA registered?',
     a: 'Yes. Shri Sidhanath Constructions & Estate Consultant is registered with MahaRERA under agent registration number A52000004595. A MahaRERA agent number means the agent is on the state regulator\'s public register and can be looked up on maharera.maharashtra.gov.in before you deal with them.',
   },
