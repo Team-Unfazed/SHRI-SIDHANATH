@@ -371,7 +371,7 @@ export const locationPages = [
     breadcrumbLabel: 'Panvel',
     title: 'Panvel Real Estate Agent & Property Broker | Shri Sidhanath',
     metaDescription:
-      "Call +91 80655 32578 — Panvel real estate agent & property dealer: flats, land and shops to buy, sell or rent. MahaRERA-registered, 4.8★ (149 reviews).",
+      "Call +91 80655 32578 — Panvel real estate agent, consultant & property dealer: flats, land, shops to buy, sell or rent. MahaRERA, 4.8★ (149 reviews).",
     kicker: 'Panvel desk',
     h1: 'Real estate agent in Panvel — New Panvel, Kharghar, Kamothe, Taloja, Ulwe & Kalamboli',
     lede:
@@ -443,6 +443,20 @@ export const locationPages = [
       {
         q: 'Who is a reliable real estate agent in Panvel?',
         a: 'Shri Sidhanath Constructions & Estate Consultant is a MahaRERA-registered (A52000004595) real estate agent based in New Panvel, rated 4.8 on Google from 149 reviews, covering New Panvel, Old Panvel, Kharghar, Kamothe, Kalamboli, Taloja and Ulwe. Call or WhatsApp +91 80655 32578.',
+      },
+      {
+        // Added 2027-01-01. "Property consultant in Panvel" is a
+        // tracked Google Maps search (6th on 31 Dec-1 Jan, Business Profile
+        // routine), yet Search Console (2 Oct-31 Dec 2026) shows the website
+        // never appeared for any "consultant ... panvel" search, while "property
+        // consultant in navi mumbai" reaches the Navi Mumbai page. This page
+        // said "consultant" only once, in passing. The answer lists only the
+        // services already on the site (src/data/content.js `services`) and
+        // the checks already stated in this page's intro. It mirrors the
+        // Business Profile routine's proposed "Property consultant" service
+        // (EXP-021), so the website and the listing say the same thing.
+        q: 'Is Shri Sidhanath a property consultant in Panvel, or only a broker?',
+        a: 'Both. Shri Sidhanath Constructions & Estate Consultant works as a property consultant in Panvel as well as a broker. It advises which micro-market and building suit a budget, values resale flats against local transactions, checks occupancy certificate (OC) status, society NOC and clear title before recommending a flat, and coordinates flat registration and stamp duty once a deal is agreed. Owners and developers can give the desk an exclusive mandate to take one property or a whole inventory to market, and owners who live elsewhere can hand over tenancy administration and upkeep. Call or WhatsApp +91 80655 32578, or visit the office on Plot 18, Sector 7, New Panvel West.',
       },
       {
         q: 'What kind of real estate can I buy or rent in Panvel?',
@@ -600,8 +614,8 @@ export const locationPages = [
     ],
     faqs: [
       {
-        q: 'Who is a reliable real estate agent in New Panvel?',
-        a: 'Shri Sidhanath Constructions & Estate Consultant is a MahaRERA-registered (A52000004595) real estate agent and property broker with its office in Sector 7, New Panvel West, rated 4.8 on Google from 149 reviews. It handles buying, selling, resale and rentals across New Panvel East and West. Call or WhatsApp +91 80655 32578.',
+        q: 'Who is a reliable real estate agent or property consultant in New Panvel?',
+        a: 'Shri Sidhanath Constructions & Estate Consultant is a MahaRERA-registered (A52000004595) real estate agent, property broker and consultant with its office in Sector 7, New Panvel West, rated 4.8 on Google from 149 reviews. It handles buying, selling, resale and rentals across New Panvel East and West. Call or WhatsApp +91 80655 32578.',
       },
       {
         q: 'What is the contact number for a property broker in New Panvel?',

@@ -884,6 +884,30 @@ same way it was fixed on 2026-10-06.
   sideways scroll, 0 page errors. Still not live: main is 4c2a40a (11
   Dec); URL Inspection 31 Dec: homepage last read 28 Dec 03:13 UTC, rich
   results still FAIL ("Duplicate unique property", day 20).
+- **Panvel page: "property consultant" (2027-01-01):** "property
+  consultant in panvel" is one of the five tracked Google Maps searches
+  (6th on 31 Dec and 1 Jan in the Business Profile routine's check), but
+  Search Console (2 Oct-31 Dec 2026) shows the website never appeared in
+  Google Search for any "consultant ... panvel" phrasing, while "property
+  consultant in navi mumbai" reaches the Navi Mumbai page (10 appearances,
+  position 16.6, 1 click). The Panvel page used "consultant" once, in
+  passing. It gained the FAQ "Is Shri Sidhanath a property consultant in
+  Panvel, or only a broker?", answered only with services already on the
+  site (advice on micro-market and building, resale valuation, OC / NOC /
+  title checks, registration and stamp duty, exclusive mandates, property
+  management), and its meta description now reads "Panvel real estate
+  agent, consultant & property dealer" (149 characters; both the
+  `content.js` value and the static `<head>`). The New Panvel page's first
+  FAQ became "Who is a reliable real estate agent or property consultant in
+  New Panvel?" ("property consultant in New Panvel" is a tracked phrase).
+  This matches the Business Profile routine's proposed "Property
+  consultant" service (EXP-021), so the listing and the website say the
+  same thing. Sitemap lastmod for both pages 2027-01-01. Checks: build OK;
+  check:seo 10 pages, 0 failures, 0 warnings; Panvel FAQPage JSON-LD now 15
+  questions; npm test 22/22; test-tracking 13/13; both pages at 390 and
+  1440 px: 200, one H1, the question opens and shows its answer, no
+  sideways scroll, 0 page errors. No new facts. Search volume not checked
+  (OpenSEO 1 credit).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
