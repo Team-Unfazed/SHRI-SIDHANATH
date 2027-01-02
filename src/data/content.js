@@ -300,8 +300,15 @@ export const faqs = [
     // "property dealers in panvel" (16 impressions, position 16.2) and
     // "property dealer near me" (8, 10.4) land on the homepage, and this
     // answer, the one that explains the terms, never used the word.
-    q: 'Is Shri Sidhanath a real estate agent, a property dealer, a broker or a consultant?',
-    a: 'All four terms describe the same MahaRERA-registered practice (A52000004595) — "real estate agent", "property dealer", "property broker" and "property consultant" are used interchangeably in Panvel and Navi Mumbai for someone who is paid brokerage to connect buyers, sellers, landlords and tenants. Shri Sidhanath has operated as a real estate agent and property broker in Panvel since 2004, handling sales, resale, rentals, land and property management under one desk.',
+    // "real estate agency" added 2027-01-02. Search Console (30 Sep-30 Dec
+    // 2026): "real estate agency in panvel" (34 impressions, position 3.4,
+    // 0 clicks) and "real estate agency near me" (3, 8.3) reach the
+    // homepage, and "real estate agency in panvel" is one of the five
+    // tracked Google Maps searches (4th on 2 Jan), yet the homepage's
+    // visible text never said "agency". Facts unchanged: office address
+    // (site.js), Khanda Colony (Business Profile), since 2004, RERA number.
+    q: 'Is Shri Sidhanath a real estate agency, an agent, a property dealer, a broker or a consultant?',
+    a: 'All of these describe the same MahaRERA-registered practice (A52000004595). Shri Sidhanath Constructions & Estate Consultant is a real estate agency in Panvel, with its office on Plot 18, Sector 7, New Panvel West (Khanda Colony). "Real estate agent", "property dealer", "property broker" and "property consultant" are used interchangeably in Panvel and Navi Mumbai for someone who is paid brokerage to connect buyers, sellers, landlords and tenants. The agency has operated in Panvel since 2004, handling sales, resale, rentals, land and property management under one desk.',
   },
 ];
 

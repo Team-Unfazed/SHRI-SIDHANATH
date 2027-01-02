@@ -908,6 +908,28 @@ same way it was fixed on 2026-10-06.
   1440 px: 200, one H1, the question opens and shows its answer, no
   sideways scroll, 0 page errors. No new facts. Search volume not checked
   (OpenSEO 1 credit).
+- **Homepage says "real estate agency" (2027-01-02):** "real estate agency
+  in panvel" is one of the five tracked Google Maps searches (4th on 2 Jan
+  in the Business Profile routine's check). Search Console (30 Sep-30 Dec
+  2026) shows it reaching the homepage 34 times at position 3.4 with 0
+  clicks, plus "real estate agency near me" (3, 8.3). The homepage's
+  visible text never said "agency" (only the JSON-LD `@id` did); the
+  Business Profile routine found the same on the live page (INV-041) and
+  proposed this as the website half of EXP-022. The homepage FAQ that
+  explains the terms is now "Is Shri Sidhanath a real estate agency, an
+  agent, a property dealer, a broker or a consultant?" and its answer says
+  the practice "is a real estate agency in Panvel, with its office on Plot
+  18, Sector 7, New Panvel West (Khanda Colony)". The homepage
+  `og:description` and the llms.txt summary line say "real estate agency"
+  too. Title and meta description unchanged (they carry "agents" and
+  "brokers", which bring far more appearances). Facts unchanged (address
+  from `site.js`, Khanda Colony from the Business Profile, since 2004, RERA
+  number). Sitemap lastmod homepage 2027-01-02. Checks: build OK;
+  check:seo 10 pages, 0 failures, 0 warnings; the FAQPage JSON-LD carries
+  the new question; npm test 22/22; test-tracking 13/13; homepage at 390
+  and 1440 px: 200, one H1, the question opens and shows its answer, no
+  sideways scroll, 0 page errors. Search volume not checked (OpenSEO 1
+  credit).
 - **Deployment (2026-11-20):** the live site deploys from
   `Team-Unfazed/SHRI-SIDHANATH` `main` (Vercel repo connection switched by the
   owner on 2026-11-20). A push to `main` is what triggers a deploy.
